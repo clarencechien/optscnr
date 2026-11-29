@@ -1,4 +1,4 @@
-# Delta Radar (2308.TW) — 2026-11-27 11:24 UTC
+# Delta Radar (2308.TW) — 2026-11-29 10:58 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
@@ -10,20 +10,20 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:3e / vr300_delay:17e(20m) / debt_financed_capex:8e / lc_psu_competition:0e |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:3e / vr300_delay:9e(11m) / debt_financed_capex:8e / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
     "capex_cut": 3,
-    "vr300_delay": 17,
+    "vr300_delay": 9,
     "debt_financed_capex": 8,
     "lc_psu_competition": 0
   },
   "mentions": {
     "capex_cut": 3,
-    "vr300_delay": 20,
+    "vr300_delay": 11,
     "debt_financed_capex": 8,
     "lc_psu_competition": 0
   },
@@ -32,21 +32,21 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
       "events": 3,
       "mentions": 3,
       "gate": "zscore",
-      "z": -0.65,
+      "z": -0.51,
       "denial": false
     },
     "vr300_delay": {
-      "events": 17,
-      "mentions": 20,
+      "events": 9,
+      "mentions": 11,
       "gate": "zscore",
-      "z": 9.83,
+      "z": -0.41,
       "denial": true
     },
     "debt_financed_capex": {
       "events": 8,
       "mentions": 8,
       "gate": "zscore",
-      "z": -1.25,
+      "z": -1.15,
       "denial": false
     },
     "lc_psu_competition": {
@@ -59,7 +59,6 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
   }
 }
 ```
-- [vr300_delay] 官方否認偵測 → 上限 🟡（爭議中）
 - [capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
 - [capex_cut] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
 - [capex_cut] Will the next recession be caused by an AI capex cut-off? - InvestorDaily
@@ -71,7 +70,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 - [debt_financed_capex] Oracle's AI spending blows past estimates, raising worries over growing debt - Reuters
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **4** 筆；state 已有 outcomes 的 entry：**176/176**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**177/177**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -81,7 +80,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 33 / -11.05 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 28 / -10.89 | 27 / -8.93 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M4 | 46 / -9.59 | 0 / — | 1 | 樣本不足（缺一側 cohort） |
-| M5 | 66 / -8.04 | 65 / -10.55 | 54 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 66 / -8.04 | 65 / -10.55 | 55 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 0 / — | 38 / -7.89 | 5 | 樣本不足（缺一側 cohort） |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
