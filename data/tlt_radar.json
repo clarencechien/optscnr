@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-23T23:05:36.750880",
-  "tlt_price": 81.69000244140625,
-  "hedging_temperature": 0,
+  "updated_at": "2026-11-30T23:05:34.650293",
+  "tlt_price": 81.51000213623047,
+  "hedging_temperature": 25,
   "components": {
     "whales": 0,
-    "skew": 0,
-    "oi_buildup": 0
+    "skew": 15,
+    "oi_buildup": 10
   },
-  "overall_skew_pct": 1.78,
+  "overall_skew_pct": 2.61,
   "oi_change": {
-    "near_term_oi_total": 1264361,
-    "far_term_oi_total": 263639,
-    "near_term_change_pct": -24.6,
-    "far_term_change_pct": -73.4,
+    "near_term_oi_total": 1454411,
+    "far_term_oi_total": 270388,
+    "near_term_change_pct": 15.0,
+    "far_term_change_pct": 2.6,
     "has_baseline": true
   },
   "whale_count": 0,

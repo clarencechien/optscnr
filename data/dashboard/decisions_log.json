@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:35:42Z",
+ "generated_at": "2026-11-30T23:19:28Z",
  "n_days": 58,
  "t8_by_event_answer": {
   "有": {
@@ -97,7 +97,15 @@
      },
      "note": "IBIT 是 ETF，沒有財報。12/09 有 FOMC 決議，12/10 公布 11 月 CPI。",
      "status": "answered",
-     "outcome": null
+     "outcome": {
+      "t5": 0.31,
+      "t10": null,
+      "t20": null,
+      "peak": 0.31,
+      "mature": false,
+      "verdict": "❌沒噴(峰0.3x)",
+      "filled_at": "2026-11-30"
+     }
     }
    ]
   },
@@ -186,7 +194,7 @@
       "peak": 0.53,
       "mature": false,
       "verdict": "➖持平(峰0.5x/今0.5x)",
-      "filled_at": "2026-11-27"
+      "filled_at": "2026-11-30"
      }
     }
    ]
