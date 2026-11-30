@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-29T10:58:03+00:00",
- "today": "2026-11-29",
+ "generated_at": "2026-11-30T13:26:23+00:00",
+ "today": "2026-11-30",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-11-27）：本月預算已於 2026-11-09 動用（投降窗 ×2.0），本月不再行動。",
   "鋒面 🌧️ DE_RISK（本週未變）。",
   "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 33.6，3 年分位 62 → 56",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -8.0%）；PER 21.8，3 年分位 69 → 24",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -2.1%）；PER 21.8，3 年分位 69 → 24",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +1.17%、勝率 75%；平均成本 vs 純 DCA +1.87%。"
  ],
  "weather": {
   "status": "OK",
   "as_of": "2026-11-27",
-  "age_days": 2,
+  "age_days": 3,
   "regime": "DE_RISK",
   "emoji": "🌧️",
   "score": -0.204,
@@ -90,7 +90,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-11-27",
-  "age_days": 2,
+  "age_days": 3,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -236,7 +236,7 @@
   "status": "OK",
   "label": "2308",
   "as_of": "2026-11-29",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -314,8 +314,8 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-11-27",
-  "age_days": 2,
+  "as_of": "2026-11-30",
+  "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -349,9 +349,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "export_controls_tariffs:15e(18m) / n2_arizona_ramp:9e(11m) / cowos_capacity:7e / geopolitics:2e / hyperscaler_capex:6e(7m)",
-    "ts": "2026-11-27T12:06:21.419665+00:00"
+    "status": "GREEN",
+    "headline": "export_controls_tariffs:14e(17m) / n2_arizona_ramp:21e(27m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:4e",
+    "ts": "2026-11-30T13:26:20.329897+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -374,12 +374,12 @@
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -8.0%）；PER 21.8，3 年分位 69 → 24",
+   "text": "無背離（前提 GREEN、價格 20 日 -2.1%）；PER 21.8，3 年分位 69 → 24",
    "premise": "GREEN",
    "premise_ts": "2026-11-26T13:59:25.474238+00:00",
-   "ret_pct": -8.02,
+   "ret_pct": -2.15,
    "lookback_sessions": 20,
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "valuation": {
     "per": 21.83,
     "per_pct": 23.6,
@@ -388,12 +388,12 @@
     "history_years": 3
    }
   },
-  "scored_n": 51
+  "scored_n": 54
  },
  "casino": {
   "status": "OK",
   "as_of": "2026-11-27",
-  "age_days": 2,
+  "age_days": 3,
   "rows": [
    {
     "ticker": "3661",
@@ -646,7 +646,7 @@
   {
    "date": "2026-12-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 11
+   "days": 10
   }
  ],
  "checks": [
@@ -668,7 +668,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-11-27"
+   "text": "tsmc_radar：最新 2026-11-30"
   },
   {
    "level": "ok",
