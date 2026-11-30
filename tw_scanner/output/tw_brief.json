@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T14:28:03+00:00",
+ "generated_at": "2026-11-30T15:40:24+00:00",
  "today": "2026-11-30",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-11-27）：本月預算已於 2026-11-09 動用（投降窗 ×2.0），本月不再行動。",
   "鋒面 🌧️ DE_RISK（本週未變）。",
   "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -14.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 35.0，3 年分位 60 → 58",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -2.1%）；PER 21.8，3 年分位 69 → 24",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -2.1%）；PER 23.2，3 年分位 57 → 31",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +1.17%、勝率 75%；平均成本 vs 純 DCA +1.87%。"
  ],
  "weather": {
@@ -323,75 +323,82 @@
   "label": "2330",
   "as_of": "2026-11-30",
   "age_days": 0,
-  "last_overall": "PARTIAL(m5)",
+  "last_overall": "GREEN",
   "last_modules_requested": [
-   "m5"
+   "m1",
+   "m2",
+   "m3",
+   "m4",
+   "m5",
+   "m6",
+   "m8",
+   "m9"
   ],
   "full_overall": "GREEN",
-  "full_ts": "2026-11-26",
+  "full_ts": "2026-11-30",
   "modules": [
    {
     "module": "M1 revenue_acceleration",
     "status": "GREEN",
     "headline": "2026-10 YoY +59.7%, slope +5.01pp/月, 連續減速 0 個月",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M2 bullwhip_health",
     "status": "GREEN",
     "headline": "合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M3 adr_premium",
     "status": "GREEN",
-    "headline": "ADR 溢價 +5.2%（1 年第 1 百分位；觀察）",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "headline": "ADR 溢價 +5.5%（1 年第 1 百分位；觀察）",
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M4 customs_flow",
     "status": "GREEN",
     "headline": "US 進口 HS854231 (TH+TW) 近3月 $3666.0M, YoY +65.1%",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M5 narrative_triggers",
     "status": "GREEN",
-    "headline": "export_controls_tariffs:14e(17m) / n2_arizona_ramp:21e(27m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:4e",
-    "ts": "2026-11-30T13:26:20.329897+00:00"
+    "headline": "export_controls_tariffs:14e(17m) / n2_arizona_ramp:9e(11m) / cowos_capacity:7e / geopolitics:5e / hyperscaler_capex:4e",
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M6 peer_divergence",
     "status": "GREEN",
     "headline": "cohort 內 2330 未被對手顯著反超（離散在容忍帶內）",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M8 revision_velocity",
     "status": "NO_DATA",
     "headline": "下修 0/上修 0（樣本不足 <3，NO_DATA）",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    },
    {
     "module": "M9 valuation",
     "status": "GREEN",
-    "headline": "PER 21.8（3 年第 24 百分位；20 日前第 69）；觀察",
-    "ts": "2026-11-26T13:59:25.474238+00:00"
+    "headline": "PER 23.2（3 年第 31 百分位；20 日前第 57）；觀察",
+    "ts": "2026-11-30T15:40:22.044375+00:00"
    }
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -2.1%）；PER 21.8，3 年分位 69 → 24",
+   "text": "無背離（前提 GREEN、價格 20 日 -2.1%）；PER 23.2，3 年分位 57 → 31",
    "premise": "GREEN",
-   "premise_ts": "2026-11-26T13:59:25.474238+00:00",
+   "premise_ts": "2026-11-30T15:40:21.081144+00:00",
    "ret_pct": -2.15,
    "lookback_sessions": 20,
    "as_of": "2026-11-30",
    "valuation": {
-    "per": 21.83,
-    "per_pct": 23.6,
-    "per_then": 27.99,
-    "per_pct_then": 68.7,
+    "per": 23.21,
+    "per_pct": 30.9,
+    "per_then": 27.01,
+    "per_pct_then": 57.2,
     "history_years": 3
    }
   },
