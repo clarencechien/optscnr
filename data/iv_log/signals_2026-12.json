@@ -1,0 +1,656 @@
+[
+  {
+    "signal_id": "2026-12-01_NFLX_2026-12-18_76.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "NFLX",
+    "expiry": "2026-12-18",
+    "strike": 76.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次01-19)",
+    "entry_price": 0.03,
+    "entry_iv": 46.0942890625,
+    "entry_spot": 61.02000045776367,
+    "oi": 9030,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次01-19)"
+    ],
+    "volume": 27466,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.03,
+    "entry_ask": 0.04,
+    "last_trade_at": "2026-12-01 20:58:05",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 61.02000045776367,
+        "last": 0.03,
+        "bid": 0.03,
+        "ask": 0.04,
+        "iv": 46.0942890625
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_SOFI_2026-12-11_15.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "SOFI",
+    "expiry": "2026-12-11",
+    "strike": 15.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次01-29)",
+    "entry_price": 0.14,
+    "entry_iv": 51.95360546875,
+    "entry_spot": 13.850000381469727,
+    "oi": 5250,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次01-29)"
+    ],
+    "volume": 8973,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.13,
+    "entry_ask": 0.14,
+    "last_trade_at": "2026-12-01 20:59:36",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 13.850000381469727,
+        "last": 0.14,
+        "bid": 0.13,
+        "ask": 0.14,
+        "iv": 51.95360546875
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_SOFI_2026-12-11_16.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "SOFI",
+    "expiry": "2026-12-11",
+    "strike": 16.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次01-29)",
+    "entry_price": 0.04,
+    "entry_iv": 53.12546875,
+    "entry_spot": 13.850000381469727,
+    "oi": 2011,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次01-29)"
+    ],
+    "volume": 5625,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.03,
+    "entry_ask": 0.04,
+    "last_trade_at": "2026-12-01 20:36:10",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 13.850000381469727,
+        "last": 0.04,
+        "bid": 0.03,
+        "ask": 0.04,
+        "iv": 53.12546875
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_NFLX_2027-02-19_80.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "NFLX",
+    "expiry": "2027-02-19",
+    "strike": 80.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅覆蓋財報(01-19)",
+    "entry_price": 0.48,
+    "entry_iv": 41.18711157226562,
+    "entry_spot": 61.02000045776367,
+    "oi": 842,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-19)"
+    ],
+    "volume": 1027,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.46,
+    "entry_ask": 0.5,
+    "last_trade_at": "2026-12-01 20:53:32",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 61.02000045776367,
+        "last": 0.48,
+        "bid": 0.46,
+        "ask": 0.5,
+        "iv": 41.18711157226562
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_NVDA_2026-12-11_170.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "NVDA",
+    "expiry": "2026-12-11",
+    "strike": 170.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅財報已過(11-17)",
+    "entry_price": 2.23,
+    "entry_iv": 60.596097167968765,
+    "entry_spot": 156.6699981689453,
+    "oi": 8950,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅財報已過(11-17)"
+    ],
+    "volume": 11728,
+    "premium_tier": "mid",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 2.16,
+    "entry_ask": 2.14,
+    "last_trade_at": "2026-12-01 20:59:52",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 156.6699981689453,
+        "last": 2.23,
+        "bid": 2.16,
+        "ask": 2.14,
+        "iv": 60.596097167968765
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_NVDA_2026-12-11_165.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "NVDA",
+    "expiry": "2026-12-11",
+    "strike": 165.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅財報已過(11-17)",
+    "entry_price": 3.4,
+    "entry_iv": 60.25430371093752,
+    "entry_spot": 156.6699981689453,
+    "oi": 5213,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅財報已過(11-17)"
+    ],
+    "volume": 6273,
+    "premium_tier": "heavy",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.3,
+    "entry_ask": 3.4,
+    "last_trade_at": "2026-12-01 20:59:24",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 156.6699981689453,
+        "last": 3.4,
+        "bid": 3.3,
+        "ask": 3.4,
+        "iv": 60.25430371093752
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_ASTS_2027-03-19_45.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "ASTS",
+    "expiry": "2027-03-19",
+    "strike": 45.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(03-01)",
+    "entry_price": 2.72,
+    "entry_iv": 103.10107043457033,
+    "entry_spot": 29.549999237060547,
+    "oi": 1550,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(03-01)"
+    ],
+    "volume": 4554,
+    "premium_tier": "mid",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 2.5,
+    "entry_ask": 2.8,
+    "last_trade_at": "2026-12-01 20:59:07",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 29.549999237060547,
+        "last": 2.72,
+        "bid": 2.5,
+        "ask": 2.8,
+        "iv": 103.10107043457033
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_GOOGL_2026-12-11_310.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "GOOGL",
+    "expiry": "2026-12-11",
+    "strike": 310.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-03)",
+    "entry_price": 3.55,
+    "entry_iv": 35.632967895507804,
+    "entry_spot": 299.9750061035156,
+    "oi": 1474,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-03)"
+    ],
+    "volume": 2832,
+    "premium_tier": "heavy",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.55,
+    "entry_ask": 3.55,
+    "last_trade_at": "2026-12-01 20:59:34",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 299.9750061035156,
+        "last": 3.55,
+        "bid": 3.55,
+        "ask": 3.55,
+        "iv": 35.632967895507804
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_GOOGL_2026-12-11_320.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "GOOGL",
+    "expiry": "2026-12-11",
+    "strike": 320.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-03)",
+    "entry_price": 1.51,
+    "entry_iv": 35.913726806640625,
+    "entry_spot": 299.9750061035156,
+    "oi": 927,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-03)"
+    ],
+    "volume": 2823,
+    "premium_tier": "mid",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 1.44,
+    "entry_ask": 1.5,
+    "last_trade_at": "2026-12-01 20:59:36",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 299.9750061035156,
+        "last": 1.51,
+        "bid": 1.44,
+        "ask": 1.5,
+        "iv": 35.913726806640625
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_HOOD_2026-12-11_80.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "HOOD",
+    "expiry": "2026-12-11",
+    "strike": 80.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-10)",
+    "entry_price": 1.31,
+    "entry_iv": 67.04134521484376,
+    "entry_spot": 73.83000183105469,
+    "oi": 992,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-10)"
+    ],
+    "volume": 2562,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 1.27,
+    "entry_ask": 1.33,
+    "last_trade_at": "2026-12-01 20:59:37",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 73.83000183105469,
+        "last": 1.31,
+        "bid": 1.27,
+        "ask": 1.33,
+        "iv": 67.04134521484376
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_GOOGL_2026-12-11_305.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "GOOGL",
+    "expiry": "2026-12-11",
+    "strike": 305.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-03)",
+    "entry_price": 5.28,
+    "entry_iv": 36.524072265625,
+    "entry_spot": 299.9750061035156,
+    "oi": 900,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-03)"
+    ],
+    "volume": 1351,
+    "premium_tier": "heavy",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 5.15,
+    "entry_ask": 5.4,
+    "last_trade_at": "2026-12-01 20:59:34",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 299.9750061035156,
+        "last": 5.28,
+        "bid": 5.15,
+        "ask": 5.4,
+        "iv": 36.524072265625
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_HOOD_2026-12-11_75.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "HOOD",
+    "expiry": "2026-12-11",
+    "strike": 75.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-10)",
+    "entry_price": 2.96,
+    "entry_iv": 68.79914013671876,
+    "entry_spot": 73.83000183105469,
+    "oi": 803,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-10)"
+    ],
+    "volume": 1325,
+    "premium_tier": "mid",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 2.93,
+    "entry_ask": 3.05,
+    "last_trade_at": "2026-12-01 20:57:57",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 73.83000183105469,
+        "last": 2.96,
+        "bid": 2.93,
+        "ask": 3.05,
+        "iv": 68.79914013671876
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-01_FCX_2027-02-19_65.0",
+    "snapshot_date": "2026-12-01",
+    "ticker": "FCX",
+    "expiry": "2027-02-19",
+    "strike": 65.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(01-21)",
+    "entry_price": 1.1,
+    "entry_iv": 47.26615234375,
+    "entry_spot": 52.41999816894531,
+    "oi": 809,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-21)"
+    ],
+    "volume": 1005,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.98,
+    "entry_ask": 1.15,
+    "last_trade_at": "2026-12-01 20:59:25",
+    "quote_at": "2026-12-01T23:05:38Z",
+    "underlying_at": "2026-12-01T23:05:38Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-01",
+        "spot": 52.41999816894531,
+        "last": 1.1,
+        "bid": 0.98,
+        "ask": 1.15,
+        "iv": 47.26615234375
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  }
+]
