@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-28T03:59:40.851365",
+  "updated_at": "2026-12-01T10:58:57.242802",
   "version": "sage_v0.4",
-  "market_date": "2026-11-27",
-  "days_since_ipo": 169,
-  "price": 133.58999633789062,
-  "phase": "P2",
+  "market_date": "2026-11-30",
+  "days_since_ipo": 172,
+  "price": 137.9199981689453,
+  "phase": "P1",
   "level": "L1",
   "transition": null,
   "gate_mode": "near",
   "gates": {
     "near": {
-      "pctile": 50.4,
-      "rel_calm": false,
-      "abs_acceptable": false,
+      "pctile": 1.7,
+      "rel_calm": true,
+      "abs_acceptable": true,
       "stable": false,
-      "n_samples": 115,
-      "value": 0.6271603039550782,
+      "n_samples": 116,
+      "value": 0.0029396582031250003,
       "ok": false,
       "level": "L1",
       "pctile_calm": 40,
       "abs_gate": 0.55
     },
     "leaps": {
-      "pctile": 9.3,
+      "pctile": 1.3,
       "rel_calm": true,
-      "abs_acceptable": false,
+      "abs_acceptable": true,
       "stable": false,
-      "n_samples": 75,
-      "value": 0.5922,
+      "n_samples": 76,
+      "value": 0.0033,
       "exp": "2029-01-19",
       "ok": false,
       "level": "L1",
@@ -35,110 +35,80 @@
       "abs_gate": 0.55
     },
     "carry": {
-      "min_carry_pct": 0.11,
-      "best_strike": {
-        "exp": "2027-06-17",
-        "strike": 50.0,
-        "bid": 81.4,
-        "ask": 85.95,
-        "oi": 703,
-        "dte": 202,
-        "intrinsic": 83.59,
-        "extrinsic": 0.09,
-        "carry_pct_annual": 0.11
-      },
-      "ok": true,
-      "stable": true,
+      "min_carry_pct": null,
+      "best_strike": null,
+      "ok": false,
+      "stable": false,
       "threshold": 5.0,
-      "n_strikes": 93,
-      "level": "L2"
+      "n_strikes": 0,
+      "level": "L1"
     }
   },
   "iv": {
-    "atm_iv": 0.6271603039550782,
-    "pctile": 50.4,
-    "n_samples": 115,
-    "rel_calm": false,
-    "abs_acceptable": false,
+    "atm_iv": 0.0029396582031250003,
+    "pctile": 1.7,
+    "n_samples": 116,
+    "rel_calm": true,
+    "abs_acceptable": true,
     "stable": false
   },
   "liquidity": {
     "has_leaps": true,
-    "total_int": 1278878,
-    "total_vol": 86055,
-    "usable_strikes": 101,
-    "best_spread_pct": 0.009,
+    "total_int": 690,
+    "total_vol": 119456,
+    "usable_strikes": 5,
+    "best_spread_pct": 0.037,
     "liquid": true,
     "detail": [
       {
-        "exp": "2027-01-15",
-        "strike": 60.0,
-        "oi": 82,
-        "spread_pct": 0.009,
-        "bid": 72.9,
-        "ask": 73.55
+        "exp": "2028-01-21",
+        "strike": 25.0,
+        "oi": 106,
+        "spread_pct": 0.038,
+        "bid": 106.85,
+        "ask": 111.0
       },
       {
-        "exp": "2028-01-21",
-        "strike": 100.0,
-        "oi": 4193,
-        "spread_pct": 0.018,
-        "bid": 50.8,
-        "ask": 51.7,
-        "dte": 420,
-        "mid": 51.25,
-        "intrinsic": 33.59,
-        "extrinsic": 17.66,
-        "carry_pct_annual": 11.49
+        "exp": "2027-12-17",
+        "strike": 25.0,
+        "oi": 85,
+        "spread_pct": 0.043,
+        "bid": 105.65,
+        "ask": 110.25
       },
       {
         "exp": "2028-12-15",
-        "strike": 100.0,
-        "oi": 12720,
-        "spread_pct": 0.024,
-        "bid": 59.85,
-        "ask": 61.3,
-        "dte": 749,
-        "mid": 60.58,
-        "intrinsic": 33.59,
-        "extrinsic": 26.99,
-        "carry_pct_annual": 9.84
+        "strike": 10.0,
+        "oi": 96,
+        "spread_pct": 0.046,
+        "bid": 119.35,
+        "ask": 125.0
       },
       {
-        "exp": "2029-01-19",
-        "strike": 100.0,
-        "oi": 5793,
-        "spread_pct": 0.025,
-        "bid": 60.4,
-        "ask": 61.95,
-        "dte": 784,
-        "mid": 61.17,
-        "intrinsic": 33.59,
-        "extrinsic": 27.59,
-        "carry_pct_annual": 9.61
+        "exp": "2027-08-20",
+        "strike": 55.0,
+        "oi": 79,
+        "spread_pct": 0.057,
+        "bid": 77.8,
+        "ask": 82.35
       },
       {
-        "exp": "2029-01-19",
-        "strike": 75.0,
-        "oi": 255,
-        "spread_pct": 0.026,
-        "bid": 75.0,
-        "ask": 76.95,
-        "dte": 784,
-        "mid": 75.97,
-        "intrinsic": 58.59,
-        "extrinsic": 17.39,
-        "carry_pct_annual": 6.06
+        "exp": "2027-06-17",
+        "strike": 25.0,
+        "oi": 123,
+        "spread_pct": 0.069,
+        "bid": 106.25,
+        "ask": 113.85
       }
     ],
-    "leaps_atm_iv": 0.5922,
+    "leaps_atm_iv": 0.0033,
     "leaps_iv_exp": "2029-01-19"
   },
   "skew": {
-    "skew_type": "put",
-    "call_iv": 0.585,
-    "put_iv": 0.681,
-    "pc_vol_ratio": 1.062
+    "skew_type": "neutral",
+    "call_iv": 0.125,
+    "put_iv": 0.125,
+    "pc_vol_ratio": 0.987
   },
   "viewpoint": {
     "has_viewpoint": true,
@@ -153,7 +123,7 @@
   },
   "conditions": {
     "IV \u76f8\u5c0d\u51b7\u537b\u4e14\u7a69\u5b9a\uff08near\uff09": false,
-    "IV \u7d55\u5c0d\u53ef\u63a5\u53d7\uff08\u2264\u9632\u7dda\uff09\uff08near\uff09": false,
+    "IV \u7d55\u5c0d\u53ef\u63a5\u53d7\uff08\u2264\u9632\u7dda\uff09\uff08near\uff09": true,
     "\u6d41\u52d5\u6027\u904e\u95dc": true,
     "\u89c0\u9ede\u4fe1\u5fc3\u9054\u6a19": true
   }
