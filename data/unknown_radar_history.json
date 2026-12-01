@@ -13,20 +13,6 @@
     "total_mentions": 4,
     "ticker": "SNYNF"
   },
-  "Quantum": {
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "QUBT"
-  },
-  "Ashland": {
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "ASH"
-  },
   "SharkNinja": {
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
@@ -54,5 +40,19 @@
     "consecutive_days": 1,
     "total_mentions": 5,
     "ticker": "OTAI-UN"
+  },
+  "Xpeng": {
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "XPNGF"
+  },
+  "Pharming": {
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "PHAR"
   }
 }
