@@ -7,7 +7,7 @@
 - 週檢查（2026-12-04）：本月預算已於 2026-11-09 動用（投降窗 ×2.0），本月不再行動。
 - 鋒面 🌧️ DE_RISK（本週未變）。
 - 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -8.3%）；PER 35.0，3 年分位 60 → 58
-- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -2.1%）；PER 23.2，3 年分位 57 → 31
+- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +1.17%、勝率 75%；平均成本 vs 純 DCA +1.87%。
 
 ## 1. 本期機械指示（DCA 規則影子帳本）
@@ -53,16 +53,16 @@
 
 ### 2330
 - 前提（最近全模組 2026-11-30）：🟢 GREEN
-- 無背離（前提 GREEN、價格 20 日 -2.1%）；PER 23.2，3 年分位 57 → 31
+- 無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31
   - 🟢 M1 revenue_acceleration：2026-10 YoY +59.7%, slope +5.01pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +5.5%（1 年第 1 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3666.0M, YoY +65.1%
-  - 🟢 M5 narrative_triggers：export_controls_tariffs:14e(17m) / n2_arizona_ramp:9e(11m) / cowos_capacity:7e / geopolitics:5e / hyperscaler_capex:4e
+  - 🟢 M5 narrative_triggers：export_controls_tariffs:10e(14m) / n2_arizona_ramp:12e(15m) / cowos_capacity:7e / geopolitics:3e / hyperscaler_capex:6e(7m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 23.2（3 年第 31 百分位；20 日前第 57）；觀察
-- 回填樣本 54 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
+- 回填樣本 55 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
 
 
 ## 4. 賭場 sector（AI 個股，只收資料）
@@ -100,8 +100,8 @@
 - ✅ 天氣台：最新 2026-11-30
 - ✅ DCA 帳本：最新 2026-11-30
 - ✅ delta_radar：最新 2026-12-01
-- ✅ tsmc_radar：最新 2026-11-30
+- ✅ tsmc_radar：最新 2026-12-01
 - ✅ 賭場 sector：最新 2026-12-01
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-01T19:54:43+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-01T20:54:26+00:00*
