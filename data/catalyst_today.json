@@ -1,37 +1,69 @@
 {
-  "updated_at": "2026-11-30T02:07:37.640355",
+  "updated_at": "2026-12-01T09:31:06.957405",
   "stats": {
     "total_items": 57,
-    "items_with_company": 6,
-    "items_with_catalyst": 5,
-    "items_both": 1
+    "items_with_company": 12,
+    "items_with_catalyst": 8,
+    "items_both": 2
   },
-  "count": 4,
+  "count": 10,
   "tickers": [
+    "MSFT",
+    "AMZN",
     "NVDA",
     "NFLX",
-    "BRK-B",
-    "CRM"
+    "AAPL",
+    "XYZ",
+    "COST",
+    "MRK",
+    "MU",
+    "TSLA"
   ],
   "details": [
     {
-      "symbol": "NVDA",
-      "score": 3.0,
+      "symbol": "MSFT",
+      "score": 4,
       "evidence": [
         {
-          "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
           "catalysts": [
-            "rally"
+            "gained",
+            "unveils"
           ],
           "has_catalyst": true
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "score": 4,
+      "evidence": [
         {
-          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "catalysts": [
+            "gained",
+            "unveils"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.0,
+      "evidence": [
+        {
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
+          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -39,37 +71,85 @@
     },
     {
       "symbol": "NFLX",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Netflix taps seasoned WBD execs for new film label",
+          "catalysts": [
+            "merger"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Netflix's gaming strategy is maturing. Will it pay off? ",
+          "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "BRK-B",
+      "symbol": "XYZ",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+          "title": "Bill Ackman sees a ‘bull run’ to end 2026",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "CRM",
+      "symbol": "COST",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MRK",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Tesla registration data shows mixed November sales in some European markets",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {}
+  "watch_only": {
+    "Anthropic (private)": 4
+  }
 }
