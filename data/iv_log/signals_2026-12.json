@@ -1112,5 +1112,208 @@
     "t10": null,
     "t20": null,
     "verdict": null
+  },
+  {
+    "signal_id": "2026-12-02_HIMS_2026-12-11_16.0",
+    "snapshot_date": "2026-12-02",
+    "ticker": "HIMS",
+    "expiry": "2026-12-11",
+    "strike": 16.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次03-01)",
+    "entry_price": 0.4,
+    "entry_iv": 72.6565234375,
+    "entry_spot": 15.15999984741211,
+    "oi": 782,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次03-01)"
+    ],
+    "volume": 1060,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.38,
+    "entry_ask": 0.42,
+    "last_trade_at": "2026-12-02 20:56:47",
+    "quote_at": "2026-12-02T23:05:35Z",
+    "underlying_at": "2026-12-02T23:05:35Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-02",
+        "spot": 15.15999984741211,
+        "last": 0.4,
+        "bid": 0.38,
+        "ask": 0.42,
+        "iv": 72.6565234375
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-02_IBIT_2027-01-15_35.0",
+    "snapshot_date": "2026-12-02",
+    "ticker": "IBIT",
+    "expiry": "2027-01-15",
+    "strike": 35.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🚀點火(5.6x) 📅無財報(ETF)",
+    "entry_price": 1.64,
+    "entry_iv": 47.26615234375,
+    "entry_spot": 33.720001220703125,
+    "oi": 12760,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "ignition"
+    ],
+    "warnings": [],
+    "events": [
+      "📅無財報(ETF)"
+    ],
+    "volume": 17162,
+    "premium_tier": "mid",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 1.64,
+    "entry_ask": 1.69,
+    "last_trade_at": "2026-12-02 21:07:02",
+    "quote_at": "2026-12-02T23:05:35Z",
+    "underlying_at": "2026-12-02T23:05:35Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-02",
+        "spot": 33.720001220703125,
+        "last": 1.64,
+        "bid": 1.64,
+        "ask": 1.69,
+        "iv": 47.26615234375
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-02_ACHR_2028-01-21_5.0",
+    "snapshot_date": "2026-12-02",
+    "ticker": "ACHR",
+    "expiry": "2028-01-21",
+    "strike": 5.0,
+    "score": 8,
+    "tags": "🚀點火(3.2x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(03-01)",
+    "entry_price": 0.95,
+    "entry_iv": 90.62509374999999,
+    "entry_spot": 3.509999990463257,
+    "oi": 36145,
+    "oi_d7": 256,
+    "oi_delta_status": "confirmed",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(03-01)"
+    ],
+    "volume": 356,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.87,
+    "entry_ask": 0.99,
+    "last_trade_at": "2026-12-02 20:55:22",
+    "quote_at": "2026-12-02T23:05:35Z",
+    "underlying_at": "2026-12-02T23:05:35Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-02",
+        "spot": 3.509999990463257,
+        "last": 0.95,
+        "bid": 0.87,
+        "ask": 0.99,
+        "iv": 90.62509374999999
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-02_SOFI_2028-06-16_47.0",
+    "snapshot_date": "2026-12-02",
+    "ticker": "SOFI",
+    "expiry": "2028-06-16",
+    "strike": 47.0,
+    "score": 8,
+    "tags": "🚀點火(3.1x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(01-29)",
+    "entry_price": 0.3,
+    "entry_iv": 58.496508789062496,
+    "entry_spot": 13.779999732971191,
+    "oi": 38140,
+    "oi_d7": 48,
+    "oi_delta_status": "confirmed",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-29)"
+    ],
+    "volume": 152,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.26,
+    "entry_ask": 0.4,
+    "last_trade_at": "2026-12-02 20:59:06",
+    "quote_at": "2026-12-02T23:05:35Z",
+    "underlying_at": "2026-12-02T23:05:35Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-02",
+        "spot": 13.779999732971191,
+        "last": 0.3,
+        "bid": 0.26,
+        "ask": 0.4,
+        "iv": 58.496508789062496
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
   }
 ]
