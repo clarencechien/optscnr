@@ -1,48 +1,58 @@
 {
-  "updated_at": "2026-12-01T09:31:06.957405",
+  "updated_at": "2026-12-02T16:21:01.683902",
   "stats": {
     "total_items": 57,
-    "items_with_company": 12,
-    "items_with_catalyst": 8,
-    "items_both": 2
+    "items_with_company": 17,
+    "items_with_catalyst": 9,
+    "items_both": 3
   },
-  "count": 10,
+  "count": 8,
   "tickers": [
-    "MSFT",
-    "AMZN",
+    "OKTA",
+    "BRK-B",
     "NVDA",
-    "NFLX",
+    "AMZN",
+    "JPM",
+    "MSFT",
     "AAPL",
-    "XYZ",
-    "COST",
-    "MRK",
-    "MU",
-    "TSLA"
+    "VST"
   ],
   "details": [
     {
-      "symbol": "MSFT",
-      "score": 4,
+      "symbol": "OKTA",
+      "score": 6,
       "evidence": [
         {
-          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
           "catalysts": [
-            "gained",
-            "unveils"
+            "surged",
+            "sinks",
+            "earnings beat"
           ],
           "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "AMZN",
-      "score": 4,
+      "symbol": "BRK-B",
+      "score": 4.5,
       "evidence": [
         {
-          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
           "catalysts": [
-            "gained",
-            "unveils"
+            "gains"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
+          "catalysts": [
+            "falls"
           ],
           "has_catalyst": true
         }
@@ -50,35 +60,60 @@
     },
     {
       "symbol": "NVDA",
-      "score": 2.0,
+      "score": 3.5,
       "evidence": [
         {
-          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+          "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "NFLX",
-      "score": 2,
+      "symbol": "AMZN",
+      "score": 1.0,
       "evidence": [
         {
-          "title": "Netflix taps seasoned WBD execs for new film label",
-          "catalysts": [
-            "merger"
-          ],
-          "has_catalyst": true
+          "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+          "catalysts": [],
+          "has_catalyst": false
         }
       ]
     },
@@ -94,62 +129,16 @@
       ]
     },
     {
-      "symbol": "XYZ",
+      "symbol": "VST",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "COST",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRK",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "TSLA",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Tesla registration data shows mixed November sales in some European markets",
+          "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {
-    "Anthropic (private)": 4
-  }
+  "watch_only": {}
 }
