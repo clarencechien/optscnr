@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01 23:14 UTC",
+  "generated_at": "2026-12-02 17:42 UTC",
   "prereg_date": "2026-09-08",
   "cost_factor": 0.86,
   "min_n": 30,
-  "n_signals": 3345,
+  "n_signals": 3352,
   "n_mature": 1721,
   "overall": {
     "n": 1721,
@@ -688,8 +688,8 @@
     "threshold_pct": 10.0,
     "listed_n": 867,
     "listed_rate": 0.166,
-    "universe_rate": 0.209,
-    "edge_pp": -4.3,
+    "universe_rate": 0.21,
+    "edge_pp": -4.4,
     "verdict_rule": "上榜組 − universe < 5 個百分點（≥100 個上榜標的-日後判）→ 選標的無 edge"
   }
 }
