@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:00:55+00:00",
+ "generated_at": "2026-12-02T12:51:02+00:00",
  "today": "2026-12-02",
  "cadence": "weekly",
  "tldr": [
@@ -57,8 +57,8 @@
   "week_transitions": [],
   "week_alert_days": [],
   "capitulation_backtest": {
-   "trigger_days": 14,
-   "episodes": 8,
+   "trigger_days": 16,
+   "episodes": 10,
    "episode_dates": [
     "2020-03-09",
     "2020-03-19",
@@ -67,21 +67,23 @@
     "2024-07-19",
     "2024-08-05",
     "2026-07-20",
-    "2026-07-29"
+    "2026-07-29",
+    "2026-11-06",
+    "2026-11-17"
    ],
    "horizons": {
     "20d": {
      "n": 8,
      "median_pct": 8.72,
      "mean_pct": 7.31,
-     "baseline_median_pct": 2.2,
+     "baseline_median_pct": 2.12,
      "hit_rate": 0.75
     },
     "60d": {
      "n": 8,
      "median_pct": 13.23,
      "mean_pct": 13.05,
-     "baseline_median_pct": 5.15,
+     "baseline_median_pct": 4.86,
      "hit_rate": 0.88
     }
    }
