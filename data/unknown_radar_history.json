@@ -1,25 +1,4 @@
 {
-  "Nasdaq": {
-    "first_seen": "2026-11-02",
-    "last_seen": "2026-11-25",
-    "consecutive_days": 8,
-    "total_mentions": 18,
-    "ticker": "NDAQ"
-  },
-  "Sanofi": {
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-25",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "SNYNF"
-  },
-  "Beijing": {
-    "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "BGTCF"
-  },
   "Formula": {
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
