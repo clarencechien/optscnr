@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T23:12:26Z",
- "n_days": 60,
+ "generated_at": "2026-12-03T21:46:13Z",
+ "n_days": 61,
  "t8_by_event_answer": {
   "有": {
    "n": 17,
@@ -19,6 +19,16 @@
   }
  },
  "days": [
+  {
+   "market_date": "2026-12-02",
+   "decided_at": "2026-12-02T23:05:02.727Z",
+   "model": "anthropic/claude-opus-5.5",
+   "prompt_version": "v4.2",
+   "llm_called": false,
+   "error": null,
+   "n_candidates": 0,
+   "candidates": []
+  },
   {
    "market_date": "2026-12-01",
    "decided_at": "2026-12-02T00:35:07.332Z",
@@ -119,12 +129,12 @@
      "status": "answered",
      "outcome": {
       "t5": 0.31,
-      "t10": null,
+      "t10": 0.31,
       "t20": null,
       "peak": 0.31,
       "mature": false,
       "verdict": "❌沒噴(峰0.3x)",
-      "filled_at": "2026-12-02"
+      "filled_at": "2026-12-03"
      }
     }
    ]
@@ -214,7 +224,7 @@
       "peak": 0.53,
       "mature": false,
       "verdict": "➖持平(峰0.5x/今0.5x)",
-      "filled_at": "2026-12-02"
+      "filled_at": "2026-12-03"
      }
     }
    ]
