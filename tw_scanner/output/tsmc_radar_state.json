@@ -8247,7 +8247,7 @@
       "t10_excess_smh_pct": 4.19,
       "t20_ret_pct": -2.15,
       "t20_excess_pct": 4.77,
-      "t20_excess_smh_pct": 5.81
+      "t20_excess_smh_pct": 5.95
     }
   },
   {
@@ -8361,7 +8361,7 @@
       "t10_excess_smh_pct": 4.19,
       "t20_ret_pct": -2.15,
       "t20_excess_pct": 4.77,
-      "t20_excess_smh_pct": 5.81
+      "t20_excess_smh_pct": 5.95
     }
   },
   {
@@ -8631,7 +8631,7 @@
       "t10_excess_smh_pct": 4.19,
       "t20_ret_pct": -2.15,
       "t20_excess_pct": 4.77,
-      "t20_excess_smh_pct": 5.81
+      "t20_excess_smh_pct": 5.95
     }
   },
   {
@@ -8859,8 +8859,8 @@
       "t10_ret_pct": -3.76,
       "t10_excess_pct": 2.0,
       "t10_excess_smh_pct": 5.11,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": 2.21,
+      "t20_excess_pct": 4.76,
       "t20_excess_smh_pct": null
     }
   },
@@ -10630,7 +10630,7 @@
       "t5_excess_smh_pct": -7.98,
       "t10_ret_pct": 2.93,
       "t10_excess_pct": 2.46,
-      "t10_excess_smh_pct": 1.64,
+      "t10_excess_smh_pct": 1.8,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -10901,7 +10901,7 @@
       "t5_excess_smh_pct": -7.98,
       "t10_ret_pct": 2.93,
       "t10_excess_pct": 2.46,
-      "t10_excess_smh_pct": 1.64,
+      "t10_excess_smh_pct": 1.8,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -11518,7 +11518,7 @@
       "entry_close": 2030.0,
       "t5_ret_pct": 12.32,
       "t5_excess_pct": 0.94,
-      "t5_excess_smh_pct": 10.65,
+      "t5_excess_smh_pct": 10.81,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t10_excess_smh_pct": null,
@@ -11788,7 +11788,7 @@
       "entry_close": 2030.0,
       "t5_ret_pct": 12.32,
       "t5_excess_pct": 0.94,
-      "t5_excess_smh_pct": 10.65,
+      "t5_excess_smh_pct": 10.81,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t10_excess_smh_pct": null,
@@ -12016,8 +12016,8 @@
       "entry_date": "2026-11-25",
       "benchmark": "0050",
       "entry_close": 2150.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 7.44,
+      "t5_excess_pct": -0.31,
       "t5_excess_smh_pct": null,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
@@ -13020,6 +13020,122 @@
       "entry_date": "2026-12-01",
       "benchmark": "0050",
       "entry_close": 2280.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t5_excess_smh_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t10_excess_smh_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null,
+      "t20_excess_smh_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-03T02:02:26.045167+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "YELLOW",
+        "headline": "export_controls_tariffs:15e(17m) / n2_arizona_ramp:20e(26m) / cowos_capacity:8e / geopolitics:4e / hyperscaler_capex:6e(7m)",
+        "metrics": {
+          "events": {
+            "export_controls_tariffs": 15,
+            "n2_arizona_ramp": 20,
+            "cowos_capacity": 8,
+            "geopolitics": 4,
+            "hyperscaler_capex": 6
+          },
+          "mentions": {
+            "export_controls_tariffs": 17,
+            "n2_arizona_ramp": 26,
+            "cowos_capacity": 8,
+            "geopolitics": 4,
+            "hyperscaler_capex": 7
+          },
+          "scoring": {
+            "export_controls_tariffs": {
+              "events": 15,
+              "mentions": 17,
+              "gate": "zscore",
+              "z": 1.51,
+              "denial": false
+            },
+            "n2_arizona_ramp": {
+              "events": 20,
+              "mentions": 26,
+              "gate": "zscore",
+              "z": 0.68,
+              "denial": true
+            },
+            "cowos_capacity": {
+              "events": 8,
+              "mentions": 8,
+              "gate": "zscore",
+              "z": 1.19,
+              "denial": false
+            },
+            "geopolitics": {
+              "events": 4,
+              "mentions": 4,
+              "gate": "zscore",
+              "z": 0.46,
+              "denial": false
+            },
+            "hyperscaler_capex": {
+              "events": 6,
+              "mentions": 7,
+              "gate": "zscore",
+              "z": 1.22,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[export_controls_tariffs] Chip supply chain warns of broader disruption from new US export controls - Nikkei Asia",
+          "[export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider",
+          "[export_controls_tariffs] TSMC and Samsung pause some chip shipments to China due to tighter US export controls - Digital Watch Observatory",
+          "[n2_arizona_ramp] TSMC’s 2nm Bottleneck Opens Door for Samsung, but Yield Is Key - IT조선",
+          "[n2_arizona_ramp] [News] Samsung 2nm Yields Reportedly at ~55%, Below Mass Production Threshold; Qualcomm May Opt for TSMC - TrendForce",
+          "[n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea",
+          "[cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech",
+          "[cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa",
+          "[cowos_capacity] [News] While TSMC’s CoWoS Faces Supply Shortage, Samsung Reportedly Secures NVIDIA’s 2.5D Advanced Packaging Order - Tre",
+          "[geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy",
+          "[geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times",
+          "[geopolitics] China stages record drills designed to encircle Taiwan - Reuters",
+          "[hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[hyperscaler_capex] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha",
+          "[hyperscaler_capex] Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta - TIKR"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31",
+      "premise": "GREEN",
+      "premise_ts": "2026-11-30T15:40:22.044375+00:00",
+      "ret_pct": 2.21,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-02",
+      "valuation": {
+        "per": 23.21,
+        "per_pct": 30.9,
+        "per_then": 27.01,
+        "per_pct_then": 57.2,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-03",
+      "benchmark": "0050",
+      "entry_close": null,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t5_excess_smh_pct": null,

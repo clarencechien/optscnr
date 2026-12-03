@@ -1,12 +1,12 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-02 12:51 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-03 02:02 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
 ---
 
-# 📬 台股週報 — 2026-12-02
+# 📬 台股週報 — 2026-12-03
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -15,7 +15,7 @@ _README 由 build_readme.py 於 2026-12-02 12:51 UTC 重組；兩區塊各為該
 - 週檢查（2026-12-04）：本週無警報、預算未動 → 等（2026-12-11 再看）。
 - 鋒面 🌧️ DE_RISK（本週未變）。
 - 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -8.3%）；PER 35.0，3 年分位 60 → 58
-- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31
+- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +1.17%、勝率 75%；平均成本 vs 純 DCA +1.87%。
 
 ## 1. 本期機械指示（DCA 規則影子帳本）
@@ -61,16 +61,16 @@ _README 由 build_readme.py 於 2026-12-02 12:51 UTC 重組；兩區塊各為該
 
 ### 2330
 - 前提（最近全模組 2026-11-30）：🟢 GREEN
-- 無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31
+- 無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31
   - 🟢 M1 revenue_acceleration：2026-10 YoY +59.7%, slope +5.01pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +5.5%（1 年第 1 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3666.0M, YoY +65.1%
-  - 🟢 M5 narrative_triggers：export_controls_tariffs:10e(14m) / n2_arizona_ramp:12e(15m) / cowos_capacity:7e / geopolitics:3e / hyperscaler_capex:6e(7m)
+  - 🟡 M5 narrative_triggers：export_controls_tariffs:15e(17m) / n2_arizona_ramp:20e(26m) / cowos_capacity:8e / geopolitics:4e / hyperscaler_capex:6e(7m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 23.2（3 年第 31 百分位；20 日前第 57）；觀察
-- 回填樣本 55 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
+- 回填樣本 56 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
 
 
 ## 4. 賭場 sector（AI 個股，只收資料）
@@ -100,19 +100,19 @@ _README 由 build_readme.py 於 2026-12-02 12:51 UTC 重組；兩區塊各為該
 
 ## 5. 下週日曆
 
-- 2026-12-10（8 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
-- 2027-01-10（39 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2026-12-10（7 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（38 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-02
 - ✅ DCA 帳本：最新 2026-12-02
 - ✅ delta_radar：最新 2026-12-01
-- ✅ tsmc_radar：最新 2026-12-01
+- ✅ tsmc_radar：最新 2026-12-03
 - ✅ 賭場 sector：最新 2026-12-02
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-02T12:51:02+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-03T02:02:28+00:00*
 
 ---
 
@@ -226,11 +226,11 @@ _n 是「該狀態的天數」不是獨立樣本：狀態幾乎不翻的模組�
 
 ---
 
-# TSMC Radar (2330.TW) — 2026-12-01 20:54 UTC
+# TSMC Radar (2330.TW) — 2026-12-03 02:02 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 前提 vs 價格：無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31
+## 前提 vs 價格：無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -238,82 +238,82 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟢 GREEN | export_controls_tariffs:10e(14m) / n2_arizona_ramp:12e(15m) / cowos_capacity:7e / geopolitics:3e / hyperscaler_capex:6e(7m) |
+| M5 narrative_triggers | 🟡 YELLOW | export_controls_tariffs:15e(17m) / n2_arizona_ramp:20e(26m) / cowos_capacity:8e / geopolitics:4e / hyperscaler_capex:6e(7m) |
 
-### M5 narrative_triggers — 🟢 GREEN
+### M5 narrative_triggers — 🟡 YELLOW
 ```json
 {
   "events": {
-    "export_controls_tariffs": 10,
-    "n2_arizona_ramp": 12,
-    "cowos_capacity": 7,
-    "geopolitics": 3,
+    "export_controls_tariffs": 15,
+    "n2_arizona_ramp": 20,
+    "cowos_capacity": 8,
+    "geopolitics": 4,
     "hyperscaler_capex": 6
   },
   "mentions": {
-    "export_controls_tariffs": 14,
-    "n2_arizona_ramp": 15,
-    "cowos_capacity": 7,
-    "geopolitics": 3,
+    "export_controls_tariffs": 17,
+    "n2_arizona_ramp": 26,
+    "cowos_capacity": 8,
+    "geopolitics": 4,
     "hyperscaler_capex": 7
   },
   "scoring": {
     "export_controls_tariffs": {
-      "events": 10,
-      "mentions": 14,
+      "events": 15,
+      "mentions": 17,
       "gate": "zscore",
-      "z": -1.69,
+      "z": 1.51,
       "denial": false
     },
     "n2_arizona_ramp": {
-      "events": 12,
-      "mentions": 15,
+      "events": 20,
+      "mentions": 26,
       "gate": "zscore",
-      "z": -0.9,
-      "denial": false
+      "z": 0.68,
+      "denial": true
     },
     "cowos_capacity": {
-      "events": 7,
-      "mentions": 7,
+      "events": 8,
+      "mentions": 8,
       "gate": "zscore",
-      "z": 0.7,
+      "z": 1.19,
       "denial": false
     },
     "geopolitics": {
-      "events": 3,
-      "mentions": 3,
+      "events": 4,
+      "mentions": 4,
       "gate": "zscore",
-      "z": -0.1,
+      "z": 0.46,
       "denial": false
     },
     "hyperscaler_capex": {
       "events": 6,
       "mentions": 7,
       "gate": "zscore",
-      "z": 1.49,
+      "z": 1.22,
       "denial": false
     }
   }
 }
 ```
+- [export_controls_tariffs] Chip supply chain warns of broader disruption from new US export controls - Nikkei Asia
 - [export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider
 - [export_controls_tariffs] TSMC and Samsung pause some chip shipments to China due to tighter US export controls - Digital Watch Observatory
-- [export_controls_tariffs] China is considering export controls on AI technologies, including banning local companies from using TSMC,... - Yahoo F
-- [n2_arizona_ramp] Samsung's 2nm Yield Approaches 60%, Leveraging Tesla Orders to Challenge TSMC - BigGo Finance
+- [n2_arizona_ramp] TSMC’s 2nm Bottleneck Opens Door for Samsung, but Yield Is Key - IT조선
 - [n2_arizona_ramp] [News] Samsung 2nm Yields Reportedly at ~55%, Below Mass Production Threshold; Qualcomm May Opt for TSMC - TrendForce
-- [n2_arizona_ramp] AMD Zen 6 Olympic Ridge Desktop CPUs Reportedly Slip Past Computex 2027 After A Switch To TSMC’s Performance-Focused N2X
+- [n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea
 - [cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech
 - [cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa
 - [cowos_capacity] [News] While TSMC’s CoWoS Faces Supply Shortage, Samsung Reportedly Secures NVIDIA’s 2.5D Advanced Packaging Order - Tre
 - [geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy
 - [geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times
-- [geopolitics] US Lawmakers Led by McCaul Visit Taiwan After Chinese Drills - Bloomberg.com
+- [geopolitics] China stages record drills designed to encircle Taiwan - Reuters
 - [hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
 - [hyperscaler_capex] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
 - [hyperscaler_capex] Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta - TIKR
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **14** 筆；state 已有 outcomes 的 entry：**83/83**
+- 本次回填 **10** 筆；state 已有 outcomes 的 entry：**84/84**
 - 遠期報酬視窗：T+5/10/20（2330 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-12-31）
@@ -322,7 +322,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M1 | 20 / +2.53 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M2 | 17 / +2.20 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M4 | 16 / +2.30 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M5 | 18 / +2.97 | 33 / +2.18 | 45 | 累積中（GREEN n=18 < 30）；方向對 |
+| M5 | 19 / +3.07 | 33 / +2.18 | 46 | 累積中（GREEN n=19 < 30）；方向對 |
 | M6 | 17 / +2.20 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M8 | 0 / — | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 

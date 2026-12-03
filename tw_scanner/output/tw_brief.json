@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-02T12:51:02+00:00",
- "today": "2026-12-02",
+ "generated_at": "2026-12-03T02:02:28+00:00",
+ "today": "2026-12-03",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-04）：本週無警報、預算未動 → 等（2026-12-11 再看）。",
   "鋒面 🌧️ DE_RISK（本週未變）。",
   "2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -8.3%）；PER 35.0，3 年分位 60 → 58",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +1.17%、勝率 75%；平均成本 vs 純 DCA +1.87%。"
  ],
  "weather": {
   "status": "OK",
   "as_of": "2026-12-02",
-  "age_days": 0,
+  "age_days": 1,
   "regime": "DE_RISK",
   "emoji": "🌧️",
   "score": 0.336,
@@ -92,7 +92,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-02",
-  "age_days": 0,
+  "age_days": 1,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -238,7 +238,7 @@
   "status": "OK",
   "label": "2308",
   "as_of": "2026-12-01",
-  "age_days": 1,
+  "age_days": 2,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -316,8 +316,8 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-01",
-  "age_days": 1,
+  "as_of": "2026-12-03",
+  "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -351,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "GREEN",
-    "headline": "export_controls_tariffs:10e(14m) / n2_arizona_ramp:12e(15m) / cowos_capacity:7e / geopolitics:3e / hyperscaler_capex:6e(7m)",
-    "ts": "2026-12-01T20:54:23.165589+00:00"
+    "status": "YELLOW",
+    "headline": "export_controls_tariffs:15e(17m) / n2_arizona_ramp:20e(26m) / cowos_capacity:8e / geopolitics:4e / hyperscaler_capex:6e(7m)",
+    "ts": "2026-12-03T02:02:26.045167+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -376,12 +376,12 @@
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -0.7%）；PER 23.2，3 年分位 57 → 31",
+   "text": "無背離（前提 GREEN、價格 20 日 +2.2%）；PER 23.2，3 年分位 57 → 31",
    "premise": "GREEN",
    "premise_ts": "2026-11-30T15:40:22.044375+00:00",
-   "ret_pct": -0.65,
+   "ret_pct": 2.21,
    "lookback_sessions": 20,
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "valuation": {
     "per": 23.21,
     "per_pct": 30.9,
@@ -390,12 +390,12 @@
     "history_years": 3
    }
   },
-  "scored_n": 55
+  "scored_n": 56
  },
  "casino": {
   "status": "OK",
   "as_of": "2026-12-02",
-  "age_days": 0,
+  "age_days": 1,
   "rows": [
    {
     "ticker": "3661",
@@ -648,12 +648,12 @@
   {
    "date": "2026-12-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 8
+   "days": 7
   },
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 39
+   "days": 38
   }
  ],
  "checks": [
@@ -675,7 +675,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-01"
+   "text": "tsmc_radar：最新 2026-12-03"
   },
   {
    "level": "ok",
