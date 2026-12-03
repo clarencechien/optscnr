@@ -1,117 +1,135 @@
 {
-  "updated_at": "2026-12-02T16:21:01.683902",
+  "updated_at": "2026-12-03T20:40:58.677047",
   "stats": {
     "total_items": 57,
-    "items_with_company": 17,
-    "items_with_catalyst": 9,
-    "items_both": 3
+    "items_with_company": 19,
+    "items_with_catalyst": 15,
+    "items_both": 6
   },
-  "count": 8,
+  "count": 15,
   "tickers": [
-    "OKTA",
-    "BRK-B",
     "NVDA",
+    "TSLA",
     "AMZN",
-    "JPM",
+    "CRWD",
     "MSFT",
+    "INTC",
+    "NBIS",
+    "COIN",
     "AAPL",
-    "VST"
+    "BRK-B",
+    "ORCL",
+    "ASML",
+    "XYZ",
+    "OKLO",
+    "SNDK"
   ],
   "details": [
     {
-      "symbol": "OKTA",
-      "score": 6,
-      "evidence": [
-        {
-          "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-          "catalysts": [
-            "surged",
-            "sinks",
-            "earnings beat"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "BRK-B",
-      "score": 4.5,
-      "evidence": [
-        {
-          "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-          "catalysts": [
-            "gains"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
-          "catalysts": [
-            "falls"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
       "symbol": "NVDA",
-      "score": 3.5,
+      "score": 2.5,
       "evidence": [
         {
-          "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+          "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+          "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+          "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
           "catalysts": [],
           "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+          "catalysts": [
+            "merger"
+          ],
+          "has_catalyst": true
         }
       ]
     },
     {
       "symbol": "AMZN",
-      "score": 1.0,
+      "score": 2,
       "evidence": [
         {
-          "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "catalysts": [],
-          "has_catalyst": false
+          "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "JPM",
-      "score": 0.5,
+      "symbol": "CRWD",
+      "score": 2,
       "evidence": [
         {
-          "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
-          "catalysts": [],
-          "has_catalyst": false
+          "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+          "catalysts": [
+            "soar"
+          ],
+          "has_catalyst": true
         }
       ]
     },
     {
       "symbol": "MSFT",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+          "catalysts": [
+            "buyout"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Intel CFO says some foundry clients considering equity investment",
+          "catalysts": [
+            "foundry"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Nebius Group climbs 11%, renewing its recent rebound",
+          "catalysts": [
+            "climbs"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -122,23 +140,80 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+          "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "VST",
+      "symbol": "BRK-B",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
+          "title": "How Warren Buffett’s stock-selection strategy can live forever",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "ORCL",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "ASML",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "ASML revises Dutch job cut plan down to 441 from 1,300",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "XYZ",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Eni starts drilling at Venezuela’s Junin 5 oil block",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "OKLO",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Oklo tops most-shorted utilities over $2B market cap",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "SNDK",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Sandisk advances 11% as volatile trading continues",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {}
+  "watch_only": {
+    "Anthropic (private)": 3
+  }
 }
