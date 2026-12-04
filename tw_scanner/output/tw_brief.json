@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:19:35+00:00",
+ "generated_at": "2026-12-04T21:42:09+00:00",
  "today": "2026-12-04",
  "cadence": "weekly",
  "tldr": [
@@ -11,24 +11,18 @@
  ],
  "weather": {
   "status": "OK",
-  "as_of": "2026-12-03",
-  "age_days": 1,
+  "as_of": "2026-12-04",
+  "age_days": 0,
   "regime": "NEUTRAL",
   "emoji": "⛅",
-  "score": 0.306,
+  "score": 0.208,
   "pcts": {
-   "f_spot_20d": 23.8,
-   "tx_delta": 73.0,
-   "retail_mtx": 1.6,
-   "margin_chg": 65.9
+   "f_spot_20d": 26.2,
+   "tx_delta": 89.3,
+   "retail_mtx": 3.2,
+   "margin_chg": 29.4
   },
   "week_path": [
-   {
-    "date": "2026-11-26",
-    "regime": "DE_RISK",
-    "score": -0.099,
-    "alerts": []
-   },
    {
     "date": "2026-11-27",
     "regime": "DE_RISK",
@@ -51,6 +45,12 @@
     "date": "2026-12-03",
     "regime": "NEUTRAL",
     "score": 0.306,
+    "alerts": []
+   },
+   {
+    "date": "2026-12-04",
+    "regime": "NEUTRAL",
+    "score": 0.208,
     "alerts": []
    }
   ],
@@ -97,13 +97,13 @@
  },
  "dca": {
   "status": "OK",
-  "as_of": "2026-12-03",
-  "age_days": 1,
+  "as_of": "2026-12-04",
+  "age_days": 0,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
-   "as_of": "2026-12-03",
-   "last_price": 99.2,
+   "as_of": "2026-12-04",
+   "last_price": 96.4,
    "regime": "NEUTRAL",
    "next_regular_buy": "2027-01-06",
    "this_month_bought": false,
@@ -134,8 +134,8 @@
      "invested": 950000.0,
      "avg_cost": 33.08,
      "avg_cost_vs_plain_pct": 0.0,
-     "return_pct": 199.84,
-     "xirr_pct": 26.97,
+     "return_pct": 191.38,
+     "xirr_pct": 26.25,
      "n_boosts": 0
     },
     "weekly_gate": {
@@ -144,8 +144,8 @@
      "invested": 1020000.0,
      "avg_cost": 33.73,
      "avg_cost_vs_plain_pct": 1.96,
-     "return_pct": 194.11,
-     "xirr_pct": 27.31,
+     "return_pct": 185.81,
+     "xirr_pct": 26.57,
      "n_boosts": 7
     },
     "capitulation_boost": {
@@ -154,8 +154,8 @@
      "invested": 1050000.0,
      "avg_cost": 33.7,
      "avg_cost_vs_plain_pct": 1.87,
-     "return_pct": 194.35,
-     "xirr_pct": 27.09,
+     "return_pct": 186.04,
+     "xirr_pct": 26.37,
      "n_boosts": 10
     },
     "regime_scaled": {
@@ -164,8 +164,8 @@
      "invested": 1045000.0,
      "avg_cost": 33.43,
      "avg_cost_vs_plain_pct": 1.06,
-     "return_pct": 196.75,
-     "xirr_pct": 26.91,
+     "return_pct": 188.37,
+     "xirr_pct": 26.19,
      "n_boosts": 0
     },
     "lump_sum": {
@@ -174,8 +174,8 @@
      "invested": 950000.0,
      "avg_cost": 18.5,
      "avg_cost_vs_plain_pct": -44.07,
-     "return_pct": 436.12,
-     "xirr_pct": 23.65,
+     "return_pct": 420.99,
+     "xirr_pct": 23.2,
      "n_boosts": 0
     }
    },
@@ -184,7 +184,7 @@
    "boost_edge_win_pct": 75
   },
   "last_12m": {
-   "start": "2025-12-03",
+   "start": "2025-12-04",
    "n_periods": 12,
    "rules": {
     "plain": {
@@ -193,8 +193,8 @@
      "invested": 120000.0,
      "avg_cost": 87.12,
      "avg_cost_vs_plain_pct": 0.0,
-     "return_pct": 13.87,
-     "xirr_pct": 27.05,
+     "return_pct": 10.66,
+     "xirr_pct": 20.5,
      "n_boosts": 0
     },
     "weekly_gate": {
@@ -203,8 +203,8 @@
      "invested": 150000.0,
      "avg_cost": 88.72,
      "avg_cost_vs_plain_pct": 1.84,
-     "return_pct": 11.82,
-     "xirr_pct": 25.85,
+     "return_pct": 8.66,
+     "xirr_pct": 18.65,
      "n_boosts": 3
     },
     "capitulation_boost": {
@@ -213,8 +213,8 @@
      "invested": 160000.0,
      "avg_cost": 89.36,
      "avg_cost_vs_plain_pct": 2.57,
-     "return_pct": 11.01,
-     "xirr_pct": 25.44,
+     "return_pct": 7.88,
+     "xirr_pct": 17.89,
      "n_boosts": 4
     },
     "regime_scaled": {
@@ -223,8 +223,8 @@
      "invested": 150000.0,
      "avg_cost": 87.88,
      "avg_cost_vs_plain_pct": 0.87,
-     "return_pct": 12.88,
-     "xirr_pct": 26.81,
+     "return_pct": 9.69,
+     "xirr_pct": 19.87,
      "n_boosts": 0
     },
     "lump_sum": {
@@ -233,8 +233,8 @@
      "invested": 120000.0,
      "avg_cost": 63.75,
      "avg_cost_vs_plain_pct": -26.83,
-     "return_pct": 55.6,
-     "xirr_pct": 56.56,
+     "return_pct": 51.2,
+     "xirr_pct": 51.9,
      "n_boosts": 0
     }
    }
@@ -414,17 +414,17 @@
  },
  "casino": {
   "status": "OK",
-  "as_of": "2026-12-03",
-  "age_days": 1,
+  "as_of": "2026-12-04",
+  "age_days": 0,
   "rows": [
    {
     "ticker": "3661",
     "name": "世芯-KY",
     "bucket": "ASIC",
     "in_0050": false,
-    "close": 4200.0,
-    "ret20_pct": 41.89,
-    "excess20_pct": 39.78,
+    "close": 4220.0,
+    "ret20_pct": 49.12,
+    "excess20_pct": 44.9,
     "yoy_pct": 515.8,
     "yoy_avg_pct": 428.5,
     "yoy_slope_pp": 121.1
@@ -434,21 +434,21 @@
     "name": "台光電",
     "bucket": "CCL",
     "in_0050": true,
-    "close": 4595.0,
-    "ret20_pct": 12.07,
-    "excess20_pct": 9.96,
-    "yoy_pct": 203.1,
-    "yoy_avg_pct": 167.3,
-    "yoy_slope_pp": 36.61
+    "close": 4470.0,
+    "ret20_pct": 17.02,
+    "excess20_pct": 12.8,
+    "yoy_pct": 226.1,
+    "yoy_avg_pct": 199.4,
+    "yoy_slope_pp": 28.63
    },
    {
     "ticker": "3231",
     "name": "緯創",
     "bucket": "機櫃",
     "in_0050": true,
-    "close": 167.0,
-    "ret20_pct": -0.89,
-    "excess20_pct": -3.0,
+    "close": 164.0,
+    "ret20_pct": 2.5,
+    "excess20_pct": -1.72,
     "yoy_pct": 117.6,
     "yoy_avg_pct": 123.7,
     "yoy_slope_pp": -24.46
@@ -458,9 +458,9 @@
     "name": "廣達",
     "bucket": "機櫃",
     "in_0050": true,
-    "close": 278.0,
-    "ret20_pct": -7.33,
-    "excess20_pct": -9.44,
+    "close": 270.0,
+    "ret20_pct": -7.06,
+    "excess20_pct": -11.28,
     "yoy_pct": 104.0,
     "yoy_avg_pct": 119.4,
     "yoy_slope_pp": -36.75
@@ -470,9 +470,9 @@
     "name": "創意",
     "bucket": "ASIC",
     "in_0050": false,
-    "close": 6620.0,
-    "ret20_pct": 3.36,
-    "excess20_pct": 1.25,
+    "close": 6730.0,
+    "ret20_pct": 8.46,
+    "excess20_pct": 4.24,
     "yoy_pct": 127.0,
     "yoy_avg_pct": 111.9,
     "yoy_slope_pp": 7.97
@@ -482,9 +482,9 @@
     "name": "緯穎",
     "bucket": "機櫃",
     "in_0050": true,
-    "close": 1640.0,
-    "ret20_pct": -0.61,
-    "excess20_pct": -2.72,
+    "close": 1550.0,
+    "ret20_pct": -0.32,
+    "excess20_pct": -4.54,
     "yoy_pct": 80.9,
     "yoy_avg_pct": 77.1,
     "yoy_slope_pp": 15.29
@@ -494,9 +494,9 @@
     "name": "智邦",
     "bucket": "網通",
     "in_0050": true,
-    "close": 1720.0,
-    "ret20_pct": 24.64,
-    "excess20_pct": 22.53,
+    "close": 1565.0,
+    "ret20_pct": 22.27,
+    "excess20_pct": 18.05,
     "yoy_pct": 91.2,
     "yoy_avg_pct": 72.2,
     "yoy_slope_pp": 15.87
@@ -506,9 +506,9 @@
     "name": "欣興",
     "bucket": "載板",
     "in_0050": true,
-    "close": 826.0,
-    "ret20_pct": 3.25,
-    "excess20_pct": 1.14,
+    "close": 788.0,
+    "ret20_pct": 8.39,
+    "excess20_pct": 4.17,
     "yoy_pct": 67.6,
     "yoy_avg_pct": 62.8,
     "yoy_slope_pp": 5.68
@@ -518,21 +518,33 @@
     "name": "台積電",
     "bucket": "製造",
     "in_0050": true,
-    "close": 2315.0,
-    "ret20_pct": 3.35,
-    "excess20_pct": 1.24,
+    "close": 2260.0,
+    "ret20_pct": 5.85,
+    "excess20_pct": 1.63,
     "yoy_pct": 59.7,
     "yoy_avg_pct": 55.9,
     "yoy_slope_pp": 3.19
+   },
+   {
+    "ticker": "3324",
+    "name": "雙鴻",
+    "bucket": "散熱",
+    "in_0050": false,
+    "close": 920.0,
+    "ret20_pct": -12.8,
+    "excess20_pct": -17.02,
+    "yoy_pct": 71.3,
+    "yoy_avg_pct": 46.4,
+    "yoy_slope_pp": 24.05
    },
    {
     "ticker": "3711",
     "name": "日月光投控",
     "bucket": "封測",
     "in_0050": true,
-    "close": 588.0,
-    "ret20_pct": 2.8,
-    "excess20_pct": 0.69,
+    "close": 579.0,
+    "ret20_pct": 9.87,
+    "excess20_pct": 5.65,
     "yoy_pct": 47.1,
     "yoy_avg_pct": 46.1,
     "yoy_slope_pp": 0.73
@@ -542,33 +554,21 @@
     "name": "鴻海",
     "bucket": "機櫃",
     "in_0050": true,
-    "close": 228.0,
-    "ret20_pct": -2.98,
-    "excess20_pct": -5.09,
+    "close": 223.0,
+    "ret20_pct": -0.67,
+    "excess20_pct": -4.89,
     "yoy_pct": 45.7,
     "yoy_avg_pct": 45.4,
     "yoy_slope_pp": -3.12
-   },
-   {
-    "ticker": "3324",
-    "name": "雙鴻",
-    "bucket": "散熱",
-    "in_0050": false,
-    "close": 983.0,
-    "ret20_pct": -15.98,
-    "excess20_pct": -18.09,
-    "yoy_pct": 44.7,
-    "yoy_avg_pct": 45.1,
-    "yoy_slope_pp": -11.21
    },
    {
     "ticker": "3017",
     "name": "奇鋐",
     "bucket": "散熱",
     "in_0050": true,
-    "close": 3045.0,
-    "ret20_pct": 18.71,
-    "excess20_pct": 16.6,
+    "close": 2855.0,
+    "ret20_pct": 23.59,
+    "excess20_pct": 19.37,
     "yoy_pct": 34.4,
     "yoy_avg_pct": 44.5,
     "yoy_slope_pp": -9.99
@@ -578,9 +578,9 @@
     "name": "台達電",
     "bucket": "電力",
     "in_0050": true,
-    "close": 1235.0,
-    "ret20_pct": 9.29,
-    "excess20_pct": 7.18,
+    "close": 1200.0,
+    "ret20_pct": 13.74,
+    "excess20_pct": 9.52,
     "yoy_pct": 30.1,
     "yoy_avg_pct": 26.6,
     "yoy_slope_pp": -2.42
@@ -590,9 +590,9 @@
     "name": "光寶科",
     "bucket": "電源",
     "in_0050": true,
-    "close": 230.0,
-    "ret20_pct": 8.75,
-    "excess20_pct": 6.64,
+    "close": 218.0,
+    "ret20_pct": 10.1,
+    "excess20_pct": 5.88,
     "yoy_pct": 32.0,
     "yoy_avg_pct": 26.5,
     "yoy_slope_pp": 3.4
@@ -602,9 +602,9 @@
     "name": "聯發科",
     "bucket": "IC設計",
     "in_0050": true,
-    "close": 3995.0,
-    "ret20_pct": 15.46,
-    "excess20_pct": 13.35,
+    "close": 3850.0,
+    "ret20_pct": 13.57,
+    "excess20_pct": 9.35,
     "yoy_pct": 5.8,
     "yoy_avg_pct": 17.3,
     "yoy_slope_pp": -19.16
@@ -617,51 +617,51 @@
    "first_buy": "2024-01-08",
    "last_buy": "2026-11-06",
    "invested": 175000.0,
-   "basket_value": 438206.0,
-   "basket_return_pct": 150.4,
-   "bench_value": 321224.0,
-   "bench_return_pct": 83.56,
-   "basket_minus_bench_pp": 66.85,
+   "basket_value": 423663.0,
+   "basket_return_pct": 142.09,
+   "bench_value": 312157.0,
+   "bench_return_pct": 78.38,
+   "basket_minus_bench_pp": 63.72,
    "per_ticker_return_pct": {
-    "2330": 99.6,
-    "2308": 132.2,
-    "2317": 24.4,
-    "2382": -1.5,
-    "3231": 35.1,
-    "6669": 76.5,
-    "2454": 167.8,
-    "3661": 36.7,
-    "3443": 305.3,
-    "3017": 271.7,
-    "3324": 33.9,
-    "2301": 77.6,
-    "3711": 201.5,
-    "2383": 484.1,
-    "3037": 342.6,
-    "2345": 119.0
+    "2330": 94.8,
+    "2308": 125.6,
+    "2317": 21.7,
+    "2382": -4.4,
+    "3231": 32.6,
+    "6669": 66.9,
+    "2454": 158.0,
+    "3661": 37.4,
+    "3443": 312.0,
+    "3017": 248.5,
+    "3324": 25.3,
+    "2301": 68.3,
+    "3711": 196.9,
+    "2383": 468.2,
+    "3037": 322.3,
+    "2345": 99.2
    },
    "n_tickers": 16
   },
   "tercile_t20": {
-   "n": 560,
+   "n": 576,
    "horizon": 20,
    "top_tercile": {
-    "n": 186,
-    "excess_avg": -0.41
+    "n": 192,
+    "excess_avg": -0.14
    },
    "bottom_tercile": {
-    "n": 186,
-    "excess_avg": -6.0
+    "n": 192,
+    "excess_avg": -5.77
    },
-   "all_avg": -4.04,
+   "all_avg": -3.77,
    "status": "可讀（n 達門檻）"
   },
   "verdict": {
    "basket": "可讀",
    "rule": "先寫死：籃子 DCA 對 0050 DCA 至少 12 個月；「月營收加速前三分之一 vs 後三分之一」的 T+20 超額各 n≥30 才准下結論。之前一律「累積中」。"
   },
-  "state_n": 848,
-  "scored_n": 560,
+  "state_n": 864,
+  "scored_n": 576,
   "note": "賭場 sector：小部位、預算固定、名單是人挑的、沒有訊號、期望值未證明。只收資料。"
  },
  "calendar": [
@@ -680,12 +680,12 @@
   {
    "level": "ok",
    "label": "天氣台 正常",
-   "text": "天氣台：最新 2026-12-03"
+   "text": "天氣台：最新 2026-12-04"
   },
   {
    "level": "ok",
    "label": "DCA 帳本 正常",
-   "text": "DCA 帳本：最新 2026-12-03"
+   "text": "DCA 帳本：最新 2026-12-04"
   },
   {
    "level": "ok",
@@ -700,7 +700,7 @@
   {
    "level": "ok",
    "label": "賭場 sector 正常",
-   "text": "賭場 sector：最新 2026-12-03"
+   "text": "賭場 sector：最新 2026-12-04"
   }
  ],
  "note": "週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。"
