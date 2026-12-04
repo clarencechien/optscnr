@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03T21:36:35.093545",
+  "updated_at": "2026-12-04T11:06:08.910948",
   "version": "v8.7",
   "stage": 3,
   "price": 138.74000549316406,
   "market_cap_t": 1.826,
   "total_shares_b": 13.16,
   "hard_cap_t": 2.2,
-  "atm_iv": 0.54883263671875,
-  "iv_percentile": 37.3,
-  "pc_ratio": 2.497024241544491,
+  "atm_iv": 0.023447265625,
+  "iv_percentile": 3.4,
+  "pc_ratio": 0.3188337644015989,
   "c_pool_frozen": false,
   "iv_stable": true,
   "gtc_levels_a": [
