@@ -1,5 +1,78 @@
 {
-  "updated_at": "2026-12-03T21:10:21.576780",
-  "count": 0,
-  "blind_spots": []
+  "updated_at": "2026-12-04T10:48:43.001983",
+  "count": 6,
+  "blind_spots": [
+    {
+      "name": "Formula",
+      "ticker": "FORTY",
+      "mentions_today": 2,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
+      "evidence": [
+        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1"
+      ]
+    },
+    {
+      "name": "Nasdaq",
+      "ticker": "NDAQ",
+      "mentions_today": 5,
+      "total_mentions": 5,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
+      ]
+    },
+    {
+      "name": "Delta",
+      "ticker": "DAL",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+        "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say"
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "ticker": "INDO",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+        "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says"
+      ]
+    },
+    {
+      "name": "Beijing",
+      "ticker": "BGTCF",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+        "U.S. lawmakers set to vote on shutting Chinese automakers out of American market"
+      ]
+    },
+    {
+      "name": "GameStop",
+      "ticker": "GME-WT",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are an",
+        "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are an"
+      ]
+    }
+  ]
 }

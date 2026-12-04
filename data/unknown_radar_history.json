@@ -1,9 +1,9 @@
 {
   "Formula": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-04",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "FORTY"
   },
   "Starlink": {
@@ -26,5 +26,40 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "PHAR"
+  },
+  "Delta": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "DAL"
+  },
+  "Indonesia": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "INDO"
+  },
+  "Nasdaq": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "consecutive_days": 1,
+    "total_mentions": 5,
+    "ticker": "NDAQ"
+  },
+  "Beijing": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "BGTCF"
+  },
+  "GameStop": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "GME-WT"
   }
 }
