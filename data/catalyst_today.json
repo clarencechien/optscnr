@@ -1,146 +1,93 @@
 {
-  "updated_at": "2026-12-03T20:40:58.677047",
+  "updated_at": "2026-12-05T02:36:22.067036",
   "stats": {
     "total_items": 57,
-    "items_with_company": 19,
-    "items_with_catalyst": 15,
-    "items_both": 6
+    "items_with_company": 20,
+    "items_with_catalyst": 7,
+    "items_both": 1
   },
-  "count": 15,
+  "count": 8,
   "tickers": [
     "NVDA",
-    "TSLA",
-    "AMZN",
-    "CRWD",
-    "MSFT",
-    "INTC",
-    "NBIS",
-    "COIN",
-    "AAPL",
+    "TSM",
+    "GOLD",
+    "CRM",
+    "TGT",
     "BRK-B",
     "ORCL",
-    "ASML",
-    "XYZ",
-    "OKLO",
-    "SNDK"
+    "BA"
   ],
   "details": [
     {
       "symbol": "NVDA",
-      "score": 2.5,
+      "score": 7.5,
       "evidence": [
         {
-          "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+          "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+          "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "TSLA",
-      "score": 2,
+      "symbol": "TSM",
+      "score": 1.0,
       "evidence": [
         {
-          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-          "catalysts": [
-            "merger"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "score": 2,
-      "evidence": [
+          "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+          "catalysts": [],
+          "has_catalyst": false
+        },
         {
-          "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "CRWD",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-          "catalysts": [
-            "soar"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "MSFT",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-          "catalysts": [
-            "buyout"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Intel CFO says some foundry clients considering equity investment",
-          "catalysts": [
-            "foundry"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "NBIS",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Nebius Group climbs 11%, renewing its recent rebound",
-          "catalysts": [
-            "climbs"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "COIN",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "title": "TSMC says it has not increased investment in Arizona factory",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AAPL",
+      "symbol": "GOLD",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "CRM",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+          "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce ",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TGT",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -151,7 +98,7 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "How Warren Buffett’s stock-selection strategy can live forever",
+          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -169,44 +116,11 @@
       ]
     },
     {
-      "symbol": "ASML",
+      "symbol": "BA",
       "score": 0.5,
       "evidence": [
         {
-          "title": "ASML revises Dutch job cut plan down to 441 from 1,300",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "XYZ",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Eni starts drilling at Venezuela’s Junin 5 oil block",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "OKLO",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Oklo tops most-shorted utilities over $2B market cap",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "SNDK",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Sandisk advances 11% as volatile trading continues",
+          "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -214,6 +128,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 3
+    "OpenAI (private)": 2,
+    "Anthropic (private)": 1
   }
 }
