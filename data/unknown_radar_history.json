@@ -61,5 +61,47 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "GME-WT"
+  },
+  "Arizona": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "AZASF"
+  },
+  "Business": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "BFST"
+  },
+  "Ferrari": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "RACE"
+  },
+  "Vanguard": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "VGES"
+  },
+  "Schwab": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "SCHW-PJ"
+  },
+  "Fidelity": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "FIS"
   }
 }

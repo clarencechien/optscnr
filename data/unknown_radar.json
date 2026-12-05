@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-04T10:48:43.001983",
+  "updated_at": "2026-12-05T03:05:01.710826",
   "count": 6,
   "blind_spots": [
     {
-      "name": "Formula",
-      "ticker": "FORTY",
-      "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
-      "is_strong": true,
-      "evidence": [
-        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1"
-      ]
-    },
-    {
-      "name": "Nasdaq",
-      "ticker": "NDAQ",
-      "mentions_today": 5,
-      "total_mentions": 5,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-        "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
-      ]
-    },
-    {
-      "name": "Delta",
-      "ticker": "DAL",
+      "name": "Arizona",
+      "ticker": "AZASF",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-        "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say"
+        "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "TSMC says it has not increased investment in Arizona factory"
       ]
     },
     {
-      "name": "Indonesia",
-      "ticker": "INDO",
+      "name": "Business",
+      "ticker": "BFST",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-        "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says"
+        "Business leaders warn AI boom could be leaving Black Americans behind",
+        "Business leaders warn AI boom could be leaving Black Americans behind"
       ]
     },
     {
-      "name": "Beijing",
-      "ticker": "BGTCF",
+      "name": "Ferrari",
+      "ticker": "RACE",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-        "U.S. lawmakers set to vote on shutting Chinese automakers out of American market"
+        "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team ",
+        "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team "
       ]
     },
     {
-      "name": "GameStop",
-      "ticker": "GME-WT",
+      "name": "Vanguard",
+      "ticker": "VGES",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are an",
-        "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are an"
+        "Vanguard developing target-date fund with private assets for 401(k) savers",
+        "Vanguard developing target-date fund with private assets for 401(k) savers"
+      ]
+    },
+    {
+      "name": "Schwab",
+      "ticker": "SCHW-PJ",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals"
+      ]
+    },
+    {
+      "name": "Fidelity",
+      "ticker": "FIS",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals"
       ]
     }
   ]
