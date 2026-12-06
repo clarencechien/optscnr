@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:49:00+00:00",
- "today": "2026-12-05",
+ "generated_at": "2026-12-06T10:52:24+00:00",
+ "today": "2026-12-06",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-04）：本週無警報、預算未動 → 等（2026-12-11 再看）。",
@@ -12,7 +12,7 @@
  "weather": {
   "status": "OK",
   "as_of": "2026-12-04",
-  "age_days": 1,
+  "age_days": 2,
   "regime": "NEUTRAL",
   "emoji": "⛅",
   "score": 0.208,
@@ -98,7 +98,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-04",
-  "age_days": 1,
+  "age_days": 2,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -243,7 +243,7 @@
  "delta": {
   "status": "OK",
   "label": "2308",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
@@ -278,9 +278,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "capex_cut:5e / vr300_delay:15e(22m) / debt_financed_capex:15e(16m) / lc_psu_competition:0e",
-    "ts": "2026-12-05T11:09:59.703596+00:00"
+    "status": "GREEN",
+    "headline": "capex_cut:4e(6m) / vr300_delay:16e(21m) / debt_financed_capex:13e(14m) / lc_psu_competition:0e",
+    "ts": "2026-12-06T10:52:22.862789+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -323,7 +323,7 @@
   "status": "OK",
   "label": "2330",
   "as_of": "2026-12-05",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -401,7 +401,7 @@
  "casino": {
   "status": "OK",
   "as_of": "2026-12-04",
-  "age_days": 1,
+  "age_days": 2,
   "rows": [
    {
     "ticker": "3661",
@@ -654,12 +654,12 @@
   {
    "date": "2026-12-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 5
+   "days": 4
   },
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 36
+   "days": 35
   }
  ],
  "checks": [
@@ -676,7 +676,7 @@
   {
    "level": "ok",
    "label": "delta_radar 正常",
-   "text": "delta_radar：最新 2026-12-05"
+   "text": "delta_radar：最新 2026-12-06"
   },
   {
    "level": "ok",

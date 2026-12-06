@@ -1,4 +1,4 @@
-# Delta Radar (2308.TW) — 2026-12-05 11:10 UTC
+# Delta Radar (2308.TW) — 2026-12-06 10:52 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
@@ -10,43 +10,43 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:5e / vr300_delay:15e(22m) / debt_financed_capex:15e(16m) / lc_psu_competition:0e |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:4e(6m) / vr300_delay:16e(21m) / debt_financed_capex:13e(14m) / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
-    "capex_cut": 5,
-    "vr300_delay": 15,
-    "debt_financed_capex": 15,
+    "capex_cut": 4,
+    "vr300_delay": 16,
+    "debt_financed_capex": 13,
     "lc_psu_competition": 0
   },
   "mentions": {
-    "capex_cut": 5,
-    "vr300_delay": 22,
-    "debt_financed_capex": 16,
+    "capex_cut": 6,
+    "vr300_delay": 21,
+    "debt_financed_capex": 14,
     "lc_psu_competition": 0
   },
   "scoring": {
     "capex_cut": {
-      "events": 5,
-      "mentions": 5,
+      "events": 4,
+      "mentions": 6,
       "gate": "zscore",
-      "z": 0.58,
+      "z": 0.07,
       "denial": false
     },
     "vr300_delay": {
-      "events": 15,
-      "mentions": 22,
+      "events": 16,
+      "mentions": 21,
       "gate": "zscore",
-      "z": 1.06,
+      "z": 1.16,
       "denial": true
     },
     "debt_financed_capex": {
-      "events": 15,
-      "mentions": 16,
+      "events": 13,
+      "mentions": 14,
       "gate": "zscore",
-      "z": 2.06,
+      "z": 0.82,
       "denial": false
     },
     "lc_psu_competition": {
@@ -60,17 +60,17 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 }
 ```
 - [capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
-- [capex_cut] The AI trade is at a 'critical' crossroads as rising rates threaten a capex slowdown, AllianceBernstein says - Business 
 - [capex_cut] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
+- [capex_cut] The AI trade is at a 'critical' crossroads as rising rates threaten a capex slowdown, AllianceBernstein says - Business 
+- [vr300_delay] Nvidia Kyber Galaxy Orbital AI Rack Swaps Cables for Circuit Board Tied to Reported Kyber Delay - Tech Times
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
-- [vr300_delay] Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes - Yahoo Finance
 - [debt_financed_capex] AI’s $5.8T bill: Negative free cash flow, rising debt, and two AI labs (SPY:NYSEARCA) - Seeking Alpha
-- [debt_financed_capex] AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
+- [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **5** 筆；state 已有 outcomes 的 entry：**181/181**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**182/182**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -80,7 +80,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 35 / -10.42 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 30 / -10.16 | 27 / -8.93 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M4 | 47 / -9.54 | 1 / +7.18 | 1 | 無法判定（狀態翻轉 1 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 70 / -7.52 | 65 / -10.55 | 58 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 70 / -7.52 | 65 / -10.55 | 59 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 0 / — | 40 / -7.49 | 5 | 樣本不足（缺一側 cohort） |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
