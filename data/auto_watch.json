@@ -1,239 +1,140 @@
 {
-  "updated_at": "2026-11-29T03:44:27.540001",
+  "updated_at": "2026-12-06T03:57:43.540587",
   "criteria": {
     "MIN_MARKET_CAP": 15000000000.0,
     "MAX_PCT_FROM_52W_LOW": 1.8,
     "MIN_AVG_VOLUME": 5000000.0,
     "MIN_VOL_RATIO_20D": 1.2
   },
-  "count": 25,
+  "count": 14,
   "tickers": [
     "NVDA",
     "MCHP",
     "XEL",
-    "CVS",
-    "GOOGL",
-    "GOOG",
-    "SO",
-    "RDDT",
-    "VST",
-    "CNP",
     "AVGO",
-    "VRT",
-    "KLAC",
-    "FCX",
-    "FOXA",
-    "KDP",
-    "LRCX",
+    "SO",
+    "CVS",
     "KIM",
-    "COHR",
+    "PM",
+    "KDP",
+    "FOXA",
     "UNH",
-    "OXY",
-    "ANET",
+    "COHR",
     "XYZ",
-    "INTC",
-    "TXN"
+    "ANET"
   ],
   "details": [
     {
       "symbol": "NVDA",
-      "price": 150.49,
-      "pct_from_52w_low": 1.21,
-      "vol_ratio_20d": 2.17,
-      "market_cap_b": 3633.9,
-      "score": 18.79
+      "price": 138.81,
+      "pct_from_52w_low": 1.11,
+      "vol_ratio_20d": 2.31,
+      "market_cap_b": 3351.8,
+      "score": 20.39
     },
     {
       "symbol": "MCHP",
-      "price": 60.37,
-      "pct_from_52w_low": 1.15,
-      "vol_ratio_20d": 1.62,
-      "market_cap_b": 32.9,
-      "score": 16.63
+      "price": 62.5,
+      "pct_from_52w_low": 1.17,
+      "vol_ratio_20d": 1.47,
+      "market_cap_b": 34.0,
+      "score": 15.66
     },
     {
       "symbol": "XEL",
-      "price": 81.47,
+      "price": 81.76,
       "pct_from_52w_low": 1.19,
-      "vol_ratio_20d": 1.54,
-      "market_cap_b": 52.3,
-      "score": 15.84
-    },
-    {
-      "symbol": "CVS",
-      "price": 82.61,
-      "pct_from_52w_low": 1.19,
-      "vol_ratio_20d": 1.54,
-      "market_cap_b": 105.7,
-      "score": 15.81
-    },
-    {
-      "symbol": "GOOGL",
-      "price": 274.96,
-      "pct_from_52w_low": 1.05,
-      "vol_ratio_20d": 1.24,
-      "market_cap_b": 3380.4,
-      "score": 15.73
-    },
-    {
-      "symbol": "GOOG",
-      "price": 272.44,
-      "pct_from_52w_low": 1.05,
-      "vol_ratio_20d": 1.22,
-      "market_cap_b": 3349.4,
-      "score": 15.63
-    },
-    {
-      "symbol": "SO",
-      "price": 95.04,
-      "pct_from_52w_low": 1.16,
-      "vol_ratio_20d": 1.37,
-      "market_cap_b": 110.7,
-      "score": 15.2
-    },
-    {
-      "symbol": "RDDT",
-      "price": 93.83,
-      "pct_from_52w_low": 1.11,
-      "vol_ratio_20d": 1.24,
-      "market_cap_b": 18.1,
+      "vol_ratio_20d": 1.4,
+      "market_cap_b": 52.5,
       "score": 15.09
     },
     {
-      "symbol": "VST",
-      "price": 122.65,
-      "pct_from_52w_low": 1.11,
-      "vol_ratio_20d": 1.23,
-      "market_cap_b": 41.6,
-      "score": 15.08
-    },
-    {
-      "symbol": "CNP",
-      "price": 40.18,
-      "pct_from_52w_low": 1.1,
-      "vol_ratio_20d": 1.22,
-      "market_cap_b": 26.6,
-      "score": 15.04
-    },
-    {
       "symbol": "AVGO",
-      "price": 312.34,
-      "pct_from_52w_low": 1.12,
-      "vol_ratio_20d": 1.23,
-      "market_cap_b": 1491.0,
-      "score": 14.89
+      "price": 317.18,
+      "pct_from_52w_low": 1.14,
+      "vol_ratio_20d": 1.21,
+      "market_cap_b": 1514.1,
+      "score": 14.66
     },
     {
-      "symbol": "VRT",
-      "price": 178.71,
-      "pct_from_52w_low": 1.21,
-      "vol_ratio_20d": 1.25,
-      "market_cap_b": 68.8,
-      "score": 14.15
+      "symbol": "SO",
+      "price": 95.82,
+      "pct_from_52w_low": 1.17,
+      "vol_ratio_20d": 1.21,
+      "market_cap_b": 111.6,
+      "score": 14.33
     },
     {
-      "symbol": "KLAC",
-      "price": 140.86,
-      "pct_from_52w_low": 1.22,
-      "vol_ratio_20d": 1.26,
-      "market_cap_b": 183.5,
-      "score": 14.06
-    },
-    {
-      "symbol": "FCX",
-      "price": 50.77,
-      "pct_from_52w_low": 1.2,
-      "vol_ratio_20d": 1.2,
-      "market_cap_b": 72.9,
-      "score": 14.02
-    },
-    {
-      "symbol": "FOXA",
-      "price": 65.62,
-      "pct_from_52w_low": 1.36,
-      "vol_ratio_20d": 1.5,
-      "market_cap_b": 37.3,
-      "score": 13.91
-    },
-    {
-      "symbol": "KDP",
-      "price": 35.45,
-      "pct_from_52w_low": 1.42,
-      "vol_ratio_20d": 1.63,
-      "market_cap_b": 50.6,
-      "score": 13.9
-    },
-    {
-      "symbol": "LRCX",
-      "price": 192.69,
-      "pct_from_52w_low": 1.26,
-      "vol_ratio_20d": 1.3,
-      "market_cap_b": 240.7,
-      "score": 13.9
+      "symbol": "CVS",
+      "price": 86.05,
+      "pct_from_52w_low": 1.24,
+      "vol_ratio_20d": 1.32,
+      "market_cap_b": 110.1,
+      "score": 14.24
     },
     {
       "symbol": "KIM",
-      "price": 26.03,
-      "pct_from_52w_low": 1.32,
-      "vol_ratio_20d": 1.33,
-      "market_cap_b": 17.3,
-      "score": 13.48
+      "price": 25.38,
+      "pct_from_52w_low": 1.28,
+      "vol_ratio_20d": 1.32,
+      "market_cap_b": 16.9,
+      "score": 13.75
     },
     {
-      "symbol": "COHR",
-      "price": 223.79,
+      "symbol": "PM",
+      "price": 190.62,
+      "pct_from_52w_low": 1.3,
+      "vol_ratio_20d": 1.21,
+      "market_cap_b": 297.1,
+      "score": 13.06
+    },
+    {
+      "symbol": "KDP",
+      "price": 35.16,
       "pct_from_52w_low": 1.41,
-      "vol_ratio_20d": 1.5,
-      "market_cap_b": 44.1,
-      "score": 13.36
+      "vol_ratio_20d": 1.43,
+      "market_cap_b": 50.2,
+      "score": 13.0
+    },
+    {
+      "symbol": "FOXA",
+      "price": 68.37,
+      "pct_from_52w_low": 1.41,
+      "vol_ratio_20d": 1.37,
+      "market_cap_b": 38.8,
+      "score": 12.72
     },
     {
       "symbol": "UNH",
-      "price": 351.41,
-      "pct_from_52w_low": 1.37,
-      "vol_ratio_20d": 1.28,
-      "market_cap_b": 314.9,
-      "score": 12.66
-    },
-    {
-      "symbol": "OXY",
-      "price": 54.17,
-      "pct_from_52w_low": 1.4,
-      "vol_ratio_20d": 1.21,
-      "market_cap_b": 54.2,
-      "score": 12.08
-    },
-    {
-      "symbol": "ANET",
-      "price": 174.73,
-      "pct_from_52w_low": 1.51,
+      "price": 362.16,
+      "pct_from_52w_low": 1.41,
       "vol_ratio_20d": 1.32,
-      "market_cap_b": 220.8,
-      "score": 11.46
+      "market_cap_b": 324.5,
+      "score": 12.44
+    },
+    {
+      "symbol": "COHR",
+      "price": 244.3,
+      "pct_from_52w_low": 1.52,
+      "vol_ratio_20d": 1.41,
+      "market_cap_b": 48.1,
+      "score": 11.8
     },
     {
       "symbol": "XYZ",
-      "price": 77.68,
-      "pct_from_52w_low": 1.61,
-      "vol_ratio_20d": 1.36,
-      "market_cap_b": 47.0,
-      "score": 10.68
+      "price": 76.94,
+      "pct_from_52w_low": 1.6,
+      "vol_ratio_20d": 1.24,
+      "market_cap_b": 46.5,
+      "score": 10.23
     },
     {
-      "symbol": "INTC",
-      "price": 57.4,
-      "pct_from_52w_low": 1.64,
-      "vol_ratio_20d": 1.33,
-      "market_cap_b": 305.1,
-      "score": 10.24
-    },
-    {
-      "symbol": "TXN",
-      "price": 281.85,
-      "pct_from_52w_low": 1.69,
-      "vol_ratio_20d": 1.23,
-      "market_cap_b": 257.5,
-      "score": 9.24
+      "symbol": "ANET",
+      "price": 196.05,
+      "pct_from_52w_low": 1.7,
+      "vol_ratio_20d": 1.21,
+      "market_cap_b": 247.7,
+      "score": 9.06
     }
   ]
 }
