@@ -1,77 +1,41 @@
 {
-  "updated_at": "2026-12-05T03:05:01.710826",
-  "count": 6,
+  "updated_at": "2026-12-07T02:53:29.020947",
+  "count": 3,
   "blind_spots": [
     {
-      "name": "Arizona",
-      "ticker": "AZASF",
+      "name": "Formula",
+      "ticker": "FORTY",
       "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
+      "total_mentions": 6,
+      "consecutive_days": 3,
+      "is_strong": true,
       "evidence": [
-        "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-        "TSMC says it has not increased investment in Arizona factory"
+        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1"
+      ]
+    },
+    {
+      "name": "Beijing",
+      "ticker": "BGTCF",
+      "mentions_today": 2,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
+      "evidence": [
+        "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+        "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown"
       ]
     },
     {
       "name": "Business",
       "ticker": "BFST",
       "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
       "evidence": [
         "Business leaders warn AI boom could be leaving Black Americans behind",
         "Business leaders warn AI boom could be leaving Black Americans behind"
-      ]
-    },
-    {
-      "name": "Ferrari",
-      "ticker": "RACE",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team ",
-        "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team "
-      ]
-    },
-    {
-      "name": "Vanguard",
-      "ticker": "VGES",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Vanguard developing target-date fund with private assets for 401(k) savers",
-        "Vanguard developing target-date fund with private assets for 401(k) savers"
-      ]
-    },
-    {
-      "name": "Schwab",
-      "ticker": "SCHW-PJ",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals"
-      ]
-    },
-    {
-      "name": "Fidelity",
-      "ticker": "FIS",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals"
       ]
     }
   ]
