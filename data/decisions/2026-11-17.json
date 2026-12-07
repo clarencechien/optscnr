@@ -63,11 +63,11 @@
       "outcome": {
         "t5": 0.45,
         "t10": 0.53,
-        "t20": null,
+        "t20": 0.16,
         "peak": 0.53,
-        "mature": false,
-        "verdict": "➖持平(峰0.5x/今0.5x)",
-        "filled_at": "2026-12-04"
+        "mature": true,
+        "verdict": "➖持平(峰0.5x/今0.2x)",
+        "filled_at": "2026-12-07"
       }
     }
   ],
