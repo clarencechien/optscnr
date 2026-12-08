@@ -6,13 +6,6 @@
     "total_mentions": 6,
     "ticker": "FORTY"
   },
-  "Starlink": {
-    "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
-    "consecutive_days": 1,
-    "total_mentions": 5,
-    "ticker": "OTAI-UN"
-  },
   "Xpeng": {
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
@@ -43,9 +36,9 @@
   },
   "Nasdaq": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "consecutive_days": 1,
-    "total_mentions": 5,
+    "last_seen": "2026-12-08",
+    "consecutive_days": 2,
+    "total_mentions": 7,
     "ticker": "NDAQ"
   },
   "Beijing": {
@@ -103,5 +96,12 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "FIS"
+  },
+  "German": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "GABC"
   }
 }

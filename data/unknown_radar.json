@@ -1,41 +1,29 @@
 {
-  "updated_at": "2026-12-07T02:53:29.020947",
-  "count": 3,
+  "updated_at": "2026-12-08T07:16:34.747501",
+  "count": 2,
   "blind_spots": [
     {
-      "name": "Formula",
-      "ticker": "FORTY",
+      "name": "Nasdaq",
+      "ticker": "NDAQ",
       "mentions_today": 2,
-      "total_mentions": 6,
-      "consecutive_days": 3,
-      "is_strong": true,
-      "evidence": [
-        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-        "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1"
-      ]
-    },
-    {
-      "name": "Beijing",
-      "ticker": "BGTCF",
-      "mentions_today": 2,
-      "total_mentions": 4,
+      "total_mentions": 7,
       "consecutive_days": 2,
       "is_strong": true,
       "evidence": [
-        "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-        "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown"
+        "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "SEGG Media gets Nasdaq compliance warning over delayed Q3 filing"
       ]
     },
     {
-      "name": "Business",
-      "ticker": "BFST",
+      "name": "German",
+      "ticker": "GABC",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
-      "is_strong": true,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
       "evidence": [
-        "Business leaders warn AI boom could be leaving Black Americans behind",
-        "Business leaders warn AI boom could be leaving Black Americans behind"
+        "Mercedes staff agree to work more without extra pay to keep German factories open",
+        "Mercedes staff agree to work more without extra pay to keep German factories open"
       ]
     }
   ]
