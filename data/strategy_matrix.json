@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08 07:50 UTC",
+  "generated_at": "2026-12-08 23:14 UTC",
   "prereg_date": "2026-09-08",
   "cost_factor": 0.86,
   "min_n": 30,
-  "n_signals": 3440,
-  "n_mature": 1778,
+  "n_signals": 3449,
+  "n_mature": 1792,
   "overall": {
-    "n": 1778,
-    "events": 982,
+    "n": 1792,
+    "events": 991,
     "hit": 0.11,
     "ev": {
-      "A_hold": 0.812,
-      "B_half2x": 0.79,
-      "C_bound": 0.86,
-      "half3x": 0.799,
-      "rungs248": 0.795,
-      "stop_half": 0.865
+      "A_hold": 0.81,
+      "B_half2x": 0.789,
+      "C_bound": 0.859,
+      "half3x": 0.797,
+      "rungs248": 0.794,
+      "stop_half": 0.864
     },
     "ev_event_weighted": {
-      "A_hold": 0.808,
-      "B_half2x": 0.784,
-      "C_bound": 0.855,
-      "half3x": 0.797,
-      "rungs248": 0.79,
-      "stop_half": 0.862
+      "A_hold": 0.806,
+      "B_half2x": 0.782,
+      "C_bound": 0.853,
+      "half3x": 0.794,
+      "rungs248": 0.789,
+      "stop_half": 0.86
     },
     "best": "stop_half"
   },
@@ -50,24 +50,24 @@
     "best": "C_bound"
   },
   "oos_all": {
-    "n": 1023,
-    "events": 519,
-    "hit": 0.061,
+    "n": 1037,
+    "events": 528,
+    "hit": 0.063,
     "ev": {
-      "A_hold": 0.613,
-      "B_half2x": 0.615,
-      "C_bound": 0.668,
-      "half3x": 0.615,
-      "rungs248": 0.614,
+      "A_hold": 0.612,
+      "B_half2x": 0.616,
+      "C_bound": 0.669,
+      "half3x": 0.614,
+      "rungs248": 0.613,
       "stop_half": 0.726
     },
     "ev_event_weighted": {
-      "A_hold": 0.638,
+      "A_hold": 0.637,
       "B_half2x": 0.63,
       "C_bound": 0.692,
-      "half3x": 0.633,
-      "rungs248": 0.632,
-      "stop_half": 0.739
+      "half3x": 0.632,
+      "rungs248": 0.631,
+      "stop_half": 0.738
     },
     "best": "stop_half"
   },
@@ -125,10 +125,10 @@
       "n": 497
     },
     "2026-11": {
-      "A_hold": 0.476,
-      "B_half2x": 0.487,
-      "C_bound": 0.573,
-      "n": 243
+      "A_hold": 0.481,
+      "B_half2x": 0.498,
+      "C_bound": 0.579,
+      "n": 257
     }
   },
   "cells": [
@@ -146,24 +146,24 @@
       "tier": "lottery",
       "tier_label": "樂透<1.5",
       "dte": "21-45",
-      "n": 100,
-      "events": 80,
-      "hit": 0.26,
+      "n": 101,
+      "events": 81,
+      "hit": 0.257,
       "ev": {
-        "A_hold": 1.366,
-        "B_half2x": 1.039,
-        "C_bound": 1.366,
-        "half3x": 1.108,
-        "rungs248": 1.041,
-        "stop_half": 1.126
+        "A_hold": 1.362,
+        "B_half2x": 1.037,
+        "C_bound": 1.362,
+        "half3x": 1.106,
+        "rungs248": 1.04,
+        "stop_half": 1.119
       },
       "ev_event_weighted": {
-        "A_hold": 1.311,
-        "B_half2x": 1.008,
-        "C_bound": 1.311,
-        "half3x": 1.079,
-        "rungs248": 1.022,
-        "stop_half": 1.131
+        "A_hold": 1.306,
+        "B_half2x": 1.006,
+        "C_bound": 1.306,
+        "half3x": 1.077,
+        "rungs248": 1.021,
+        "stop_half": 1.123
       },
       "best": "A_hold",
       "status": "可用"
@@ -173,24 +173,24 @@
       "tier": "lottery",
       "tier_label": "樂透<1.5",
       "dte": "46-120",
-      "n": 213,
-      "events": 159,
-      "hit": 0.113,
+      "n": 214,
+      "events": 160,
+      "hit": 0.112,
       "ev": {
-        "A_hold": 0.718,
-        "B_half2x": 0.713,
-        "C_bound": 0.718,
-        "half3x": 0.724,
-        "rungs248": 0.716,
-        "stop_half": 0.817
+        "A_hold": 0.715,
+        "B_half2x": 0.71,
+        "C_bound": 0.715,
+        "half3x": 0.721,
+        "rungs248": 0.713,
+        "stop_half": 0.816
       },
       "ev_event_weighted": {
-        "A_hold": 0.735,
-        "B_half2x": 0.73,
-        "C_bound": 0.735,
-        "half3x": 0.741,
-        "rungs248": 0.734,
-        "stop_half": 0.823
+        "A_hold": 0.732,
+        "B_half2x": 0.726,
+        "C_bound": 0.732,
+        "half3x": 0.737,
+        "rungs248": 0.731,
+        "stop_half": 0.821
       },
       "best": "stop_half",
       "status": "可用"
@@ -236,24 +236,24 @@
       "tier": "mid",
       "tier_label": "中間1.5-3",
       "dte": "21-45",
-      "n": 28,
-      "events": 27,
-      "hit": 0.179,
+      "n": 29,
+      "events": 28,
+      "hit": 0.172,
       "ev": {
-        "A_hold": 0.907,
-        "B_half2x": 0.883,
-        "C_bound": 1.037,
-        "half3x": 0.864,
-        "rungs248": 0.892,
-        "stop_half": 1.037
+        "A_hold": 0.887,
+        "B_half2x": 0.864,
+        "C_bound": 1.018,
+        "half3x": 0.846,
+        "rungs248": 0.872,
+        "stop_half": 1.018
       },
       "ev_event_weighted": {
-        "A_hold": 0.883,
-        "B_half2x": 0.858,
-        "C_bound": 1.017,
-        "half3x": 0.839,
-        "rungs248": 0.867,
-        "stop_half": 1.017
+        "A_hold": 0.863,
+        "B_half2x": 0.839,
+        "C_bound": 0.999,
+        "half3x": 0.82,
+        "rungs248": 0.848,
+        "stop_half": 0.999
       },
       "best": "C_bound",
       "status": "累積中"
@@ -353,24 +353,24 @@
       "tier": "heavy",
       "tier_label": "實彈>3",
       "dte": "46-120",
-      "n": 61,
-      "events": 45,
-      "hit": 0.246,
+      "n": 62,
+      "events": 46,
+      "hit": 0.258,
       "ev": {
-        "A_hold": 0.875,
-        "B_half2x": 0.921,
-        "C_bound": 0.901,
-        "half3x": 0.887,
-        "rungs248": 0.901,
-        "stop_half": 0.965
+        "A_hold": 0.867,
+        "B_half2x": 0.926,
+        "C_bound": 0.9,
+        "half3x": 0.879,
+        "rungs248": 0.9,
+        "stop_half": 0.969
       },
       "ev_event_weighted": {
-        "A_hold": 0.926,
-        "B_half2x": 0.892,
-        "C_bound": 0.913,
-        "half3x": 0.943,
-        "rungs248": 0.913,
-        "stop_half": 0.935
+        "A_hold": 0.915,
+        "B_half2x": 0.899,
+        "C_bound": 0.911,
+        "half3x": 0.931,
+        "rungs248": 0.911,
+        "stop_half": 0.941
       },
       "best": "stop_half",
       "status": "可用"
@@ -443,24 +443,24 @@
       "tier": "lottery",
       "tier_label": "樂透<1.5",
       "dte": "46-120",
-      "n": 436,
-      "events": 297,
-      "hit": 0.062,
+      "n": 441,
+      "events": 301,
+      "hit": 0.066,
       "ev": {
-        "A_hold": 0.627,
-        "B_half2x": 0.638,
-        "C_bound": 0.727,
-        "half3x": 0.633,
-        "rungs248": 0.633,
-        "stop_half": 0.727
+        "A_hold": 0.626,
+        "B_half2x": 0.641,
+        "C_bound": 0.729,
+        "half3x": 0.632,
+        "rungs248": 0.634,
+        "stop_half": 0.729
       },
       "ev_event_weighted": {
         "A_hold": 0.586,
-        "B_half2x": 0.594,
-        "C_bound": 0.692,
+        "B_half2x": 0.597,
+        "C_bound": 0.694,
         "half3x": 0.593,
-        "rungs248": 0.591,
-        "stop_half": 0.692
+        "rungs248": 0.592,
+        "stop_half": 0.694
       },
       "best": "C_bound",
       "status": "可用"
@@ -470,24 +470,24 @@
       "tier": "lottery",
       "tier_label": "樂透<1.5",
       "dte": ">120",
-      "n": 312,
-      "events": 246,
+      "n": 314,
+      "events": 247,
       "hit": 0.067,
       "ev": {
-        "A_hold": 0.839,
-        "B_half2x": 0.822,
-        "C_bound": 0.842,
-        "half3x": 0.836,
-        "rungs248": 0.832,
-        "stop_half": 0.842
+        "A_hold": 0.838,
+        "B_half2x": 0.821,
+        "C_bound": 0.841,
+        "half3x": 0.835,
+        "rungs248": 0.83,
+        "stop_half": 0.841
       },
       "ev_event_weighted": {
         "A_hold": 0.825,
         "B_half2x": 0.81,
-        "C_bound": 0.834,
+        "C_bound": 0.833,
         "half3x": 0.823,
-        "rungs248": 0.819,
-        "stop_half": 0.834
+        "rungs248": 0.818,
+        "stop_half": 0.833
       },
       "best": "C_bound",
       "status": "可用"
@@ -506,24 +506,24 @@
       "tier": "mid",
       "tier_label": "中間1.5-3",
       "dte": "21-45",
-      "n": 34,
-      "events": 34,
-      "hit": 0.206,
+      "n": 35,
+      "events": 35,
+      "hit": 0.2,
       "ev": {
-        "A_hold": 0.804,
-        "B_half2x": 0.728,
-        "C_bound": 0.936,
-        "half3x": 0.735,
-        "rungs248": 0.732,
-        "stop_half": 0.936
+        "A_hold": 0.786,
+        "B_half2x": 0.711,
+        "C_bound": 0.924,
+        "half3x": 0.719,
+        "rungs248": 0.715,
+        "stop_half": 0.924
       },
       "ev_event_weighted": {
-        "A_hold": 0.804,
-        "B_half2x": 0.728,
-        "C_bound": 0.936,
-        "half3x": 0.735,
-        "rungs248": 0.732,
-        "stop_half": 0.936
+        "A_hold": 0.786,
+        "B_half2x": 0.711,
+        "C_bound": 0.924,
+        "half3x": 0.719,
+        "rungs248": 0.715,
+        "stop_half": 0.924
       },
       "best": "C_bound",
       "status": "可用"
@@ -560,24 +560,24 @@
       "tier": "mid",
       "tier_label": "中間1.5-3",
       "dte": ">120",
-      "n": 66,
-      "events": 66,
-      "hit": 0.045,
+      "n": 68,
+      "events": 68,
+      "hit": 0.044,
       "ev": {
-        "A_hold": 0.828,
-        "B_half2x": 0.825,
-        "C_bound": 0.86,
-        "half3x": 0.828,
-        "rungs248": 0.826,
-        "stop_half": 0.86
+        "A_hold": 0.821,
+        "B_half2x": 0.818,
+        "C_bound": 0.852,
+        "half3x": 0.821,
+        "rungs248": 0.82,
+        "stop_half": 0.852
       },
       "ev_event_weighted": {
-        "A_hold": 0.828,
-        "B_half2x": 0.825,
-        "C_bound": 0.86,
-        "half3x": 0.828,
-        "rungs248": 0.826,
-        "stop_half": 0.86
+        "A_hold": 0.821,
+        "B_half2x": 0.818,
+        "C_bound": 0.852,
+        "half3x": 0.821,
+        "rungs248": 0.82,
+        "stop_half": 0.852
       },
       "best": "C_bound",
       "status": "可用"
@@ -682,14 +682,14 @@
     "stop_half": "-50%停+2x半"
   },
   "control": {
-    "n_days": 53,
-    "n_ticker_days": 3848,
+    "n_days": 54,
+    "n_ticker_days": 3929,
     "horizon_days": 20,
     "threshold_pct": 10.0,
-    "listed_n": 919,
-    "listed_rate": 0.165,
-    "universe_rate": 0.209,
-    "edge_pp": -4.4,
+    "listed_n": 936,
+    "listed_rate": 0.178,
+    "universe_rate": 0.219,
+    "edge_pp": -4.0,
     "verdict_rule": "上榜組 − universe < 5 個百分點（≥100 個上榜標的-日後判）→ 選標的無 edge"
   }
 }
