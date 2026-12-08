@@ -1,64 +1,168 @@
 {
-  "updated_at": "2026-12-07T02:00:42.381563",
+  "updated_at": "2026-12-08T06:51:27.806957",
   "stats": {
     "total_items": 57,
     "items_with_company": 12,
-    "items_with_catalyst": 4,
-    "items_both": 0
+    "items_with_catalyst": 8,
+    "items_both": 4
   },
-  "count": 3,
+  "count": 10,
   "tickers": [
+    "TSLA",
     "NVDA",
-    "ORCL",
-    "JPM"
+    "AAPL",
+    "META",
+    "XYZ",
+    "AMD",
+    "MU",
+    "CRWV",
+    "RTX",
+    "SMCI"
   ],
   "details": [
     {
+      "symbol": "TSLA",
+      "score": 6,
+      "evidence": [
+        {
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "catalysts": [
+            "merger"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+          "catalysts": [
+            "merger"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+          "catalysts": [
+            "merger"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
       "symbol": "NVDA",
-      "score": 5.0,
+      "score": 2.0,
       "evidence": [
         {
-          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+          "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "ORCL",
-      "score": 0.5,
+      "symbol": "AAPL",
+      "score": 2,
       "evidence": [
         {
-          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+          "catalysts": [
+            "upgrade"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Meta rolls out on-device 'Scam Alert' feature on WhatsApp to flag suspicious unknown chats",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "JPM",
+      "symbol": "XYZ",
       "score": 0.5,
       "evidence": [
         {
-          "title": "JPMorgan backs five European business services stocks for 2027",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "CRWV",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "RTX",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "SMCI",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Nvidia blocked certain Super Micro deals over end-user concerns, top lawyer testifies",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {
-    "OpenAI (private)": 1,
-    "Anthropic (private)": 1
-  }
+  "watch_only": {}
 }
