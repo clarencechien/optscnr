@@ -1,75 +1,8 @@
 {
   "market_date": "2026-12-08",
-  "generated_at": "2026-12-08T23:05:37Z",
+  "generated_at": "2026-12-09T06:48:51Z",
   "prereg_date": "2026-09-08",
-  "n_candidates": 1,
-  "n_report_rows": 2814,
-  "candidates": [
-    {
-      "signal_id": "2026-12-08_VST_2027-01-15_145.0",
-      "ticker": "VST",
-      "expiry": "2027-01-15",
-      "strike": 145.0,
-      "dte": 38,
-      "spot": 131.0500030517578,
-      "otm_pct": 10.6,
-      "last": 3.45,
-      "bid": 3.45,
-      "ask": 3.55,
-      "iv": 49.1,
-      "oi": 3885,
-      "oi_d7": 1394,
-      "oi_delta_status": "confirmed",
-      "volume": 11085,
-      "score": 8,
-      "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-25)",
-      "features": [
-        "sweep",
-        "first_seen_in_feed"
-      ],
-      "warnings": [],
-      "events": [
-        "📅吃不到財報(下次02-25)"
-      ],
-      "recent_spots": [
-        {
-          "date": "2026-12-01",
-          "spot": 131.01
-        },
-        {
-          "date": "2026-12-02",
-          "spot": 134.14
-        },
-        {
-          "date": "2026-12-03",
-          "spot": 133.72
-        },
-        {
-          "date": "2026-12-04",
-          "spot": 129.05
-        },
-        {
-          "date": "2026-12-07",
-          "spot": 129.21
-        },
-        {
-          "date": "2026-12-08",
-          "spot": 131.05
-        }
-      ],
-      "tier": "heavy",
-      "strategy": "C_LADDER4",
-      "strategy_label": "4口階梯 2/4/8x + 1口 runner（實彈）",
-      "sell_points": {
-        "take_profit": [
-          6.9,
-          13.8,
-          27.6
-        ],
-        "stop": null,
-        "exit_by": "2026-12-25",
-        "note": "4 口：三口掛 2/4/8x 限價，最後一口 DTE 21 出"
-      }
-    }
-  ]
+  "n_candidates": 0,
+  "n_report_rows": 40,
+  "candidates": []
 }
