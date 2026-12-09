@@ -1,119 +1,118 @@
 {
-  "updated_at": "2026-12-08T06:51:27.806957",
+  "updated_at": "2026-12-09T04:58:45.823910",
   "stats": {
     "total_items": 57,
-    "items_with_company": 12,
-    "items_with_catalyst": 8,
-    "items_both": 4
+    "items_with_company": 16,
+    "items_with_catalyst": 5,
+    "items_both": 1
   },
-  "count": 10,
+  "count": 9,
   "tickers": [
-    "TSLA",
     "NVDA",
-    "AAPL",
-    "META",
-    "XYZ",
-    "AMD",
+    "TSLA",
+    "AMZN",
+    "GM",
+    "BA",
+    "TGT",
+    "MSFT",
     "MU",
-    "CRWV",
-    "RTX",
-    "SMCI"
+    "AAPL"
   ],
   "details": [
     {
-      "symbol": "TSLA",
-      "score": 6,
-      "evidence": [
-        {
-          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-          "catalysts": [
-            "merger"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-          "catalysts": [
-            "merger"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-          "catalysts": [
-            "merger"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
       "symbol": "NVDA",
-      "score": 2.0,
+      "score": 4.0,
       "evidence": [
         {
-          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+          "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AAPL",
-      "score": 2,
+      "symbol": "TSLA",
+      "score": 2.5,
       "evidence": [
         {
-          "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
           "catalysts": [
-            "upgrade"
+            "merger"
           ],
           "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "META",
+      "symbol": "AMZN",
       "score": 1.0,
       "evidence": [
         {
-          "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+          "title": "Amazon testing four-legged delivery robots in Austin",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Meta rolls out on-device 'Scam Alert' feature on WhatsApp to flag suspicious unknown chats",
+          "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video ",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "XYZ",
+      "symbol": "GM",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AMD",
+      "symbol": "BA",
       "score": 0.5,
       "evidence": [
         {
-          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+          "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TGT",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -124,45 +123,26 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+          "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "CRWV",
+      "symbol": "AAPL",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "RTX",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "SMCI",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Nvidia blocked certain Super Micro deals over end-user concerns, top lawyer testifies",
+          "title": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {}
+  "watch_only": {
+    "Anthropic (private)": 1,
+    "OpenAI (private)": 1
+  }
 }
