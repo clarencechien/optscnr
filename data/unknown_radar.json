@@ -1,30 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:16:34.747501",
-  "count": 2,
-  "blind_spots": [
-    {
-      "name": "Nasdaq",
-      "ticker": "NDAQ",
-      "mentions_today": 2,
-      "total_mentions": 7,
-      "consecutive_days": 2,
-      "is_strong": true,
-      "evidence": [
-        "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-        "SEGG Media gets Nasdaq compliance warning over delayed Q3 filing"
-      ]
-    },
-    {
-      "name": "German",
-      "ticker": "GABC",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Mercedes staff agree to work more without extra pay to keep German factories open",
-        "Mercedes staff agree to work more without extra pay to keep German factories open"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-09T06:08:33.712013",
+  "count": 0,
+  "blind_spots": []
 }
