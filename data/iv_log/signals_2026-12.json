@@ -10216,5 +10216,107 @@
     "t10": null,
     "t20": null,
     "verdict": null
+  },
+  {
+    "signal_id": "2026-12-09_TSM_2027-02-19_480.0",
+    "snapshot_date": "2026-12-09",
+    "ticker": "TSM",
+    "expiry": "2027-02-19",
+    "strike": 480.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅覆蓋財報(01-14)",
+    "entry_price": 0.92,
+    "entry_iv": 12.500875,
+    "entry_spot": 341.42999267578125,
+    "oi": 2691,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-14)"
+    ],
+    "volume": 10109,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-09 20:08:15",
+    "quote_at": "2026-12-10T10:29:15Z",
+    "underlying_at": "2026-12-10T10:29:15Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-09",
+        "spot": 341.42999267578125,
+        "last": 0.92,
+        "bid": 0.0,
+        "ask": 0.0,
+        "iv": 12.500875
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-09_ACHR_2026-12-18_3.5",
+    "snapshot_date": "2026-12-09",
+    "ticker": "ACHR",
+    "expiry": "2026-12-18",
+    "strike": 3.5,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次03-01)",
+    "entry_price": 0.09,
+    "entry_iv": 25.00075,
+    "entry_spot": 3.2100000381469727,
+    "oi": 1575,
+    "oi_d7": 546,
+    "oi_delta_status": "confirmed",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次03-01)"
+    ],
+    "volume": 2594,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-09 20:16:58",
+    "quote_at": "2026-12-10T10:29:15Z",
+    "underlying_at": "2026-12-10T10:29:15Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-09",
+        "spot": 3.2100000381469727,
+        "last": 0.09,
+        "bid": 0.0,
+        "ask": 0.0,
+        "iv": 25.00075
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
   }
 ]

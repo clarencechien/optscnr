@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T23:15:24Z",
- "n_days": 65,
+ "generated_at": "2026-12-10T10:35:23Z",
+ "n_days": 66,
  "t8_by_event_answer": {
   "有": {
    "n": 18,
@@ -19,6 +19,16 @@
   }
  },
  "days": [
+  {
+   "market_date": "2026-12-09",
+   "decided_at": "2026-12-10T00:35:06.765Z",
+   "model": "anthropic/claude-opus-5.5",
+   "prompt_version": "v4.2",
+   "llm_called": false,
+   "error": null,
+   "n_candidates": 0,
+   "candidates": []
+  },
   {
    "market_date": "2026-12-08",
    "decided_at": "2026-12-09T00:35:06.759Z",
