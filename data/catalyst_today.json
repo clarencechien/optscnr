@@ -1,96 +1,95 @@
 {
-  "updated_at": "2026-12-09T04:58:45.823910",
+  "updated_at": "2026-12-10T08:58:42.899829",
   "stats": {
     "total_items": 57,
-    "items_with_company": 16,
+    "items_with_company": 15,
     "items_with_catalyst": 5,
-    "items_both": 1
+    "items_both": 3
   },
   "count": 9,
   "tickers": [
+    "AVGO",
     "NVDA",
-    "TSLA",
+    "TSM",
+    "SMCI",
     "AMZN",
-    "GM",
-    "BA",
     "TGT",
+    "COIN",
     "MSFT",
-    "MU",
-    "AAPL"
+    "META"
   ],
   "details": [
     {
-      "symbol": "NVDA",
-      "score": 4.0,
+      "symbol": "AVGO",
+      "score": 4,
       "evidence": [
         {
-          "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "evidence": [
-        {
-          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
           "catalysts": [
-            "merger"
+            "soar"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+          "catalysts": [
+            "rises"
           ],
           "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "AMZN",
-      "score": 1.0,
+      "symbol": "NVDA",
+      "score": 3.5,
       "evidence": [
         {
-          "title": "Amazon testing four-legged delivery robots in Austin",
+          "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video ",
+          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "GM",
+      "symbol": "TSM",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "TSMC’s November sales jump as AI chip demand stays strong",
+          "catalysts": [
+            "jump"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "SMCI",
       "score": 0.5,
       "evidence": [
         {
-          "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+          "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "BA",
+      "symbol": "AMZN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+          "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -101,7 +100,18 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+          "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -112,29 +122,18 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MU",
+      "symbol": "META",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports",
+          "title": "Meta loses court fight in data spat with EU antitrust regulators",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -142,7 +141,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 1,
-    "OpenAI (private)": 1
+    "OpenAI (private)": 1,
+    "Anthropic (private)": 1
   }
 }
