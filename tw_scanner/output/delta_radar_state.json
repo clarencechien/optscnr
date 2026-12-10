@@ -22595,5 +22595,55 @@
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
+  },
+  {
+    "ts": "2026-12-10T20:21:21.613651+00:00",
+    "overall": "PARTIAL(m1)",
+    "modules_requested": [
+      "m1"
+    ],
+    "modules": [
+      {
+        "module": "M1 revenue_acceleration",
+        "status": "GREEN",
+        "headline": "2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月",
+        "metrics": {
+          "latest_month": "2026-11",
+          "latest_yoy_pct": 42.4,
+          "yoy_slope_pp_per_month": 2.47,
+          "consecutive_decel_months": 0
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": "premise_ok_price_down",
+      "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-10T18:55:53.642742+00:00",
+      "ret_pct": -15.73,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-10",
+      "valuation": {
+        "per": 31.38,
+        "per_pct": 51.2,
+        "per_then": 37.24,
+        "per_pct_then": 57.7,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-10",
+      "benchmark": "0050",
+      "entry_close": 1045.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
   }
 ]

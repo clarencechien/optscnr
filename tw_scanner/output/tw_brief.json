@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:50:29+00:00",
+ "generated_at": "2026-12-10T20:21:23+00:00",
  "today": "2026-12-10",
  "cadence": "weekly",
  "tldr": [
@@ -239,16 +239,9 @@
   "label": "2308",
   "as_of": "2026-12-10",
   "age_days": 0,
-  "last_overall": "YELLOW",
+  "last_overall": "PARTIAL(m1)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m1"
   ],
   "full_overall": "YELLOW",
   "full_ts": "2026-12-10",
@@ -257,7 +250,7 @@
     "module": "M1 revenue_acceleration",
     "status": "GREEN",
     "headline": "2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "ts": "2026-12-10T20:21:21.613651+00:00"
    },
    {
     "module": "M2 bullwhip_health",
@@ -306,7 +299,7 @@
    "flag": "premise_ok_price_down",
    "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51",
    "premise": "YELLOW",
-   "premise_ts": "2026-12-10T18:55:53.196150+00:00",
+   "premise_ts": "2026-12-10T18:55:53.642742+00:00",
    "ret_pct": -15.73,
    "lookback_sessions": 20,
    "as_of": "2026-12-10",
