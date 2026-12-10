@@ -6,7 +6,7 @@
 
 - 週檢查（2026-12-11）：本月預算已於 2026-12-07 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 32.4，3 年分位 57 → 54
+- 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -6.8%）；PER 21.8，3 年分位 46 → 22
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -39,17 +39,17 @@
 ## 3. 論點監控（2308 delta_radar／2330 tsmc_radar）
 
 ### 2308
-- 前提（最近全模組 2026-12-07）：🟡 YELLOW
-- 🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 32.4，3 年分位 57 → 54
-  - 🟢 M1 revenue_acceleration：2026-10 YoY +30.1%, slope -5.88pp/月, 連續減速 0 個月
+- 前提（最近全模組 2026-12-10）：🟡 YELLOW
+- 🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
+  - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
-  - 🟢 M3 thai_shadow：DELTA.BK 2026-09-30 營收 YoY +42.4%, GM 27.3%
-  - 🟡 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1376.6M, YoY +19.9%
-  - 🟢 M5 narrative_triggers：capex_cut:6e(8m) / vr300_delay:17e(22m) / debt_financed_capex:12e(13m) / lc_psu_competition:0e
-  - 🟡 M6 peer_divergence：cooling:3324領先+20pp
+  - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
+  - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
+  - 🟡 M5 narrative_triggers：capex_cut:5e / vr300_delay:16e(21m) / debt_financed_capex:15e(16m) / lc_psu_competition:0e
+  - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
-  - 🟢 M9 valuation：PER 32.4（3 年第 54 百分位；20 日前第 57）；觀察
-- 回填樣本 159 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
+  - 🟢 M9 valuation：PER 31.4（3 年第 51 百分位；20 日前第 58）；觀察
+- 回填樣本 164 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
 
 ### 2330
 - 前提（最近全模組 2026-12-07）：🟢 GREEN
@@ -99,9 +99,9 @@
 
 - ✅ 天氣台：最新 2026-12-09
 - ✅ DCA 帳本：最新 2026-12-09
-- ✅ delta_radar：最新 2026-12-08
+- ✅ delta_radar：最新 2026-12-10
 - ✅ tsmc_radar：最新 2026-12-08
 - ✅ 賭場 sector：最新 2026-12-10
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-10T04:41:53+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-10T18:55:55+00:00*
