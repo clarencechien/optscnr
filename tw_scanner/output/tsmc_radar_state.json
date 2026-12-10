@@ -9359,7 +9359,7 @@
       "t10_excess_smh_pct": -3.58,
       "t20_ret_pct": -4.25,
       "t20_excess_pct": 1.7,
-      "t20_excess_smh_pct": null
+      "t20_excess_smh_pct": 8.98
     }
   },
   {
@@ -9629,7 +9629,7 @@
       "t10_excess_smh_pct": -3.58,
       "t20_ret_pct": -4.25,
       "t20_excess_pct": 1.7,
-      "t20_excess_smh_pct": null
+      "t20_excess_smh_pct": 8.98
     }
   },
   {
@@ -9744,7 +9744,7 @@
       "t10_excess_smh_pct": 9.35,
       "t20_ret_pct": -6.78,
       "t20_excess_pct": 1.65,
-      "t20_excess_smh_pct": null
+      "t20_excess_smh_pct": 3.12
     }
   },
   {
@@ -9797,7 +9797,7 @@
       "t10_excess_smh_pct": 9.35,
       "t20_ret_pct": -6.78,
       "t20_excess_pct": 1.65,
-      "t20_excess_smh_pct": null
+      "t20_excess_smh_pct": 3.12
     }
   },
   {
@@ -9909,9 +9909,9 @@
       "t10_ret_pct": -10.23,
       "t10_excess_pct": 2.27,
       "t10_excess_smh_pct": 6.44,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
-      "t20_excess_smh_pct": null
+      "t20_ret_pct": -11.48,
+      "t20_excess_pct": 0.87,
+      "t20_excess_smh_pct": 5.98
     }
   },
   {
@@ -9962,9 +9962,9 @@
       "t10_ret_pct": -10.23,
       "t10_excess_pct": 2.27,
       "t10_excess_smh_pct": 6.44,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
-      "t20_excess_smh_pct": null
+      "t20_ret_pct": -11.48,
+      "t20_excess_pct": 0.87,
+      "t20_excess_smh_pct": 5.98
     }
   },
   {
@@ -10078,8 +10078,8 @@
       "t10_ret_pct": -8.33,
       "t10_excess_pct": -0.31,
       "t10_excess_smh_pct": 3.96,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": -9.83,
+      "t20_excess_pct": -0.07,
       "t20_excess_smh_pct": null
     }
   },
@@ -10349,8 +10349,8 @@
       "t10_ret_pct": -8.33,
       "t10_excess_pct": -0.31,
       "t10_excess_smh_pct": 3.96,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": -9.83,
+      "t20_excess_pct": -0.07,
       "t20_excess_smh_pct": null
     }
   },
@@ -10402,8 +10402,8 @@
       "t10_ret_pct": -8.33,
       "t10_excess_pct": -0.31,
       "t10_excess_smh_pct": 3.96,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": -9.83,
+      "t20_excess_pct": -0.07,
       "t20_excess_smh_pct": null
     }
   },
@@ -11521,7 +11521,7 @@
       "t5_excess_smh_pct": 10.81,
       "t10_ret_pct": 5.42,
       "t10_excess_pct": 0.08,
-      "t10_excess_smh_pct": null,
+      "t10_excess_smh_pct": 13.52,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -11791,7 +11791,7 @@
       "t5_excess_smh_pct": 10.81,
       "t10_ret_pct": 5.42,
       "t10_excess_pct": 0.08,
-      "t10_excess_smh_pct": null,
+      "t10_excess_smh_pct": 13.52,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -11905,7 +11905,7 @@
       "t5_excess_smh_pct": -4.48,
       "t10_ret_pct": -4.48,
       "t10_excess_pct": 0.12,
-      "t10_excess_smh_pct": null,
+      "t10_excess_smh_pct": -6.59,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -12019,9 +12019,9 @@
       "t5_ret_pct": 7.44,
       "t5_excess_pct": -0.31,
       "t5_excess_smh_pct": -3.62,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
-      "t10_excess_smh_pct": null,
+      "t10_ret_pct": -1.4,
+      "t10_excess_pct": -1.57,
+      "t10_excess_smh_pct": -0.45,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
@@ -12134,8 +12134,8 @@
       "t5_ret_pct": 7.93,
       "t5_excess_pct": 1.09,
       "t5_excess_smh_pct": 7.76,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": -1.63,
+      "t10_excess_pct": 0.25,
       "t10_excess_smh_pct": null,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
@@ -12404,8 +12404,8 @@
       "t5_ret_pct": 7.93,
       "t5_excess_pct": 1.09,
       "t5_excess_smh_pct": 7.76,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": -1.63,
+      "t10_excess_pct": 0.25,
       "t10_excess_smh_pct": null,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
@@ -13022,7 +13022,7 @@
       "entry_close": 2280.0,
       "t5_ret_pct": -6.58,
       "t5_excess_pct": 0.16,
-      "t5_excess_smh_pct": null,
+      "t5_excess_smh_pct": 2.89,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t10_excess_smh_pct": null,
@@ -13136,9 +13136,9 @@
       "entry_date": "2026-12-03",
       "benchmark": "0050",
       "entry_close": 2315.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
-      "t5_excess_smh_pct": null,
+      "t5_ret_pct": -8.86,
+      "t5_excess_pct": -0.69,
+      "t5_excess_smh_pct": 1.95,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t10_excess_smh_pct": null,
@@ -14028,6 +14028,278 @@
       "entry_date": "2026-12-08",
       "benchmark": "0050",
       "entry_close": 2130.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t5_excess_smh_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t10_excess_smh_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null,
+      "t20_excess_smh_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-10T19:50:26.971026+00:00",
+    "overall": "GREEN",
+    "modules_requested": [
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m8",
+      "m9"
+    ],
+    "modules": [
+      {
+        "module": "M1 revenue_acceleration",
+        "status": "GREEN",
+        "headline": "2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月",
+        "metrics": {
+          "latest_month": "2026-11",
+          "latest_yoy_pct": 63.5,
+          "yoy_slope_pp_per_month": 3.4,
+          "consecutive_decel_months": 0
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M2 bullwhip_health",
+        "status": "GREEN",
+        "headline": "合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46",
+        "metrics": {
+          "as_of": null,
+          "contract_liab_qoq_pct": null,
+          "inventory_qoq_pct": 11.0,
+          "fcf_to_net_income": 1.46,
+          "accounts_used": {
+            "contract": "",
+            "inventory": "Inventories",
+            "ocf": "CashFlowsFromOperatingActivities",
+            "capex": "PropertyAndPlantAndEquipment",
+            "net_income": "IncomeAfterTaxes"
+          }
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M3 adr_premium",
+        "status": "GREEN",
+        "headline": "ADR 溢價 +6.5%（1 年第 3 百分位；觀察）",
+        "metrics": {
+          "as_of": "2026-12-09",
+          "premium_pct": 6.52,
+          "percentile_1y": 2.7,
+          "n": 370
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": true
+      },
+      {
+        "module": "M4 customs_flow",
+        "status": "GREEN",
+        "headline": "US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%",
+        "metrics": {
+          "window": "2026-08..2026-10",
+          "rolling_value_usd_m": 3858.3,
+          "rolling_yoy_pct": 78.0,
+          "by_country": {
+            "TAIWAN": {
+              "rolling_value_usd_m": 3858.3,
+              "rolling_yoy_pct": 78.0
+            }
+          }
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M5 narrative_triggers",
+        "status": "GREEN",
+        "headline": "export_controls_tariffs:10e(15m) / n2_arizona_ramp:12e(15m) / cowos_capacity:5e / geopolitics:3e / hyperscaler_capex:5e",
+        "metrics": {
+          "events": {
+            "export_controls_tariffs": 10,
+            "n2_arizona_ramp": 12,
+            "cowos_capacity": 5,
+            "geopolitics": 3,
+            "hyperscaler_capex": 5
+          },
+          "mentions": {
+            "export_controls_tariffs": 15,
+            "n2_arizona_ramp": 15,
+            "cowos_capacity": 5,
+            "geopolitics": 3,
+            "hyperscaler_capex": 5
+          },
+          "scoring": {
+            "export_controls_tariffs": {
+              "events": 10,
+              "mentions": 15,
+              "gate": "zscore",
+              "z": -0.7,
+              "denial": false
+            },
+            "n2_arizona_ramp": {
+              "events": 12,
+              "mentions": 15,
+              "gate": "zscore",
+              "z": -0.5,
+              "denial": false
+            },
+            "cowos_capacity": {
+              "events": 5,
+              "mentions": 5,
+              "gate": "zscore",
+              "z": -0.2,
+              "denial": false
+            },
+            "geopolitics": {
+              "events": 3,
+              "mentions": 3,
+              "gate": "zscore",
+              "z": -0.62,
+              "denial": false
+            },
+            "hyperscaler_capex": {
+              "events": 5,
+              "mentions": 5,
+              "gate": "zscore",
+              "z": -0.25,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[export_controls_tariffs] TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls - CnEVPost",
+          "[export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider",
+          "[export_controls_tariffs] Nvidia’s China sales complicate US export control efforts with ASML, TSMC - Crypto Briefing",
+          "[n2_arizona_ramp] Samsung's 2nm Yield Approaches 60%, Leveraging Tesla Orders to Challenge TSMC - BigGo Finance",
+          "[n2_arizona_ramp] [News] Samsung 2nm Yields Reportedly at ~55%, Below Mass Production Threshold; Qualcomm May Opt for TSMC - TrendForce",
+          "[n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea",
+          "[cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech",
+          "[cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium",
+          "[cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa",
+          "[geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy",
+          "[geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China",
+          "[geopolitics] In the shadow of China’s military, Taiwan’s globally critical suppliers keep working - Automotive News",
+          "[hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[hyperscaler_capex] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha",
+          "[hyperscaler_capex] The AI trade is at a 'critical' crossroads as rising rates threaten a capex slowdown, AllianceBernstein says - Business "
+        ],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M6 peer_divergence",
+        "status": "GREEN",
+        "headline": "cohort 內 2330 未被對手顯著反超（離散在容忍帶內）",
+        "metrics": {
+          "groups": {
+            "foundry_contrast": {
+              "direction": "cohort_confirm",
+              "delta_3m_yoy": 59.3,
+              "best_peer": "2303",
+              "best_peer_3m_yoy": 21.0,
+              "peer_lead_pp": -38.3,
+              "status": "GREEN",
+              "peers_3m_yoy": {
+                "2303": 21.0
+              }
+            },
+            "backend": {
+              "direction": "cohort_confirm",
+              "delta_3m_yoy": 59.3,
+              "best_peer": "2383",
+              "best_peer_3m_yoy": 199.4,
+              "peer_lead_pp": 140.1,
+              "status": "GREEN",
+              "peers_3m_yoy": {
+                "3711": 51.4,
+                "3037": 67.8,
+                "2383": 199.4
+              }
+            },
+            "asic_lead": {
+              "direction": "cohort_confirm",
+              "delta_3m_yoy": 59.3,
+              "best_peer": "3661",
+              "best_peer_3m_yoy": 510.9,
+              "peer_lead_pp": 451.6,
+              "status": "GREEN",
+              "peers_3m_yoy": {
+                "3661": 510.9,
+                "3443": 114.4
+              }
+            }
+          }
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M8 revision_velocity",
+        "status": "NO_DATA",
+        "headline": "下修 0/上修 0（樣本不足 <3，NO_DATA）",
+        "metrics": {
+          "up_hits": 0,
+          "down_hits": 0,
+          "total": 0,
+          "down_ratio": null
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": false
+      },
+      {
+        "module": "M9 valuation",
+        "status": "GREEN",
+        "headline": "PER 21.5（3 年第 20 百分位；20 日前第 57）；觀察",
+        "metrics": {
+          "as_of": "2026-12-10",
+          "per": 21.48,
+          "per_pct": 20.5,
+          "per_then": 27.12,
+          "per_pct_then": 57.3,
+          "pbr": 7.82,
+          "dividend_yield": 1.04,
+          "history_years": 3,
+          "n": 733
+        },
+        "notes": [],
+        "error": null,
+        "observe_only": true
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20",
+      "premise": "GREEN",
+      "premise_ts": "2026-12-10T19:50:26.514352+00:00",
+      "ret_pct": -9.83,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-10",
+      "valuation": {
+        "per": 21.48,
+        "per_pct": 20.5,
+        "per_then": 27.12,
+        "per_pct_then": 57.3,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-10",
+      "benchmark": "0050",
+      "entry_close": 2110.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t5_excess_smh_pct": null,

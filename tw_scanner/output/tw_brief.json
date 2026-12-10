@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T18:55:55+00:00",
+ "generated_at": "2026-12-10T19:50:29+00:00",
  "today": "2026-12-10",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-11）：本月預算已於 2026-12-07 動用（月末例行），本月不再行動。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
   "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -6.8%）；PER 21.8，3 年分位 46 → 22",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
  "weather": {
@@ -323,81 +323,88 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-08",
-  "age_days": 2,
-  "last_overall": "PARTIAL(m5)",
+  "as_of": "2026-12-10",
+  "age_days": 0,
+  "last_overall": "GREEN",
   "last_modules_requested": [
-   "m5"
+   "m1",
+   "m2",
+   "m3",
+   "m4",
+   "m5",
+   "m6",
+   "m8",
+   "m9"
   ],
   "full_overall": "GREEN",
-  "full_ts": "2026-12-07",
+  "full_ts": "2026-12-10",
   "modules": [
    {
     "module": "M1 revenue_acceleration",
     "status": "GREEN",
-    "headline": "2026-10 YoY +59.7%, slope +5.01pp/月, 連續減速 0 個月",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "headline": "2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月",
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M2 bullwhip_health",
     "status": "GREEN",
     "headline": "合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M3 adr_premium",
     "status": "GREEN",
-    "headline": "ADR 溢價 +6.0%（1 年第 2 百分位；觀察）",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "headline": "ADR 溢價 +6.5%（1 年第 3 百分位；觀察）",
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M4 customs_flow",
     "status": "GREEN",
-    "headline": "US 進口 HS854231 (TH+TW) 近3月 $3666.0M, YoY +65.1%",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "headline": "US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%",
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M5 narrative_triggers",
     "status": "GREEN",
-    "headline": "export_controls_tariffs:10e(14m) / n2_arizona_ramp:13e(14m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:6e(8m)",
-    "ts": "2026-12-08T14:15:05.025979+00:00"
+    "headline": "export_controls_tariffs:10e(15m) / n2_arizona_ramp:12e(15m) / cowos_capacity:5e / geopolitics:3e / hyperscaler_capex:5e",
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M6 peer_divergence",
     "status": "GREEN",
     "headline": "cohort 內 2330 未被對手顯著反超（離散在容忍帶內）",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M8 revision_velocity",
     "status": "NO_DATA",
     "headline": "下修 0/上修 0（樣本不足 <3，NO_DATA）",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    },
    {
     "module": "M9 valuation",
     "status": "GREEN",
-    "headline": "PER 21.8（3 年第 22 百分位；20 日前第 46）；觀察",
-    "ts": "2026-12-07T15:38:43.918941+00:00"
+    "headline": "PER 21.5（3 年第 20 百分位；20 日前第 57）；觀察",
+    "ts": "2026-12-10T19:50:26.971026+00:00"
    }
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -6.8%）；PER 21.8，3 年分位 46 → 22",
+   "text": "無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20",
    "premise": "GREEN",
-   "premise_ts": "2026-12-07T15:38:43.918941+00:00",
-   "ret_pct": -6.78,
+   "premise_ts": "2026-12-10T19:50:26.514352+00:00",
+   "ret_pct": -9.83,
    "lookback_sessions": 20,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-10",
    "valuation": {
-    "per": 21.78,
-    "per_pct": 22.4,
-    "per_then": 25.91,
-    "per_pct_then": 46.3,
+    "per": 21.48,
+    "per_pct": 20.5,
+    "per_then": 27.12,
+    "per_pct_then": 57.3,
     "history_years": 3
    }
   },
-  "scored_n": 62
+  "scored_n": 67
  },
  "casino": {
   "status": "OK",
@@ -682,7 +689,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-08"
+   "text": "tsmc_radar：最新 2026-12-10"
   },
   {
    "level": "ok",
