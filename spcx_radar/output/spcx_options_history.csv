@@ -101,3 +101,4 @@ date,price,atm_iv,iv_pctile,total_int,total_vol,usable_strikes,best_spread_pct,s
 2026-12-04,132.01,0.6138547729492189,47.1,2152359,104279,134,0.015,put,P2,0.5855,2029-01-19,L1,L2->L1,7.6,True,False,True,0.06,True,True,near,L1,L1,L2,
 2026-12-07,128.2,0.026051406250000003,3.3,792,123064,5,0.037,neutral,P1,0.0033,2029-01-19,L1,,1.2,True,True,True,1.53,True,True,near,L1,L2,L2,
 2026-12-08,135.13,0.010426562500000002,3.3,641,143954,5,0.037,neutral,P1,0.0026,2029-01-19,L1,,1.2,True,True,True,,False,False,near,L1,L2,L1,
+2026-12-09,137.98,0.026051406250000003,4.1,2242632,170084,5,0.037,put,P2,0.0033,2029-01-19,L2,L1->L2,2.4,True,True,True,,False,False,near,L2,L2,L1,
