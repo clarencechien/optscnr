@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:21:23+00:00",
+ "generated_at": "2026-12-10T21:03:52+00:00",
  "today": "2026-12-10",
  "cadence": "weekly",
  "tldr": [
@@ -318,16 +318,9 @@
   "label": "2330",
   "as_of": "2026-12-10",
   "age_days": 0,
-  "last_overall": "GREEN",
+  "last_overall": "PARTIAL(m1)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m1"
   ],
   "full_overall": "GREEN",
   "full_ts": "2026-12-10",
@@ -336,7 +329,7 @@
     "module": "M1 revenue_acceleration",
     "status": "GREEN",
     "headline": "2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月",
-    "ts": "2026-12-10T19:50:26.971026+00:00"
+    "ts": "2026-12-10T21:03:48.444817+00:00"
    },
    {
     "module": "M2 bullwhip_health",
@@ -385,7 +378,7 @@
    "flag": null,
    "text": "無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20",
    "premise": "GREEN",
-   "premise_ts": "2026-12-10T19:50:26.514352+00:00",
+   "premise_ts": "2026-12-10T19:50:26.971026+00:00",
    "ret_pct": -9.83,
    "lookback_sessions": 20,
    "as_of": "2026-12-10",
