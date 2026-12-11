@@ -1,6 +1,6 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-11 06:50 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-11 18:40 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
@@ -14,7 +14,7 @@ _README 由 build_readme.py 於 2026-12-11 06:50 UTC 重組；兩區塊各為該
 
 - 週檢查（2026-12-11）：本月預算已於 2026-12-07 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
+- 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -48,16 +48,16 @@ _README 由 build_readme.py 於 2026-12-11 06:50 UTC 重組；兩區塊各為該
 
 ### 2308
 - 前提（最近全模組 2026-12-10）：🟡 YELLOW
-- 🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
+- 🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
   - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
-  - 🟡 M5 narrative_triggers：capex_cut:5e / vr300_delay:16e(21m) / debt_financed_capex:15e(16m) / lc_psu_competition:0e
+  - 🟡 M5 narrative_triggers：capex_cut:6e(7m) / vr300_delay:17e(21m) / debt_financed_capex:16e(17m) / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 31.4（3 年第 51 百分位；20 日前第 58）；觀察
-- 回填樣本 164 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
+- 回填樣本 165 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
 
 ### 2330
 - 前提（最近全模組 2026-12-10）：🟢 GREEN
@@ -106,12 +106,12 @@ _README 由 build_readme.py 於 2026-12-11 06:50 UTC 重組；兩區塊各為該
 
 - ✅ 天氣台：最新 2026-12-10
 - ✅ DCA 帳本：最新 2026-12-10
-- ✅ delta_radar：最新 2026-12-10
+- ✅ delta_radar：最新 2026-12-11
 - ✅ tsmc_radar：最新 2026-12-10
 - ✅ 賭場 sector：最新 2026-12-11
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-11T06:50:20+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-11T18:40:05+00:00*
 
 ---
 
@@ -132,11 +132,11 @@ _README 由 build_readme.py 於 2026-12-11 06:50 UTC 重組；兩區塊各為該
 
 ---
 
-# Delta Radar (2308.TW) — 2026-12-10 20:21 UTC
+# Delta Radar (2308.TW) — 2026-12-11 18:40 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m1）｜模組色僅供參考 🟢 GREEN
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 🔀 前提 vs 價格：🔀 背離：前提健在（YELLOW）、價格 20 日 -15.7% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
+## 🔀 前提 vs 價格：🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -144,20 +144,67 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M1 revenue_acceleration | 🟢 GREEN | 2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月 |
+| M5 narrative_triggers | 🟡 YELLOW | capex_cut:6e(7m) / vr300_delay:17e(21m) / debt_financed_capex:16e(17m) / lc_psu_competition:0e |
 
-### M1 revenue_acceleration — 🟢 GREEN
+### M5 narrative_triggers — 🟡 YELLOW
 ```json
 {
-  "latest_month": "2026-11",
-  "latest_yoy_pct": 42.4,
-  "yoy_slope_pp_per_month": 2.47,
-  "consecutive_decel_months": 0
+  "events": {
+    "capex_cut": 6,
+    "vr300_delay": 17,
+    "debt_financed_capex": 16,
+    "lc_psu_competition": 0
+  },
+  "mentions": {
+    "capex_cut": 7,
+    "vr300_delay": 21,
+    "debt_financed_capex": 17,
+    "lc_psu_competition": 0
+  },
+  "scoring": {
+    "capex_cut": {
+      "events": 6,
+      "mentions": 7,
+      "gate": "zscore",
+      "z": 0.92,
+      "denial": false
+    },
+    "vr300_delay": {
+      "events": 17,
+      "mentions": 21,
+      "gate": "zscore",
+      "z": 0.73,
+      "denial": true
+    },
+    "debt_financed_capex": {
+      "events": 16,
+      "mentions": 17,
+      "gate": "zscore",
+      "z": 1.81,
+      "denial": false
+    },
+    "lc_psu_competition": {
+      "events": 0,
+      "mentions": 0,
+      "gate": "absolute",
+      "z": null,
+      "denial": false
+    }
+  }
 }
 ```
+- [capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg
+- [capex_cut] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
+- [capex_cut] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
+- [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
+- [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
+- [vr300_delay] Nvidia Kyber Galaxy Orbital AI Rack Swaps Cables for Circuit Board Tied to Reported Kyber Delay - Tech Times
+- [debt_financed_capex] Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt? - TIKR.com
+- [debt_financed_capex] AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America War
+- [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**187/187**
+- 本次回填 **4** 筆；state 已有 outcomes 的 entry：**188/188**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -167,7 +214,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 37 / -10.04 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 32 / -9.74 | 27 / -8.93 | 3 | ⚠️ 處決候選：GREEN 劣於 YELLOW/RED |
 | M4 | 47 / -9.54 | 3 / +0.09 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 75 / -7.39 | 65 / -10.55 | 62 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 75 / -7.39 | 66 / -10.50 | 62 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 41 / -7.46 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
