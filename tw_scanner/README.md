@@ -1,6 +1,6 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-11 18:40 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-11 19:22 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
@@ -15,7 +15,7 @@ _README 由 build_readme.py 於 2026-12-11 18:40 UTC 重組；兩區塊各為該
 - 週檢查（2026-12-11）：本月預算已於 2026-12-07 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
 - 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51
-- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20
+- 2330 前提 🟢 GREEN；🔀 背離：前提健在（GREEN）、價格 20 日 -14.5% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 21.5，3 年分位 57 → 20
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
 ## 1. 本期機械指示（DCA 規則影子帳本）
@@ -61,16 +61,16 @@ _README 由 build_readme.py 於 2026-12-11 18:40 UTC 重組；兩區塊各為該
 
 ### 2330
 - 前提（最近全模組 2026-12-10）：🟢 GREEN
-- 無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20
+- 🔀 背離：前提健在（GREEN）、價格 20 日 -14.5% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 21.5，3 年分位 57 → 20
   - 🟢 M1 revenue_acceleration：2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +6.5%（1 年第 3 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%
-  - 🟢 M5 narrative_triggers：export_controls_tariffs:10e(15m) / n2_arizona_ramp:12e(15m) / cowos_capacity:5e / geopolitics:3e / hyperscaler_capex:5e
+  - 🟢 M5 narrative_triggers：export_controls_tariffs:10e(15m) / n2_arizona_ramp:13e(16m) / cowos_capacity:5e / geopolitics:4e / hyperscaler_capex:6e(7m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 21.5（3 年第 20 百分位；20 日前第 57）；觀察
-- 回填樣本 67 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
+- 回填樣本 68 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
 
 
 ## 4. 賭場 sector（AI 個股，只收資料）
@@ -107,11 +107,11 @@ _README 由 build_readme.py 於 2026-12-11 18:40 UTC 重組；兩區塊各為該
 - ✅ 天氣台：最新 2026-12-10
 - ✅ DCA 帳本：最新 2026-12-10
 - ✅ delta_radar：最新 2026-12-11
-- ✅ tsmc_radar：最新 2026-12-10
+- ✅ tsmc_radar：最新 2026-12-11
 - ✅ 賭場 sector：最新 2026-12-11
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-11T18:40:05+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-11T19:22:47+00:00*
 
 ---
 
@@ -225,11 +225,11 @@ _n 是「該狀態的天數」不是獨立樣本：狀態幾乎不翻的模組�
 
 ---
 
-# TSMC Radar (2330.TW) — 2026-12-10 21:03 UTC
+# TSMC Radar (2330.TW) — 2026-12-11 19:22 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m1）｜模組色僅供參考 🟢 GREEN
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 前提 vs 價格：無背離（前提 GREEN、價格 20 日 -9.8%）；PER 21.5，3 年分位 57 → 20
+## 🔀 前提 vs 價格：🔀 背離：前提健在（GREEN）、價格 20 日 -14.5% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 21.5，3 年分位 57 → 20
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -237,20 +237,82 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M1 revenue_acceleration | 🟢 GREEN | 2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月 |
+| M5 narrative_triggers | 🟢 GREEN | export_controls_tariffs:10e(15m) / n2_arizona_ramp:13e(16m) / cowos_capacity:5e / geopolitics:4e / hyperscaler_capex:6e(7m) |
 
-### M1 revenue_acceleration — 🟢 GREEN
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
-  "latest_month": "2026-11",
-  "latest_yoy_pct": 63.5,
-  "yoy_slope_pp_per_month": 3.4,
-  "consecutive_decel_months": 0
+  "events": {
+    "export_controls_tariffs": 10,
+    "n2_arizona_ramp": 13,
+    "cowos_capacity": 5,
+    "geopolitics": 4,
+    "hyperscaler_capex": 6
+  },
+  "mentions": {
+    "export_controls_tariffs": 15,
+    "n2_arizona_ramp": 16,
+    "cowos_capacity": 5,
+    "geopolitics": 4,
+    "hyperscaler_capex": 7
+  },
+  "scoring": {
+    "export_controls_tariffs": {
+      "events": 10,
+      "mentions": 15,
+      "gate": "zscore",
+      "z": -0.6,
+      "denial": false
+    },
+    "n2_arizona_ramp": {
+      "events": 13,
+      "mentions": 16,
+      "gate": "zscore",
+      "z": -0.26,
+      "denial": false
+    },
+    "cowos_capacity": {
+      "events": 5,
+      "mentions": 5,
+      "gate": "zscore",
+      "z": -0.3,
+      "denial": false
+    },
+    "geopolitics": {
+      "events": 4,
+      "mentions": 4,
+      "gate": "zscore",
+      "z": 0.14,
+      "denial": false
+    },
+    "hyperscaler_capex": {
+      "events": 6,
+      "mentions": 7,
+      "gate": "zscore",
+      "z": 0.71,
+      "denial": false
+    }
+  }
 }
 ```
+- [export_controls_tariffs] TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls - CnEVPost
+- [export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider
+- [export_controls_tariffs] TSMC China shipments and export controls: what's paused - NeoTeo
+- [n2_arizona_ramp] Samsung's 2nm Yield Approaches 60%, Leveraging Tesla Orders to Challenge TSMC - BigGo Finance
+- [n2_arizona_ramp] [News] Samsung 2nm Yields Reportedly at ~55%, Below Mass Production Threshold; Qualcomm May Opt for TSMC - TrendForce
+- [n2_arizona_ramp] AMD Zen 6 Olympic Ridge Desktop CPUs Reportedly Slip Past Computex 2027 After A Switch To TSMC’s Performance-Focused N2X
+- [cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech
+- [cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium
+- [cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa
+- [geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times
+- [geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy
+- [geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China
+- [hyperscaler_capex] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg
+- [hyperscaler_capex] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
+- [hyperscaler_capex] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **5** 筆；state 已有 outcomes 的 entry：**91/91**
+- 本次回填 **10** 筆；state 已有 outcomes 的 entry：**92/92**
 - 遠期報酬視窗：T+5/10/20（2330 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-12-31）
@@ -259,7 +321,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M1 | 26 / +2.15 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M2 | 20 / +2.02 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M4 | 19 / +2.09 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M5 | 23 / +2.77 | 37 / +2.03 | 47 | 累積中（GREEN n=23 < 30）；方向對 |
+| M5 | 24 / +2.72 | 37 / +2.03 | 47 | 累積中（GREEN n=24 < 30）；方向對 |
 | M6 | 20 / +2.02 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M8 | 0 / — | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
