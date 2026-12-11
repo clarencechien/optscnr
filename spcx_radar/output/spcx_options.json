@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T10:30:45.230456",
+  "updated_at": "2026-12-11T11:37:32.920204",
   "version": "sage_v0.4",
-  "market_date": "2026-12-09",
-  "days_since_ipo": 181,
-  "price": 137.97999572753906,
-  "phase": "P2",
+  "market_date": "2026-12-10",
+  "days_since_ipo": 182,
+  "price": 139.22000122070312,
+  "phase": "P1",
   "level": "L2",
-  "transition": "L1->L2",
+  "transition": null,
   "gate_mode": "near",
   "gates": {
     "near": {
@@ -14,8 +14,8 @@
       "rel_calm": true,
       "abs_acceptable": true,
       "stable": true,
-      "n_samples": 122,
-      "value": 0.026051406250000003,
+      "n_samples": 123,
+      "value": 0.013030703125000001,
       "ok": true,
       "level": "L2",
       "pctile_calm": 40,
@@ -26,8 +26,8 @@
       "rel_calm": true,
       "abs_acceptable": true,
       "stable": true,
-      "n_samples": 82,
-      "value": 0.0033,
+      "n_samples": 83,
+      "value": 0.0029,
       "exp": "2029-01-19",
       "ok": true,
       "level": "L2",
@@ -45,17 +45,17 @@
     }
   },
   "iv": {
-    "atm_iv": 0.026051406250000003,
+    "atm_iv": 0.013030703125000001,
     "pctile": 4.1,
-    "n_samples": 122,
+    "n_samples": 123,
     "rel_calm": true,
     "abs_acceptable": true,
     "stable": true
   },
   "liquidity": {
     "has_leaps": true,
-    "total_int": 2242632,
-    "total_vol": 170084,
+    "total_int": 2279924,
+    "total_vol": 133706,
     "usable_strikes": 5,
     "best_spread_pct": 0.037,
     "liquid": true,
@@ -101,14 +101,14 @@
         "ask": 113.85
       }
     ],
-    "leaps_atm_iv": 0.0033,
+    "leaps_atm_iv": 0.0029,
     "leaps_iv_exp": "2029-01-19"
   },
   "skew": {
-    "skew_type": "put",
-    "call_iv": 0.063,
+    "skew_type": "neutral",
+    "call_iv": 0.125,
     "put_iv": 0.125,
-    "pc_vol_ratio": 0.196
+    "pc_vol_ratio": 0.505
   },
   "viewpoint": {
     "has_viewpoint": true,
