@@ -1,5 +1,66 @@
 {
-  "updated_at": "2026-12-10T09:57:47.298680",
-  "count": 0,
-  "blind_spots": []
+  "updated_at": "2026-12-11T11:09:12.914707",
+  "count": 5,
+  "blind_spots": [
+    {
+      "name": "Nasdaq",
+      "ticker": "NDAQ",
+      "mentions_today": 3,
+      "total_mentions": 10,
+      "consecutive_days": 3,
+      "is_strong": true,
+      "evidence": [
+        "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+        "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities"
+      ]
+    },
+    {
+      "name": "GameStop",
+      "ticker": "GME-WT",
+      "mentions_today": 2,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
+      "evidence": [
+        "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+        "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
+      ]
+    },
+    {
+      "name": "Forward",
+      "ticker": "FWDI",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+        "Forward-deployed engineers: The six-figure AI job companies can’t fill"
+      ]
+    },
+    {
+      "name": "Southern",
+      "ticker": "SOMN",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Michigan auto industry under pressure from China, Southern states",
+        "Michigan auto industry under pressure from China, Southern states"
+      ]
+    },
+    {
+      "name": "Principal Financial",
+      "ticker": "PFG",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousand",
+        "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousand"
+      ]
+    }
+  ]
 }

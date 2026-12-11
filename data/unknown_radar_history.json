@@ -22,9 +22,9 @@
   },
   "Nasdaq": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-08",
-    "consecutive_days": 2,
-    "total_mentions": 7,
+    "last_seen": "2026-12-11",
+    "consecutive_days": 3,
+    "total_mentions": 10,
     "ticker": "NDAQ"
   },
   "Beijing": {
@@ -36,9 +36,9 @@
   },
   "GameStop": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-11",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "GME-WT"
   },
   "Arizona": {
@@ -89,5 +89,26 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "GABC"
+  },
+  "Forward": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "FWDI"
+  },
+  "Southern": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "SOMN"
+  },
+  "Principal Financial": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "PFG"
   }
 }
