@@ -111,7 +111,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "➖持平(峰0.7x/今0.7x)"
   },
@@ -227,7 +234,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "💀歸零(0.07x)"
   },
@@ -343,7 +357,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "❌沒噴(峰0.2x)"
   },
@@ -459,7 +480,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "➖持平(峰0.8x/今0.8x)"
   },
@@ -574,7 +602,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "💀歸零(0.05x)"
   },
@@ -689,7 +724,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "💀歸零(0.05x)"
   },
@@ -804,7 +846,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "➖持平(峰0.7x/今0.7x)"
   },
@@ -919,7 +968,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "❌沒噴(峰0.1x)"
   },
@@ -1034,7 +1090,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "💀歸零(0.09x)"
   },
@@ -1149,7 +1212,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "❌沒噴(峰0.2x)"
   },
@@ -1264,7 +1334,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "❌沒噴(峰0.2x)"
   },
@@ -1379,7 +1456,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "❌沒噴(峰0.3x)"
   },
@@ -1494,7 +1578,14 @@
       "observed_at": "2026-12-07",
       "late_days": 1
     },
-    "t10": null,
+    "t10": {
+      "opt_price": null,
+      "spot": null,
+      "iv": null,
+      "note": "err:Too Many Requests. Rate limited. Try after a while.",
+      "observed_at": "2026-12-11",
+      "late_days": 0
+    },
     "t20": null,
     "verdict": "➖持平(峰0.9x/今0.9x)"
   },
@@ -12102,6 +12193,173 @@
         "iv": 67.64558721923831
       }
     ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-10_WMT_2026-12-18_128.0",
+    "snapshot_date": "2026-12-10",
+    "ticker": "WMT",
+    "expiry": "2026-12-18",
+    "strike": 128.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次02-18)",
+    "entry_price": 0.72,
+    "entry_iv": 6.250937500000001,
+    "entry_spot": 124.62000274658203,
+    "oi": 1918,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-18)"
+    ],
+    "volume": 6411,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-10 20:55:03",
+    "quote_at": "2026-12-11T11:36:36Z",
+    "underlying_at": "2026-12-11T11:36:36Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-10_ASTS_2026-12-18_27.0",
+    "snapshot_date": "2026-12-10",
+    "ticker": "ASTS",
+    "expiry": "2026-12-18",
+    "strike": 27.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅吃不到財報(下次03-01)",
+    "entry_price": 0.87,
+    "entry_iv": 12.500875,
+    "entry_spot": 24.93000030517578,
+    "oi": 763,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次03-01)"
+    ],
+    "volume": 1563,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-10 20:59:39",
+    "quote_at": "2026-12-11T11:36:36Z",
+    "underlying_at": "2026-12-11T11:36:36Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-10_BAC_2027-01-15_50.0",
+    "snapshot_date": "2026-12-10",
+    "ticker": "BAC",
+    "expiry": "2027-01-15",
+    "strike": 50.0,
+    "score": 8,
+    "tags": "🆕新倉暴量 🚬菸屁股 🔥萬人塚 📅覆蓋財報(01-15)",
+    "entry_price": 0.35,
+    "entry_iv": 6.250937500000001,
+    "entry_spot": 45.31999969482422,
+    "oi": 33534,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "first_seen_in_feed",
+      "cigar_butt",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-15)"
+    ],
+    "volume": 6819,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-10 20:57:42",
+    "quote_at": "2026-12-11T11:36:36Z",
+    "underlying_at": "2026-12-11T11:36:36Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-10_NBIS_2026-12-18_95.0",
+    "snapshot_date": "2026-12-10",
+    "ticker": "NBIS",
+    "expiry": "2026-12-18",
+    "strike": 95.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-11)",
+    "entry_price": 5.25,
+    "entry_iv": 6.250937500000001,
+    "entry_spot": 90.2300033569336,
+    "oi": 1881,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-11)"
+    ],
+    "volume": 3446,
+    "premium_tier": "heavy",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.0,
+    "entry_ask": 0.0,
+    "last_trade_at": "2026-12-10 20:58:59",
+    "quote_at": "2026-12-11T11:36:36Z",
+    "underlying_at": "2026-12-11T11:36:36Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [],
     "t5": null,
     "t10": null,
     "t20": null,
