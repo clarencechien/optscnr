@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11T11:37:30.035176",
+  "updated_at": "2026-12-12T11:53:03.763593",
   "version": "v8.7",
   "stage": 3,
-  "price": 139.22000122070312,
-  "market_cap_t": 1.832,
+  "price": 144.75999450683594,
+  "market_cap_t": 1.905,
   "total_shares_b": 13.16,
   "hard_cap_t": 2.2,
-  "atm_iv": 0.013030703125000001,
-  "iv_percentile": 4.1,
-  "pc_ratio": 0.5050899621212122,
+  "atm_iv": 0.5334926208496095,
+  "iv_percentile": 33.1,
+  "pc_ratio": 0.8046647230320699,
   "c_pool_frozen": false,
   "iv_stable": true,
   "gtc_levels_a": [
@@ -65,14 +65,14 @@
     }
   ],
   "dca_metrics": {
-    "ma50": 143.7,
+    "ma50": 143.64,
     "ma200": null,
-    "current_price": 139.22,
+    "current_price": 144.76,
     "avg_cost": 145.56,
     "total_shares": 779,
     "total_invested": 113393.12,
-    "current_value": 108452.38,
-    "unrealized_pnl_pct": -4.4,
+    "current_value": 112768.04,
+    "unrealized_pnl_pct": -0.6,
     "pool_a_target": 120000.0,
     "pool_a_filled_pct": 94.5
   },
@@ -80,51 +80,51 @@
     {
       "ticker": "RKLB",
       "desc": "Rocket Lab\uff08\u5c0f\u578b\u767c\u5c04\uff0c\u4e92\u88dc\u578b\uff09",
-      "price": 56.67,
-      "change_1m_pct": -14.3,
-      "recent_trend_pct": 2.8
+      "price": 55.84,
+      "change_1m_pct": -12.8,
+      "recent_trend_pct": 4.0
     },
     {
       "ticker": "ASTS",
       "desc": "AST SpaceMobile\uff08\u885b\u661f\u76f4\u9023\uff0c\u7af6\u722d\u578b\uff09",
-      "price": 24.93,
-      "change_1m_pct": -31.9,
-      "recent_trend_pct": -5.9
+      "price": 23.91,
+      "change_1m_pct": -30.7,
+      "recent_trend_pct": -6.9
     },
     {
       "ticker": "RDW",
       "desc": "Redwire\uff08\u592a\u7a7a\u88fd\u9020\uff0c\u90e8\u5206\u7af6\u722d\uff09",
-      "price": 6.77,
-      "change_1m_pct": -19.4,
-      "recent_trend_pct": -1.4
+      "price": 6.69,
+      "change_1m_pct": -16.7,
+      "recent_trend_pct": -0.5
     },
     {
       "ticker": "PL",
       "desc": "Planet Labs\uff08\u885b\u661f\u5f71\u50cf\uff0c\u5229\u57fa\uff09",
-      "price": 12.36,
-      "change_1m_pct": -13.8,
-      "recent_trend_pct": -5.5
+      "price": 11.85,
+      "change_1m_pct": -14.7,
+      "recent_trend_pct": -3.1
     },
     {
       "ticker": "LUNR",
       "desc": "Intuitive Machines\uff08\u767b\u6708\uff0c\u90e8\u5206\u7af6\u722d\uff09",
-      "price": 9.87,
-      "change_1m_pct": -19.0,
-      "recent_trend_pct": -6.3
+      "price": 9.41,
+      "change_1m_pct": -27.8,
+      "recent_trend_pct": -7.4
     },
     {
       "ticker": "SPIR",
       "desc": "Spire Global\uff08\u885b\u661f\u6578\u64da\uff0c\u5229\u57fa\uff09",
-      "price": 6.92,
-      "change_1m_pct": -30.6,
-      "recent_trend_pct": -12.8
+      "price": 6.85,
+      "change_1m_pct": -26.2,
+      "recent_trend_pct": -14.3
     },
     {
       "ticker": "BKSY",
       "desc": "BlackSky\uff08\u885b\u661f\u5f71\u50cf\uff0c\u5229\u57fa\uff09",
-      "price": 16.54,
-      "change_1m_pct": -31.4,
-      "recent_trend_pct": -17.3
+      "price": 16.5,
+      "change_1m_pct": -29.0,
+      "recent_trend_pct": -14.7
     }
   ]
 }
