@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:20+00:00",
+ "generated_at": "2026-12-12T17:59:57+00:00",
  "today": "2026-12-12",
  "cadence": "weekly",
  "tldr": [
@@ -316,11 +316,11 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-11",
-  "age_days": 1,
-  "last_overall": "PARTIAL(m1)",
+  "as_of": "2026-12-12",
+  "age_days": 0,
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1"
+   "m5"
   ],
   "full_overall": "GREEN",
   "full_ts": "2026-12-10",
@@ -351,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "GREEN",
-    "headline": "export_controls_tariffs:10e(15m) / n2_arizona_ramp:13e(16m) / cowos_capacity:5e / geopolitics:4e / hyperscaler_capex:6e(7m)",
-    "ts": "2026-12-11T19:22:44.765268+00:00"
+    "status": "RED",
+    "headline": "export_controls_tariffs:10e(14m) / n2_arizona_ramp:13e(16m) / cowos_capacity:5e / geopolitics:4e / hyperscaler_capex:7e(8m)",
+    "ts": "2026-12-12T17:59:54.407335+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -670,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-11"
+   "text": "tsmc_radar：最新 2026-12-12"
   },
   {
    "level": "ok",
