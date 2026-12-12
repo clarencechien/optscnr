@@ -1,63 +1,37 @@
 {
-  "updated_at": "2026-12-11T10:33:16.223842",
+  "updated_at": "2026-12-12T10:42:14.756510",
   "stats": {
     "total_items": 57,
-    "items_with_company": 16,
-    "items_with_catalyst": 10,
-    "items_both": 3
+    "items_with_company": 11,
+    "items_with_catalyst": 7,
+    "items_both": 2
   },
-  "count": 11,
+  "count": 9,
   "tickers": [
-    "NVDA",
-    "COST",
+    "META",
     "CRWV",
-    "TGT",
-    "AMD",
-    "XYZ",
-    "AFRM",
-    "WMT",
-    "BAC",
-    "AAPL",
-    "META"
+    "NVDA",
+    "NFLX",
+    "MSFT",
+    "AMZN",
+    "COIN",
+    "AVGO",
+    "GOLD"
   ],
   "details": [
     {
-      "symbol": "NVDA",
-      "score": 8.5,
+      "symbol": "META",
+      "score": 2.5,
       "evidence": [
         {
-          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-          "catalysts": [],
-          "has_catalyst": false
+          "title": "Meta soars in a tough week for the market. What's going right there",
+          "catalysts": [
+            "soars"
+          ],
+          "has_catalyst": true
         },
         {
-          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "COST",
-      "score": 2.0,
-      "evidence": [
-        {
-          "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -65,110 +39,109 @@
     },
     {
       "symbol": "CRWV",
-      "score": 2,
+      "score": 2.5,
       "evidence": [
         {
-          "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+          "title": "The CoreWeave panic is overdone. Here's why",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
           "catalysts": [
-            "collapse"
+            "drops"
           ],
           "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "TGT",
+      "symbol": "NVDA",
       "score": 1.5,
       "evidence": [
         {
-          "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+          "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "FT Vest Dow Jones Internet & Target Income ETF declares $0.1371 dividend",
+          "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF® declares $0.3705 dividend",
+          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AMD",
-      "score": 0.5,
+      "symbol": "NFLX",
+      "score": 1.0,
       "evidence": [
         {
-          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+          "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "XYZ",
+      "symbol": "MSFT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AFRM",
+      "symbol": "AMZN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+          "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "WMT",
+      "symbol": "COIN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "BAC",
+      "symbol": "AVGO",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AAPL",
+      "symbol": "GOLD",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "META",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "AI startup Instinct expands beyond WhatsApp as restrictions loom",
+          "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -176,7 +149,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 1,
-    "OpenAI (private)": 1
+    "Anthropic (private)": 4,
+    "OpenAI (private)": 2
   }
 }
