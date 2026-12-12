@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11 11:43 UTC",
+  "generated_at": "2026-12-12 12:00 UTC",
   "prereg_date": "2026-09-08",
   "cost_factor": 0.86,
   "min_n": 30,
-  "n_signals": 3474,
+  "n_signals": 3500,
   "n_mature": 1849,
   "overall": {
     "n": 1849,
@@ -682,13 +682,13 @@
     "stop_half": "-50%停+2x半"
   },
   "control": {
-    "n_days": 54,
-    "n_ticker_days": 3929,
+    "n_days": 55,
+    "n_ticker_days": 4003,
     "horizon_days": 20,
     "threshold_pct": 10.0,
-    "listed_n": 936,
-    "listed_rate": 0.177,
-    "universe_rate": 0.219,
+    "listed_n": 949,
+    "listed_rate": 0.181,
+    "universe_rate": 0.223,
     "edge_pp": -4.2,
     "verdict_rule": "上榜組 − universe < 5 個百分點（≥100 個上榜標的-日後判）→ 選標的無 edge"
   }
