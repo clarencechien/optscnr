@@ -1,65 +1,53 @@
 {
-  "updated_at": "2026-12-11T11:09:12.914707",
-  "count": 5,
+  "updated_at": "2026-12-12T11:30:10.337172",
+  "count": 4,
   "blind_spots": [
     {
       "name": "Nasdaq",
       "ticker": "NDAQ",
-      "mentions_today": 3,
-      "total_mentions": 10,
-      "consecutive_days": 3,
-      "is_strong": true,
-      "evidence": [
-        "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-        "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities"
-      ]
-    },
-    {
-      "name": "GameStop",
-      "ticker": "GME-WT",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 12,
+      "consecutive_days": 4,
       "is_strong": true,
       "evidence": [
-        "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-        "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
+        "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+        "J-Star receives Nasdaq minimum shares deficiency notice"
       ]
     },
     {
       "name": "Forward",
       "ticker": "FWDI",
       "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
       "evidence": [
         "Forward-deployed engineers: The six-figure AI job companies can’t fill",
         "Forward-deployed engineers: The six-figure AI job companies can’t fill"
       ]
     },
     {
-      "name": "Southern",
-      "ticker": "SOMN",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Michigan auto industry under pressure from China, Southern states",
-        "Michigan auto industry under pressure from China, Southern states"
-      ]
-    },
-    {
-      "name": "Principal Financial",
+      "name": "Principal",
       "ticker": "PFG",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousand",
-        "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousand"
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "Principal outage: What to know as millions of customers can’t access 401(k)s"
+      ]
+    },
+    {
+      "name": "Principal Financial Group",
+      "ticker": "PFG",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "Principal outage: What to know as millions of customers can’t access 401(k)s"
       ]
     }
   ]
