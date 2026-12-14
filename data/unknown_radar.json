@@ -1,53 +1,41 @@
 {
-  "updated_at": "2026-12-12T11:30:10.337172",
-  "count": 4,
+  "updated_at": "2026-12-14T09:41:15.478392",
+  "count": 3,
   "blind_spots": [
     {
-      "name": "Nasdaq",
-      "ticker": "NDAQ",
-      "mentions_today": 2,
-      "total_mentions": 12,
-      "consecutive_days": 4,
-      "is_strong": true,
-      "evidence": [
-        "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-        "J-Star receives Nasdaq minimum shares deficiency notice"
-      ]
-    },
-    {
-      "name": "Forward",
-      "ticker": "FWDI",
+      "name": "Principal",
+      "ticker": "PFG",
       "mentions_today": 2,
       "total_mentions": 4,
       "consecutive_days": 2,
       "is_strong": true,
       "evidence": [
-        "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-        "Forward-deployed engineers: The six-figure AI job companies can’t fill"
-      ]
-    },
-    {
-      "name": "Principal",
-      "ticker": "PFG",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-        "Principal outage: What to know as millions of customers can’t access 401(k)s"
+        "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping",
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
       ]
     },
     {
       "name": "Principal Financial Group",
       "ticker": "PFG",
       "mentions_today": 2,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
+      "evidence": [
+        "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping",
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
+      ]
+    },
+    {
+      "name": "IndiGo",
+      "ticker": "INACR",
+      "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-        "Principal outage: What to know as millions of customers can’t access 401(k)s"
+        "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights"
       ]
     }
   ]

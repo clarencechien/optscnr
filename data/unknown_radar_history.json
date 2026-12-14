@@ -27,47 +27,12 @@
     "total_mentions": 4,
     "ticker": "GME-WT"
   },
-  "Arizona": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "AZASF"
-  },
   "Business": {
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-07",
     "consecutive_days": 2,
     "total_mentions": 4,
     "ticker": "BFST"
-  },
-  "Ferrari": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "RACE"
-  },
-  "Vanguard": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "VGES"
-  },
-  "Schwab": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "SCHW-PJ"
-  },
-  "Fidelity": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "FIS"
   },
   "German": {
     "first_seen": "2026-12-08",
@@ -99,16 +64,23 @@
   },
   "Principal": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-14",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "PFG"
   },
   "Principal Financial Group": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
+    "consecutive_days": 2,
+    "total_mentions": 4,
+    "ticker": "PFG"
+  },
+  "IndiGo": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
     "consecutive_days": 1,
     "total_mentions": 2,
-    "ticker": "PFG"
+    "ticker": "INACR"
   }
 }
