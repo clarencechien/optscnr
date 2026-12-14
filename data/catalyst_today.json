@@ -1,147 +1,92 @@
 {
-  "updated_at": "2026-12-12T10:42:14.756510",
+  "updated_at": "2026-12-14T09:06:02.091277",
   "stats": {
     "total_items": 57,
-    "items_with_company": 11,
-    "items_with_catalyst": 7,
-    "items_both": 2
+    "items_with_company": 9,
+    "items_with_catalyst": 4,
+    "items_both": 1
   },
-  "count": 9,
+  "count": 5,
   "tickers": [
-    "META",
-    "CRWV",
-    "NVDA",
-    "NFLX",
     "MSFT",
-    "AMZN",
-    "COIN",
-    "AVGO",
-    "GOLD"
+    "BA",
+    "META",
+    "NVDA",
+    "MU"
   ],
   "details": [
     {
-      "symbol": "META",
-      "score": 2.5,
+      "symbol": "MSFT",
+      "score": 2.0,
       "evidence": [
         {
-          "title": "Meta soars in a tough week for the market. What's going right there",
-          "catalysts": [
-            "soars"
-          ],
-          "has_catalyst": true
+          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+          "catalysts": [],
+          "has_catalyst": false
         },
         {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate ",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "CRWV",
-      "score": 2.5,
+      "symbol": "BA",
+      "score": 2,
       "evidence": [
         {
-          "title": "The CoreWeave panic is overdone. Here's why",
+          "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+          "catalysts": [
+            "unveils"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-          "catalysts": [
-            "drops"
-          ],
-          "has_catalyst": true
+          "title": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+          "catalysts": [],
+          "has_catalyst": false
         }
       ]
     },
     {
       "symbol": "NVDA",
-      "score": 1.5,
-      "evidence": [
-        {
-          "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "NFLX",
       "score": 1.0,
       "evidence": [
         {
-          "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MSFT",
+      "symbol": "MU",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "COIN",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "GOLD",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -149,7 +94,6 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 4,
-    "OpenAI (private)": 2
+    "Anthropic (private)": 1
   }
 }
