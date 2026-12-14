@@ -63,11 +63,11 @@
       "outcome": {
         "t5": 0.31,
         "t10": 0.31,
-        "t20": null,
+        "t20": 0.06,
         "peak": 0.31,
-        "mature": false,
-        "verdict": "❌沒噴(峰0.3x)",
-        "filled_at": "2026-12-11"
+        "mature": true,
+        "verdict": "💀歸零(0.06x)",
+        "filled_at": "2026-12-14"
       }
     }
   ],

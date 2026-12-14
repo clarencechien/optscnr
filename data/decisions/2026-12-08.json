@@ -58,7 +58,16 @@
       },
       "q_event": null,
       "note": null,
-      "status": "error"
+      "status": "error",
+      "outcome": {
+        "t5": 0.59,
+        "t10": null,
+        "t20": null,
+        "peak": 0.59,
+        "mature": false,
+        "verdict": "➖持平(峰0.6x/今0.6x)",
+        "filled_at": "2026-12-14"
+      }
     }
   ],
   "facts_proposed": [],

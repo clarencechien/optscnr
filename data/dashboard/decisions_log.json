@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T00:35:42Z",
+ "generated_at": "2026-12-14T23:15:21Z",
  "n_days": 68,
  "t8_by_event_answer": {
   "有": {
-   "n": 18,
-   "hit_rate": 0.278,
-   "avg_peak": 1.74
+   "n": 19,
+   "hit_rate": 0.263,
+   "avg_peak": 1.66
   },
   "無": {
    "n": 4,
@@ -96,7 +96,15 @@
      },
      "note": null,
      "status": "error",
-     "outcome": null
+     "outcome": {
+      "t5": 0.59,
+      "t10": null,
+      "t20": null,
+      "peak": 0.59,
+      "mature": false,
+      "verdict": "➖持平(峰0.6x/今0.6x)",
+      "filled_at": "2026-12-14"
+     }
     }
    ]
   },
@@ -241,11 +249,11 @@
      "outcome": {
       "t5": 0.31,
       "t10": 0.31,
-      "t20": null,
+      "t20": 0.06,
       "peak": 0.31,
-      "mature": false,
-      "verdict": "❌沒噴(峰0.3x)",
-      "filled_at": "2026-12-11"
+      "mature": true,
+      "verdict": "💀歸零(0.06x)",
+      "filled_at": "2026-12-14"
      }
     }
    ]
