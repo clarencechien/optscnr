@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-13T17:29:34+00:00",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14T20:01:54+00:00",
+ "today": "2026-12-14",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-11）：本週無警報、預算未動 → 等（2026-12-18 再看）。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
-  "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51",
+  "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -16.1% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
   "2330 前提 🟢 GREEN；🔀 背離：前提健在（GREEN）、價格 20 日 -14.5% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 21.5，3 年分位 57 → 20",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
  "weather": {
   "status": "OK",
   "as_of": "2026-12-11",
-  "age_days": 2,
+  "age_days": 3,
   "regime": "NEUTRAL",
   "emoji": "⛅",
   "score": 0.095,
@@ -92,7 +92,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-11",
-  "age_days": 2,
+  "age_days": 3,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -237,87 +237,94 @@
  "delta": {
   "status": "OK",
   "label": "2308",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "age_days": 0,
-  "last_overall": "PARTIAL(m5)",
+  "last_overall": "YELLOW",
   "last_modules_requested": [
-   "m5"
+   "m1",
+   "m2",
+   "m3",
+   "m4",
+   "m5",
+   "m6",
+   "m8",
+   "m9"
   ],
   "full_overall": "YELLOW",
-  "full_ts": "2026-12-10",
+  "full_ts": "2026-12-14",
   "modules": [
    {
     "module": "M1 revenue_acceleration",
     "status": "GREEN",
     "headline": "2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月",
-    "ts": "2026-12-12T20:14:08.726619+00:00"
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M2 bullwhip_health",
     "status": "GREEN",
     "headline": "合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M3 thai_shadow",
     "status": "YELLOW",
     "headline": "DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M4 customs_flow",
-    "status": "GREEN",
-    "headline": "US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "status": "NO_DATA",
+    "headline": "Census fetch failed after 2 tries",
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M5 narrative_triggers",
     "status": "GREEN",
-    "headline": "capex_cut:6e(7m) / vr300_delay:15e(19m) / debt_financed_capex:16e(17m) / lc_psu_competition:0e",
-    "ts": "2026-12-13T16:39:29.820638+00:00"
+    "headline": "vr300_delay:16e(21m) / debt_financed_capex:14e(15m) / lc_psu_competition:0e",
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M6 peer_divergence",
     "status": "YELLOW",
     "headline": "cooling:3324領先+17pp",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M8 revision_velocity",
     "status": "NO_DATA",
     "headline": "下修 0/上修 0（樣本不足 <3，NO_DATA）",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    },
    {
     "module": "M9 valuation",
     "status": "GREEN",
-    "headline": "PER 31.4（3 年第 51 百分位；20 日前第 58）；觀察",
-    "ts": "2026-12-10T18:55:53.642742+00:00"
+    "headline": "PER 28.2（3 年第 33 百分位；20 日前第 55）；觀察",
+    "ts": "2026-12-14T20:01:52.586293+00:00"
    }
   ],
   "divergence": {
    "flag": "premise_ok_price_down",
-   "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -23.0% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 31.4，3 年分位 58 → 51",
+   "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -16.1% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
    "premise": "YELLOW",
-   "premise_ts": "2026-12-10T18:55:53.642742+00:00",
-   "ret_pct": -22.98,
+   "premise_ts": "2026-12-14T20:01:52.211994+00:00",
+   "ret_pct": -16.07,
    "lookback_sessions": 20,
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "valuation": {
-    "per": 31.38,
-    "per_pct": 51.2,
-    "per_then": 37.24,
-    "per_pct_then": 57.7,
+    "per": 28.23,
+    "per_pct": 33.1,
+    "per_then": 33.63,
+    "per_pct_then": 54.9,
     "history_years": 3
    }
   },
-  "scored_n": 165
+  "scored_n": 167
  },
  "tsmc": {
   "status": "OK",
   "label": "2330",
   "as_of": "2026-12-13",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -395,7 +402,7 @@
  "casino": {
   "status": "OK",
   "as_of": "2026-12-12",
-  "age_days": 1,
+  "age_days": 2,
   "rows": [
    {
     "ticker": "3661",
@@ -648,7 +655,7 @@
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 28
+   "days": 27
   }
  ],
  "checks": [
@@ -665,7 +672,7 @@
   {
    "level": "ok",
    "label": "delta_radar 正常",
-   "text": "delta_radar：最新 2026-12-13"
+   "text": "delta_radar：最新 2026-12-14"
   },
   {
    "level": "ok",
