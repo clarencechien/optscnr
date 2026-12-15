@@ -1,11 +1,4 @@
 {
-  "Formula": {
-    "first_seen": "2026-11-28",
-    "last_seen": "2026-12-07",
-    "consecutive_days": 3,
-    "total_mentions": 6,
-    "ticker": "FORTY"
-  },
   "Nasdaq": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-12",
@@ -13,26 +6,12 @@
     "total_mentions": 12,
     "ticker": "NDAQ"
   },
-  "Beijing": {
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "BGTCF"
-  },
   "GameStop": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-11",
     "consecutive_days": 2,
     "total_mentions": 4,
     "ticker": "GME-WT"
-  },
-  "Business": {
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "BFST"
   },
   "German": {
     "first_seen": "2026-12-08",
@@ -64,9 +43,9 @@
   },
   "Principal": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
-    "consecutive_days": 2,
-    "total_mentions": 4,
+    "last_seen": "2026-12-15",
+    "consecutive_days": 3,
+    "total_mentions": 6,
     "ticker": "PFG"
   },
   "Principal Financial Group": {
@@ -82,5 +61,12 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "INACR"
+  },
+  "Magic": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "MEGL"
   }
 }

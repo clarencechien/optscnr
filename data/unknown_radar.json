@@ -1,41 +1,29 @@
 {
-  "updated_at": "2026-12-14T09:41:15.478392",
-  "count": 3,
+  "updated_at": "2026-12-15T15:43:02.148037",
+  "count": 2,
   "blind_spots": [
     {
       "name": "Principal",
       "ticker": "PFG",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
       "is_strong": true,
       "evidence": [
-        "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping",
-        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
+        "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+        "Should you skip your employer's 401(k)? Here's what financial planners say"
       ]
     },
     {
-      "name": "Principal Financial Group",
-      "ticker": "PFG",
-      "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
-      "is_strong": true,
-      "evidence": [
-        "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping",
-        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
-      ]
-    },
-    {
-      "name": "IndiGo",
-      "ticker": "INACR",
+      "name": "Magic",
+      "ticker": "MEGL",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-        "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights"
+        "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+        "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise"
       ]
     }
   ]
