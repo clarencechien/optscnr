@@ -18709,5 +18709,513 @@
     "t10": null,
     "t20": null,
     "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_MSFT_2027-02-19_570.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "MSFT",
+    "expiry": "2027-02-19",
+    "strike": 570.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🆕新倉暴量 🚬菸屁股 📅覆蓋財報(01-27)",
+    "entry_price": 0.86,
+    "entry_iv": 39.050902465820315,
+    "entry_spot": 422.2799987792969,
+    "oi": 10772,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-27)"
+    ],
+    "volume": 23090,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.74,
+    "entry_ask": 1.19,
+    "last_trade_at": "2026-12-15 20:36:06",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 422.2799987792969,
+        "last": 0.86,
+        "bid": 0.74,
+        "ask": 1.19,
+        "iv": 39.050902465820315
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_LUNR_2027-03-19_15.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "LUNR",
+    "expiry": "2027-03-19",
+    "strike": 15.0,
+    "score": 9,
+    "tags": "🚨異常掃貨 🚀點火(2.9x) 🚬菸屁股 📅吃不到財報(下次03-25)",
+    "entry_price": 0.53,
+    "entry_iv": 112.59809326171877,
+    "entry_spot": 8.710000038146973,
+    "oi": 2362,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "ignition",
+      "cigar_butt"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次03-25)"
+    ],
+    "volume": 6769,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.48,
+    "entry_ask": 0.7,
+    "last_trade_at": "2026-12-15 20:47:36",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 8.710000038146973,
+        "last": 0.53,
+        "bid": 0.48,
+        "ask": 0.7,
+        "iv": 112.59809326171877
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_NVDA_2027-03-19_140.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "NVDA",
+    "expiry": "2027-03-19",
+    "strike": 140.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(02-24)",
+    "entry_price": 7.06,
+    "entry_iv": 58.09978424072266,
+    "entry_spot": 119.22000122070312,
+    "oi": 19409,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(02-24)"
+    ],
+    "volume": 45993,
+    "premium_tier": "heavy",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 7.0,
+    "entry_ask": 7.1,
+    "last_trade_at": "2026-12-15 20:59:45",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 119.22000122070312,
+        "last": 7.06,
+        "bid": 7.0,
+        "ask": 7.1,
+        "iv": 58.09978424072266
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_NVDA_2028-01-21_250.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "NVDA",
+    "expiry": "2028-01-21",
+    "strike": 250.0,
+    "score": 8,
+    "tags": "🚀點火(3.1x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(02-24)",
+    "entry_price": 3.5,
+    "entry_iv": 51.20898400878906,
+    "entry_spot": 119.22000122070312,
+    "oi": 54228,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(02-24)"
+    ],
+    "volume": 13422,
+    "premium_tier": "heavy",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.45,
+    "entry_ask": 3.55,
+    "last_trade_at": "2026-12-15 20:57:30",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 119.22000122070312,
+        "last": 3.5,
+        "bid": 3.45,
+        "ask": 3.55,
+        "iv": 51.20898400878906
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_SOFI_2028-01-21_30.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "SOFI",
+    "expiry": "2028-01-21",
+    "strike": 30.0,
+    "score": 8,
+    "tags": "🚀點火(4.2x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(01-29)",
+    "entry_price": 0.35,
+    "entry_iv": 58.39885351562499,
+    "entry_spot": 12.039999961853027,
+    "oi": 34881,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-29)"
+    ],
+    "volume": 4283,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.33,
+    "entry_ask": 0.35,
+    "last_trade_at": "2026-12-15 20:59:23",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 12.039999961853027,
+        "last": 0.35,
+        "bid": 0.33,
+        "ask": 0.35,
+        "iv": 58.39885351562499
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_VKTX_2027-05-21_60.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "VKTX",
+    "expiry": "2027-05-21",
+    "strike": 60.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(02-10)",
+    "entry_price": 3.48,
+    "entry_iv": 82.5074991455078,
+    "entry_spot": 40.130001068115234,
+    "oi": 1550,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(02-10)"
+    ],
+    "volume": 2074,
+    "premium_tier": "heavy",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.4,
+    "entry_ask": 3.55,
+    "last_trade_at": "2026-12-15 20:59:46",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 40.130001068115234,
+        "last": 3.48,
+        "bid": 3.4,
+        "ask": 3.55,
+        "iv": 82.5074991455078
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_RKT_2027-01-15_19.2",
+    "snapshot_date": "2026-12-15",
+    "ticker": "RKT",
+    "expiry": "2027-01-15",
+    "strike": 19.2,
+    "score": 8,
+    "tags": "🚀點火(8.6x) 🚬菸屁股 🔥萬人塚 📅吃不到財報(下次02-22)",
+    "entry_price": 0.05,
+    "entry_iv": 53.71140039062501,
+    "entry_spot": 15.369999885559082,
+    "oi": 34655,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "cigar_butt",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-22)"
+    ],
+    "volume": 525,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.04,
+    "entry_ask": 0.1,
+    "last_trade_at": "2026-12-15 20:59:39",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 15.369999885559082,
+        "last": 0.05,
+        "bid": 0.04,
+        "ask": 0.1,
+        "iv": 53.71140039062501
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_CRWV_2027-03-19_85.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "CRWV",
+    "expiry": "2027-03-19",
+    "strike": 85.0,
+    "score": 8,
+    "tags": "🚀點火(3.2x) 🚬菸屁股 🔥萬人塚 📅覆蓋財報(02-25)",
+    "entry_price": 0.87,
+    "entry_iv": 95.16606396484374,
+    "entry_spot": 41.2400016784668,
+    "oi": 31955,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "cigar_butt",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(02-25)"
+    ],
+    "volume": 330,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.77,
+    "entry_ask": 0.92,
+    "last_trade_at": "2026-12-15 20:58:18",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 41.2400016784668,
+        "last": 0.87,
+        "bid": 0.77,
+        "ask": 0.92,
+        "iv": 95.16606396484374
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_ACHR_2028-01-21_5.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "ACHR",
+    "expiry": "2028-01-21",
+    "strike": 5.0,
+    "score": 8,
+    "tags": "🚀點火(2.6x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(03-01)",
+    "entry_price": 0.57,
+    "entry_iv": 94.92192578125,
+    "entry_spot": 2.7300000190734863,
+    "oi": 36516,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(03-01)"
+    ],
+    "volume": 308,
+    "premium_tier": "lottery",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 0.56,
+    "entry_ask": 0.59,
+    "last_trade_at": "2026-12-15 20:53:17",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_STOP_HALF",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 2.7300000190734863,
+        "last": 0.57,
+        "bid": 0.56,
+        "ask": 0.59,
+        "iv": 94.92192578125
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-15_RKLB_2028-01-21_85.0",
+    "snapshot_date": "2026-12-15",
+    "ticker": "RKLB",
+    "expiry": "2028-01-21",
+    "strike": 85.0,
+    "score": 8,
+    "tags": "🚀點火(7.5x) 🔭LEAPS 🔥萬人塚 📅覆蓋財報(02-25)",
+    "entry_price": 11.55,
+    "entry_iv": 81.60418786621094,
+    "entry_spot": 57.02000045776367,
+    "oi": 38949,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "ignition",
+      "leaps",
+      "mass_grave"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(02-25)"
+    ],
+    "volume": 292,
+    "premium_tier": "heavy",
+    "news_at_signal": false,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 11.4,
+    "entry_ask": 12.4,
+    "last_trade_at": "2026-12-15 19:38:04",
+    "quote_at": "2026-12-15T23:05:34Z",
+    "underlying_at": "2026-12-15T23:05:34Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-15",
+        "spot": 57.02000045776367,
+        "last": 11.55,
+        "bid": 11.4,
+        "ask": 12.4,
+        "iv": 81.60418786621094
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
   }
 ]
