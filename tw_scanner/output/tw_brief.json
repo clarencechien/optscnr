@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T22:08:17+00:00",
+ "generated_at": "2026-12-15T22:56:52+00:00",
  "today": "2026-12-15",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-18）：本月預算已於 2026-12-14 動用（月末例行），本月不再行動。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
   "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -7.5%）；PER 20.9，3 年分位 25 → 16",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -7.8%）；PER 20.9，3 年分位 25 → 16",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
  "weather": {
@@ -316,18 +316,11 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-14",
-  "age_days": 1,
-  "last_overall": "GREEN",
+  "as_of": "2026-12-15",
+  "age_days": 0,
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m5"
   ],
   "full_overall": "GREEN",
   "full_ts": "2026-12-14",
@@ -358,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "export_controls_tariffs:11e(17m) / n2_arizona_ramp:11e(13m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:7e(8m)",
-    "ts": "2026-12-14T21:06:37.147184+00:00"
+    "status": "RED",
+    "headline": "export_controls_tariffs:12e(14m) / n2_arizona_ramp:12e(15m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:6e(7m)",
+    "ts": "2026-12-15T22:56:49.499538+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -383,12 +376,12 @@
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -7.5%）；PER 20.9，3 年分位 25 → 16",
+   "text": "無背離（前提 GREEN、價格 20 日 -7.8%）；PER 20.9，3 年分位 25 → 16",
    "premise": "GREEN",
-   "premise_ts": "2026-12-14T21:06:36.632777+00:00",
-   "ret_pct": -7.45,
+   "premise_ts": "2026-12-14T21:06:37.147184+00:00",
+   "ret_pct": -7.83,
    "lookback_sessions": 20,
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "valuation": {
     "per": 20.87,
     "per_pct": 15.7,
@@ -397,7 +390,7 @@
     "history_years": 3
    }
   },
-  "scored_n": 70
+  "scored_n": 71
  },
  "casino": {
   "status": "OK",
@@ -677,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-14"
+   "text": "tsmc_radar：最新 2026-12-15"
   },
   {
    "level": "ok",
