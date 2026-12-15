@@ -1,65 +1,47 @@
 {
-  "updated_at": "2026-12-14T09:06:02.091277",
+  "updated_at": "2026-12-15T15:04:02.643468",
   "stats": {
     "total_items": 57,
-    "items_with_company": 9,
-    "items_with_catalyst": 4,
-    "items_both": 1
+    "items_with_company": 21,
+    "items_with_catalyst": 5,
+    "items_both": 3
   },
-  "count": 5,
+  "count": 13,
   "tickers": [
-    "MSFT",
-    "BA",
-    "META",
+    "ORCL",
     "NVDA",
-    "MU"
+    "JPM",
+    "AAPL",
+    "PFE",
+    "GM",
+    "TSLA",
+    "BA",
+    "NET",
+    "MRVL",
+    "CRWV",
+    "NBIS",
+    "MRNA"
   ],
   "details": [
     {
-      "symbol": "MSFT",
-      "score": 2.0,
+      "symbol": "ORCL",
+      "score": 7.0,
       "evidence": [
         {
-          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate ",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "BA",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
           "catalysts": [
-            "unveils"
+            "jumps",
+            "rising"
           ],
           "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "META",
-      "score": 1.0,
-      "evidence": [
+        },
         {
-          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "title": "Stocks are in correction. A recession signal is close.",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+          "title": "Wall St opens higher as Oracle results rekindle AI trade",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -67,26 +49,153 @@
     },
     {
       "symbol": "NVDA",
-      "score": 1.0,
+      "score": 2,
       "evidence": [
         {
-          "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+          "catalysts": [
+            "gains"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "score": 2.0,
+      "evidence": [
+        {
+          "title": "JPMorgan’s Top Internet SMid Picks for 2027: APP, RBLX, DUOL",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "title": "JPMorgan Equity And Options Total Return ETF declares quarterly distribution of $0.1706",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MU",
+      "symbol": "AAPL",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Apple delays AI listening features for Apple Watch to 'address feedback' ",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "PFE",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "GM",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "BA",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Boeing to cut more than 800 workers in Washington state",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "NET",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Why is Marvell Technology stock rallying today?",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "CRWV",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Why is CoreWeave stock climbing today?",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Why is Nebius stock climbing today?",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MRNA",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Moderna, Glaukos, Kymera lead mega-cap healthcare stocks with top momentum grades",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -94,6 +203,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 1
+    "OpenAI (private)": 2,
+    "Anthropic (private)": 2
   }
 }
