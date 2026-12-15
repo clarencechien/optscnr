@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T11:01:04+00:00",
+ "generated_at": "2026-12-15T22:08:17+00:00",
  "today": "2026-12-15",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-18）：本月預算已於 2026-12-14 動用（月末例行），本月不再行動。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
-  "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -16.1% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
+  "2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
   "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -7.5%）；PER 20.9，3 年分位 25 → 16",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
@@ -237,18 +237,11 @@
  "delta": {
   "status": "OK",
   "label": "2308",
-  "as_of": "2026-12-14",
-  "age_days": 1,
-  "last_overall": "YELLOW",
+  "as_of": "2026-12-15",
+  "age_days": 0,
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m5"
   ],
   "full_overall": "YELLOW",
   "full_ts": "2026-12-14",
@@ -279,9 +272,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "GREEN",
-    "headline": "vr300_delay:16e(21m) / debt_financed_capex:14e(15m) / lc_psu_competition:0e",
-    "ts": "2026-12-14T20:01:52.586293+00:00"
+    "status": "YELLOW",
+    "headline": "capex_cut:7e(8m) / vr300_delay:16e(20m) / debt_financed_capex:14e / lc_psu_competition:0e",
+    "ts": "2026-12-15T22:08:15.917766+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -304,12 +297,12 @@
   ],
   "divergence": {
    "flag": "premise_ok_price_down",
-   "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -16.1% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
+   "text": "🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33",
    "premise": "YELLOW",
-   "premise_ts": "2026-12-14T20:01:52.211994+00:00",
-   "ret_pct": -16.07,
+   "premise_ts": "2026-12-14T20:01:52.586293+00:00",
+   "ret_pct": -12.89,
    "lookback_sessions": 20,
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "valuation": {
     "per": 28.23,
     "per_pct": 33.1,
@@ -318,7 +311,7 @@
     "history_years": 3
    }
   },
-  "scored_n": 167
+  "scored_n": 168
  },
  "tsmc": {
   "status": "OK",
@@ -679,7 +672,7 @@
   {
    "level": "ok",
    "label": "delta_radar 正常",
-   "text": "delta_radar：最新 2026-12-14"
+   "text": "delta_radar：最新 2026-12-15"
   },
   {
    "level": "ok",
