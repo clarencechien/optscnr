@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T23:15:21Z",
- "n_days": 68,
+ "generated_at": "2026-12-15T16:12:40Z",
+ "n_days": 69,
  "t8_by_event_answer": {
   "有": {
    "n": 19,
@@ -19,6 +19,16 @@
   }
  },
  "days": [
+  {
+   "market_date": "2026-12-14",
+   "decided_at": "2026-12-15T00:35:06.770Z",
+   "model": "anthropic/claude-opus-5.5",
+   "prompt_version": "v4.2",
+   "llm_called": false,
+   "error": null,
+   "n_candidates": 0,
+   "candidates": []
+  },
   {
    "market_date": "2026-12-11",
    "decided_at": "2026-12-13T23:05:00.588Z",
@@ -103,7 +113,7 @@
       "peak": 0.59,
       "mature": false,
       "verdict": "➖持平(峰0.6x/今0.6x)",
-      "filled_at": "2026-12-14"
+      "filled_at": "2026-12-15"
      }
     }
    ]
