@@ -1464,13 +1464,13 @@
   {
     "date": "2026-12-15",
     "regime": "NEUTRAL",
-    "score": 0.008,
+    "score": -0.109,
     "alerts": [],
     "pcts": {
       "f_spot_20d": 31.3,
       "tx_delta": 31.3,
       "retail_mtx": 11.5,
-      "margin_chg": null
+      "margin_chg": 27.0
     }
   }
 ]
