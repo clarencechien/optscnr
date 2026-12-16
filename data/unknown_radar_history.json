@@ -13,13 +13,6 @@
     "total_mentions": 4,
     "ticker": "GME-WT"
   },
-  "German": {
-    "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "GABC"
-  },
   "Forward": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-12",
@@ -43,9 +36,9 @@
   },
   "Principal": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "consecutive_days": 3,
-    "total_mentions": 6,
+    "last_seen": "2026-12-16",
+    "consecutive_days": 4,
+    "total_mentions": 9,
     "ticker": "PFG"
   },
   "Principal Financial Group": {
@@ -68,5 +61,19 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "MEGL"
+  },
+  "WisdomTree": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "WT"
+  },
+  "Enbridge": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "EBBGF"
   }
 }

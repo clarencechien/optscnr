@@ -1,29 +1,41 @@
 {
-  "updated_at": "2026-12-15T15:43:02.148037",
-  "count": 2,
+  "updated_at": "2026-12-16T09:37:34.127368",
+  "count": 3,
   "blind_spots": [
     {
       "name": "Principal",
       "ticker": "PFG",
-      "mentions_today": 2,
-      "total_mentions": 6,
-      "consecutive_days": 3,
+      "mentions_today": 3,
+      "total_mentions": 9,
+      "consecutive_days": 4,
       "is_strong": true,
       "evidence": [
-        "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-        "Should you skip your employer's 401(k)? Here's what financial planners say"
+        "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+        "Principal’s 401(k) accounts are back online after outage. What to check when you log in"
       ]
     },
     {
-      "name": "Magic",
-      "ticker": "MEGL",
+      "name": "WisdomTree",
+      "ticker": "WT",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
-        "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise"
+        "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+        "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF"
+      ]
+    },
+    {
+      "name": "Enbridge",
+      "ticker": "EBBGF",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes",
+        "Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes"
       ]
     }
   ]
