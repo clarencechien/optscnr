@@ -1,81 +1,43 @@
 {
-  "updated_at": "2026-12-15T15:04:02.643468",
+  "updated_at": "2026-12-16T09:17:56.453699",
   "stats": {
     "total_items": 57,
-    "items_with_company": 21,
-    "items_with_catalyst": 5,
-    "items_both": 3
+    "items_with_company": 11,
+    "items_with_catalyst": 8,
+    "items_both": 1
   },
-  "count": 13,
+  "count": 10,
   "tickers": [
-    "ORCL",
     "NVDA",
-    "JPM",
     "AAPL",
-    "PFE",
+    "COIN",
+    "JPM",
+    "BRK-B",
+    "XYZ",
+    "SBUX",
     "GM",
-    "TSLA",
-    "BA",
-    "NET",
-    "MRVL",
-    "CRWV",
-    "NBIS",
-    "MRNA"
+    "PFE",
+    "AMZN"
   ],
   "details": [
     {
-      "symbol": "ORCL",
-      "score": 7.0,
-      "evidence": [
-        {
-          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-          "catalysts": [
-            "jumps",
-            "rising"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Stocks are in correction. A recession signal is close.",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Wall St opens higher as Oracle results rekindle AI trade",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
       "symbol": "NVDA",
-      "score": 2,
+      "score": 4.0,
       "evidence": [
         {
-          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
           "catalysts": [
-            "gains"
+            "launches"
           ],
           "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "JPM",
-      "score": 2.0,
-      "evidence": [
-        {
-          "title": "JPMorgan’s Top Internet SMid Picks for 2027: APP, RBLX, DUOL",
-          "catalysts": [],
-          "has_catalyst": false
         },
         {
-          "title": "JPMorgan Equity And Options Total Return ETF declares quarterly distribution of $0.1706",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659",
+          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -83,31 +45,78 @@
     },
     {
       "symbol": "AAPL",
-      "score": 1.0,
+      "score": 2.5,
       "evidence": [
         {
-          "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+          "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Apple delays AI listening features for Apple Watch to 'address feedback' ",
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "BRK-B",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "XYZ",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "PFE",
-      "score": 1.0,
+      "symbol": "SBUX",
+      "score": 0.5,
       "evidence": [
         {
-          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+          "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -125,77 +134,22 @@
       ]
     },
     {
-      "symbol": "TSLA",
+      "symbol": "PFE",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "BA",
+      "symbol": "AMZN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Boeing to cut more than 800 workers in Washington state",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "NET",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Why is Marvell Technology stock rallying today?",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "CRWV",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Why is CoreWeave stock climbing today?",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "NBIS",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Why is Nebius stock climbing today?",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRNA",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Moderna, Glaukos, Kymera lead mega-cap healthcare stocks with top momentum grades",
+          "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -203,7 +157,7 @@
     }
   ],
   "watch_only": {
-    "OpenAI (private)": 2,
-    "Anthropic (private)": 2
+    "Anthropic (private)": 2,
+    "OpenAI (private)": 1
   }
 }
