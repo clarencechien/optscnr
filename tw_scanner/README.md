@@ -1,6 +1,6 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-16 06:49 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-16 13:44 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
@@ -14,7 +14,7 @@ _README 由 build_readme.py 於 2026-12-16 06:49 UTC 重組；兩區塊各為該
 
 - 週檢查（2026-12-18）：本月預算已於 2026-12-14 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33
+- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -8.4%）；PER 28.2，3 年分位 55 → 33
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -7.8%）；PER 20.9，3 年分位 25 → 16
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -48,12 +48,12 @@ _README 由 build_readme.py 於 2026-12-16 06:49 UTC 重組；兩區塊各為該
 
 ### 2308
 - 前提（最近全模組 2026-12-14）：🟡 YELLOW
-- 🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33
+- 無背離（前提 YELLOW、價格 20 日 -8.4%）；PER 28.2，3 年分位 55 → 33
   - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - ⚪ M4 customs_flow：Census fetch failed after 2 tries
-  - 🟡 M5 narrative_triggers：capex_cut:7e(8m) / vr300_delay:16e(20m) / debt_financed_capex:14e / lc_psu_competition:0e
+  - 🟢 M5 narrative_triggers：capex_cut:7e(8m) / vr300_delay:15e(19m) / debt_financed_capex:14e / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 28.2（3 年第 33 百分位；20 日前第 55）；觀察
@@ -106,12 +106,12 @@ _README 由 build_readme.py 於 2026-12-16 06:49 UTC 重組；兩區塊各為該
 
 - ✅ 天氣台：最新 2026-12-15
 - ✅ DCA 帳本：最新 2026-12-15
-- ✅ delta_radar：最新 2026-12-15
+- ✅ delta_radar：最新 2026-12-16
 - ✅ tsmc_radar：最新 2026-12-15
 - ✅ 賭場 sector：最新 2026-12-16
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-16T06:49:11+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-16T13:44:25+00:00*
 
 ---
 
@@ -132,11 +132,11 @@ _README 由 build_readme.py 於 2026-12-16 06:49 UTC 重組；兩區塊各為該
 
 ---
 
-# Delta Radar (2308.TW) — 2026-12-15 22:08 UTC
+# Delta Radar (2308.TW) — 2026-12-16 13:44 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 🔀 前提 vs 價格：🔀 背離：前提健在（YELLOW）、價格 20 日 -12.9% —— 跌的是估值不是基本面（或市場知道儀器不知道的事）；PER 28.2，3 年分位 55 → 33
+## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -8.4%）；PER 28.2，3 年分位 55 → 33
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -144,20 +144,20 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:7e(8m) / vr300_delay:16e(20m) / debt_financed_capex:14e / lc_psu_competition:0e |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:7e(8m) / vr300_delay:15e(19m) / debt_financed_capex:14e / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
     "capex_cut": 7,
-    "vr300_delay": 16,
+    "vr300_delay": 15,
     "debt_financed_capex": 14,
     "lc_psu_competition": 0
   },
   "mentions": {
     "capex_cut": 8,
-    "vr300_delay": 20,
+    "vr300_delay": 19,
     "debt_financed_capex": 14,
     "lc_psu_competition": 0
   },
@@ -166,21 +166,21 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
       "events": 7,
       "mentions": 8,
       "gate": "zscore",
-      "z": 1.73,
+      "z": 1.24,
       "denial": false
     },
     "vr300_delay": {
-      "events": 16,
-      "mentions": 20,
+      "events": 15,
+      "mentions": 19,
       "gate": "zscore",
-      "z": -0.2,
+      "z": -1.76,
       "denial": true
     },
     "debt_financed_capex": {
       "events": 14,
       "mentions": 14,
       "gate": "zscore",
-      "z": -0.14,
+      "z": -0.33,
       "denial": false
     },
     "lc_psu_competition": {
@@ -199,12 +199,12 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
 - [vr300_delay] Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes - Yahoo Finance
+- [debt_financed_capex] NVIDIA $25B, Oracle $45B-$50B: AI Debt Wave [2026] - shattered.io
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
 - [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
-- [debt_financed_capex] AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America War
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **4** 筆；state 已有 outcomes 的 entry：**194/194**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**195/195**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -214,7 +214,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 38 / -9.94 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 33 / -9.64 | 27 / -8.93 | 3 | ⚠️ 處決候選：GREEN 劣於 YELLOW/RED |
 | M4 | 47 / -9.54 | 4 / -1.52 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 77 / -7.36 | 67 / -10.39 | 64 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 77 / -7.36 | 67 / -10.39 | 65 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 42 / -7.43 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
