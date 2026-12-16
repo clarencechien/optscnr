@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-15T16:04:19.494138",
+  "updated_at": "2026-12-16T09:53:29.605017",
   "version": "sage_v0.4",
   "market_date": "2026-12-15",
-  "days_since_ipo": 186,
-  "price": 147.94000244140625,
-  "phase": "P1",
+  "days_since_ipo": 187,
+  "price": 146.9499969482422,
+  "phase": "P2",
   "level": "L2",
   "transition": null,
   "gate_mode": "near",
   "gates": {
     "near": {
-      "pctile": 23.2,
+      "pctile": 1.6,
       "rel_calm": true,
       "abs_acceptable": true,
       "stable": true,
       "n_samples": 125,
-      "value": 0.5038705212402345,
+      "value": 0.002614140625,
       "ok": true,
       "level": "L2",
       "pctile_calm": 40,
       "abs_gate": 0.55
     },
     "leaps": {
-      "pctile": 32.9,
+      "pctile": 0.0,
       "rel_calm": true,
-      "abs_acceptable": false,
+      "abs_acceptable": true,
       "stable": false,
       "n_samples": 85,
-      "value": 0.6029,
+      "value": 0.0003,
       "exp": "2029-01-19",
       "ok": false,
       "level": "L1",
@@ -35,28 +35,18 @@
       "abs_gate": 0.55
     },
     "carry": {
-      "min_carry_pct": 0.14,
-      "best_strike": {
-        "exp": "2029-01-19",
-        "strike": 5.0,
-        "bid": 142.05,
-        "ask": 144.7,
-        "oi": 104,
-        "dte": 766,
-        "intrinsic": 142.94,
-        "extrinsic": 0.43,
-        "carry_pct_annual": 0.14
-      },
-      "ok": true,
-      "stable": true,
+      "min_carry_pct": null,
+      "best_strike": null,
+      "ok": false,
+      "stable": false,
       "threshold": 5.0,
-      "n_strikes": 199,
-      "level": "L2"
+      "n_strikes": 0,
+      "level": "L1"
     }
   },
   "iv": {
-    "atm_iv": 0.5038705212402345,
-    "pctile": 23.2,
+    "atm_iv": 0.002614140625,
+    "pctile": 1.6,
     "n_samples": 125,
     "rel_calm": true,
     "abs_acceptable": true,
@@ -65,85 +55,52 @@
   "liquidity": {
     "has_leaps": true,
     "total_int": 2352047,
-    "total_vol": 56097,
-    "usable_strikes": 203,
-    "best_spread_pct": 0.012,
+    "total_vol": 182091,
+    "usable_strikes": 4,
+    "best_spread_pct": 0.037,
     "liquid": true,
     "detail": [
       {
         "exp": "2028-01-21",
-        "strike": 110.0,
-        "oi": 927,
-        "spread_pct": 0.012,
-        "bid": 56.25,
-        "ask": 56.95,
-        "dte": 402,
-        "mid": 56.6,
-        "intrinsic": 37.94,
-        "extrinsic": 18.66,
-        "carry_pct_annual": 11.45
+        "strike": 25.0,
+        "oi": 106,
+        "spread_pct": 0.038,
+        "bid": 106.85,
+        "ask": 111.0
       },
       {
-        "exp": "2027-08-20",
-        "strike": 40.0,
-        "oi": 387,
-        "spread_pct": 0.015,
-        "bid": 108.9,
-        "ask": 110.5,
-        "dte": 248,
-        "mid": 109.7,
-        "intrinsic": 107.94,
-        "extrinsic": 1.76,
-        "carry_pct_annual": 1.75
-      },
-      {
-        "exp": "2027-01-15",
-        "strike": 100.0,
-        "oi": 1858,
-        "spread_pct": 0.017,
-        "bid": 48.65,
-        "ask": 49.5,
-        "dte": 31,
-        "mid": 49.08,
-        "intrinsic": 47.94,
-        "extrinsic": 1.13,
-        "carry_pct_annual": 9.03
-      },
-      {
-        "exp": "2027-06-17",
-        "strike": 120.0,
-        "oi": 3735,
-        "spread_pct": 0.017,
-        "bid": 40.05,
-        "ask": 40.75,
-        "dte": 184,
-        "mid": 40.4,
-        "intrinsic": 27.94,
-        "extrinsic": 12.46,
-        "carry_pct_annual": 16.71
+        "exp": "2027-12-17",
+        "strike": 25.0,
+        "oi": 85,
+        "spread_pct": 0.043,
+        "bid": 105.65,
+        "ask": 110.25
       },
       {
         "exp": "2028-12-15",
-        "strike": 100.0,
-        "oi": 12207,
-        "spread_pct": 0.018,
-        "bid": 71.8,
-        "ask": 73.1,
-        "dte": 731,
-        "mid": 72.45,
-        "intrinsic": 47.94,
-        "extrinsic": 24.51,
-        "carry_pct_annual": 8.27
+        "strike": 10.0,
+        "oi": 96,
+        "spread_pct": 0.046,
+        "bid": 119.35,
+        "ask": 125.0
+      },
+      {
+        "exp": "2027-08-20",
+        "strike": 55.0,
+        "oi": 79,
+        "spread_pct": 0.057,
+        "bid": 77.8,
+        "ask": 82.35
       }
     ],
-    "leaps_atm_iv": 0.6029,
+    "leaps_atm_iv": 0.0003,
     "leaps_iv_exp": "2029-01-19"
   },
   "skew": {
-    "skew_type": "neutral",
-    "call_iv": 0.478,
-    "put_iv": 0.507,
-    "pc_vol_ratio": 0.272
+    "skew_type": "put",
+    "call_iv": 0.063,
+    "put_iv": 0.125,
+    "pc_vol_ratio": 0.266
   },
   "viewpoint": {
     "has_viewpoint": true,
