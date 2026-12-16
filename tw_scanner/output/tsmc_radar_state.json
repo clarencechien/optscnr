@@ -15205,5 +15205,121 @@
       "t20_excess_pct": null,
       "t20_excess_smh_pct": null
     }
+  },
+  {
+    "ts": "2026-12-16T14:14:09.468494+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "YELLOW",
+        "headline": "export_controls_tariffs:10e(12m) / n2_arizona_ramp:11e(12m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:7e(8m)",
+        "metrics": {
+          "events": {
+            "export_controls_tariffs": 10,
+            "n2_arizona_ramp": 11,
+            "cowos_capacity": 4,
+            "geopolitics": 5,
+            "hyperscaler_capex": 7
+          },
+          "mentions": {
+            "export_controls_tariffs": 12,
+            "n2_arizona_ramp": 12,
+            "cowos_capacity": 4,
+            "geopolitics": 5,
+            "hyperscaler_capex": 8
+          },
+          "scoring": {
+            "export_controls_tariffs": {
+              "events": 10,
+              "mentions": 12,
+              "gate": "zscore",
+              "z": -0.41,
+              "denial": false
+            },
+            "n2_arizona_ramp": {
+              "events": 11,
+              "mentions": 12,
+              "gate": "zscore",
+              "z": -1.77,
+              "denial": false
+            },
+            "cowos_capacity": {
+              "events": 4,
+              "mentions": 4,
+              "gate": "zscore",
+              "z": 0.0,
+              "denial": false
+            },
+            "geopolitics": {
+              "events": 5,
+              "mentions": 5,
+              "gate": "zscore",
+              "z": 1.87,
+              "denial": false
+            },
+            "hyperscaler_capex": {
+              "events": 7,
+              "mentions": 8,
+              "gate": "zscore",
+              "z": 1.37,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider",
+          "[export_controls_tariffs] TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls - CnEVPost",
+          "[export_controls_tariffs] China is considering export controls on AI technologies, including banning local companies from using TSMC,... - Yahoo F",
+          "[n2_arizona_ramp] Samsung's 2nm Yield Approaches 60%, Leveraging Tesla Orders to Challenge TSMC - BigGo Finance",
+          "[n2_arizona_ramp] AMD Zen 6 Olympic Ridge Desktop CPUs Reportedly Slip Past Computex 2027 After A Switch To TSMC’s Performance-Focused N2X",
+          "[n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea",
+          "[cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech",
+          "[cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium",
+          "[cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa",
+          "[geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy",
+          "[geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times",
+          "[geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China",
+          "[hyperscaler_capex] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D",
+          "[hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[hyperscaler_capex] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 GREEN、價格 20 日 -7.1%）；PER 20.9，3 年分位 25 → 16",
+      "premise": "GREEN",
+      "premise_ts": "2026-12-14T21:06:37.147184+00:00",
+      "ret_pct": -7.13,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-16",
+      "valuation": {
+        "per": 20.87,
+        "per_pct": 15.7,
+        "per_then": 22.54,
+        "per_pct_then": 25.1,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-16",
+      "benchmark": "0050",
+      "entry_close": 2020.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t5_excess_smh_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t10_excess_smh_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null,
+      "t20_excess_smh_pct": null
+    }
   }
 ]
