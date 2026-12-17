@@ -21746,5 +21746,105 @@
     "t10": null,
     "t20": null,
     "verdict": null
+  },
+  {
+    "signal_id": "2026-12-16_MU_2027-02-19_1350.0",
+    "snapshot_date": "2026-12-16",
+    "ticker": "MU",
+    "expiry": "2027-02-19",
+    "strike": 1350.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(12-17)",
+    "entry_price": 3.55,
+    "entry_iv": 66.71175866699221,
+    "entry_spot": 801.7899780273438,
+    "oi": 8133,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(12-17)"
+    ],
+    "volume": 14265,
+    "premium_tier": "heavy",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.5,
+    "entry_ask": 3.8,
+    "last_trade_at": "2026-12-16 20:57:39",
+    "quote_at": "2026-12-17T02:31:42Z",
+    "underlying_at": "2026-12-17T02:31:42Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-16",
+        "spot": 801.7899780273438,
+        "last": 3.55,
+        "bid": 3.5,
+        "ask": 3.8,
+        "iv": 66.71175866699221
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
+  },
+  {
+    "signal_id": "2026-12-16_GOOGL_2027-01-15_290.0",
+    "snapshot_date": "2026-12-16",
+    "ticker": "GOOGL",
+    "expiry": "2027-01-15",
+    "strike": 290.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅吃不到財報(下次02-03)",
+    "entry_price": 3.65,
+    "entry_iv": 38.086556640625,
+    "entry_spot": 266.0,
+    "oi": 5520,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅吃不到財報(下次02-03)"
+    ],
+    "volume": 12353,
+    "premium_tier": "heavy",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 3.6,
+    "entry_ask": 3.7,
+    "last_trade_at": "2026-12-16 20:59:56",
+    "quote_at": "2026-12-17T02:31:42Z",
+    "underlying_at": "2026-12-17T02:31:42Z",
+    "structural_pass": false,
+    "strategy": "C_LADDER4",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-16",
+        "spot": 266.0,
+        "last": 3.65,
+        "bid": 3.6,
+        "ask": 3.7,
+        "iv": 38.086556640625
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
   }
 ]
