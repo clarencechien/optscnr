@@ -1,41 +1,17 @@
 {
-  "updated_at": "2026-12-16T09:37:34.127368",
-  "count": 3,
+  "updated_at": "2026-12-17T01:55:31.142920",
+  "count": 1,
   "blind_spots": [
     {
-      "name": "Principal",
-      "ticker": "PFG",
-      "mentions_today": 3,
-      "total_mentions": 9,
-      "consecutive_days": 4,
-      "is_strong": true,
-      "evidence": [
-        "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
-        "Principal’s 401(k) accounts are back online after outage. What to check when you log in"
-      ]
-    },
-    {
-      "name": "WisdomTree",
-      "ticker": "WT",
+      "name": "United Airlines",
+      "ticker": "UAL",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-        "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF"
-      ]
-    },
-    {
-      "name": "Enbridge",
-      "ticker": "EBBGF",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes",
-        "Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes"
+        "United Airlines taps former American exec Raja to run lucrative loyalty program",
+        "United Airlines taps former American exec Raja to run lucrative loyalty program"
       ]
     }
   ]
