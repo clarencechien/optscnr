@@ -1,200 +1,139 @@
 {
-  "updated_at": "2026-12-17T01:33:14.151433",
+  "updated_at": "2026-12-17T23:46:57.285331",
   "stats": {
     "total_items": 57,
-    "items_with_company": 21,
-    "items_with_catalyst": 9,
-    "items_both": 2
+    "items_with_company": 15,
+    "items_with_catalyst": 13,
+    "items_both": 4
   },
-  "count": 15,
+  "count": 8,
   "tickers": [
-    "GOOGL",
-    "TSLA",
     "NVDA",
-    "AMZN",
-    "TSM",
-    "META",
-    "AAPL",
     "MU",
-    "MSFT",
-    "DIS",
-    "BA",
-    "JPM",
-    "F",
-    "CRM",
-    "STX"
+    "MRNA",
+    "MRK",
+    "NKE",
+    "AMZN",
+    "NFLX",
+    "JPM"
   ],
   "details": [
     {
-      "symbol": "GOOGL",
-      "score": 2.5,
-      "evidence": [
-        {
-          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-          "catalysts": [
-            "downgraded"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
       "symbol": "NVDA",
-      "score": 2.0,
+      "score": 6.0,
       "evidence": [
         {
-          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+          "title": "Nvidia options did something interesting during Lutnick's testimony  ",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "score": 1.5,
-      "evidence": [
-        {
-          "title": "Trump says Microsoft, Amazon to join White House AI accord",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Analysis-NYC safety bill could disrupt Amazon’s low-cost delivery model",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "TSMC confirms new $22.6 billion factory in Texas",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "META",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Meta rolls out Muse Video 2 and Muse Image 2 models",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-          "catalysts": [],
-          "has_catalyst": false
+          "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+          "catalysts": [
+            "climbed",
+            "gain"
+          ],
+          "has_catalyst": true
         }
       ]
     },
     {
       "symbol": "MU",
-      "score": 1.0,
+      "score": 5.0,
       "evidence": [
         {
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "catalysts": [
+            "surge",
+            "drops"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+          "title": "Micron flags pressure on chip demand from export controls, China weakness",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MSFT",
-      "score": 1.0,
+      "symbol": "MRNA",
+      "score": 4,
       "evidence": [
         {
-          "title": "Trump says Microsoft, Amazon to join White House AI accord",
+          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+          "catalysts": [
+            "jumped",
+            "rallies"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "MRK",
+      "score": 4,
+      "evidence": [
+        {
+          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+          "catalysts": [
+            "jumped",
+            "rallies"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "NKE",
+      "score": 2.5,
+      "evidence": [
+        {
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "catalysts": [
+            "drops"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "DIS",
+      "symbol": "NFLX",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "BA",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+          "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -205,40 +144,7 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "F",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "CRM",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "STX",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -246,7 +152,8 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 2,
-    "OpenAI (private)": 1
+    "Anthropic (private)": 3,
+    "OpenAI (private)": 2,
+    "xAI (private)": 1
   }
 }
