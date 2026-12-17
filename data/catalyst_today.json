@@ -1,28 +1,64 @@
 {
-  "updated_at": "2026-12-16T09:17:56.453699",
+  "updated_at": "2026-12-17T01:33:14.151433",
   "stats": {
     "total_items": 57,
-    "items_with_company": 11,
-    "items_with_catalyst": 8,
-    "items_both": 1
+    "items_with_company": 21,
+    "items_with_catalyst": 9,
+    "items_both": 2
   },
-  "count": 10,
+  "count": 15,
   "tickers": [
+    "GOOGL",
+    "TSLA",
     "NVDA",
+    "AMZN",
+    "TSM",
+    "META",
     "AAPL",
-    "COIN",
+    "MU",
+    "MSFT",
+    "DIS",
+    "BA",
     "JPM",
-    "BRK-B",
-    "XYZ",
-    "SBUX",
-    "GM",
-    "PFE",
-    "AMZN"
+    "F",
+    "CRM",
+    "STX"
   ],
   "details": [
     {
+      "symbol": "GOOGL",
+      "score": 2.5,
+      "evidence": [
+        {
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2,
+      "evidence": [
+        {
+          "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+          "catalysts": [
+            "downgraded"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
       "symbol": "NVDA",
-      "score": 4.0,
+      "score": 2.0,
       "evidence": [
         {
           "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -30,115 +66,12 @@
           "has_catalyst": false
         },
         {
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "score": 2.5,
-      "evidence": [
-        {
-          "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+          "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "COIN",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "JPM",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "BRK-B",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "XYZ",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "SBUX",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "GM",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "PFE",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -146,10 +79,166 @@
     },
     {
       "symbol": "AMZN",
+      "score": 1.5,
+      "evidence": [
+        {
+          "title": "Trump says Microsoft, Amazon to join White House AI accord",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Analysis-NYC safety bill could disrupt Amazon’s low-cost delivery model",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "TSMC confirms new $22.6 billion factory in Texas",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Meta rolls out Muse Video 2 and Muse Image 2 models",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Apple announces $8.5 billion deal with Micron for memory",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Apple announces $8.5 billion deal with Micron for memory",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Trump says Microsoft, Amazon to join White House AI accord",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "DIS",
       "score": 0.5,
       "evidence": [
         {
-          "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+          "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "BA",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "F",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "CRM",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "STX",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
           "catalysts": [],
           "has_catalyst": false
         }
