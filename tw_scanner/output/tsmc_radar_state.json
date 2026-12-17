@@ -11020,7 +11020,7 @@
       "t10_excess_smh_pct": 6.09,
       "t20_ret_pct": -7.83,
       "t20_excess_pct": 1.74,
-      "t20_excess_smh_pct": null
+      "t20_excess_smh_pct": -1.79
     }
   },
   {
@@ -11290,8 +11290,8 @@
       "t10_ret_pct": 10.24,
       "t10_excess_pct": 0.26,
       "t10_excess_smh_pct": 11.74,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": -0.48,
+      "t20_excess_pct": -0.2,
       "t20_excess_smh_pct": null
     }
   },
@@ -13139,8 +13139,8 @@
       "t5_ret_pct": -8.86,
       "t5_excess_pct": -0.69,
       "t5_excess_smh_pct": 3.01,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": -9.72,
+      "t10_excess_pct": -0.4,
       "t10_excess_smh_pct": null,
       "t20_ret_pct": null,
       "t20_excess_pct": null,
@@ -14300,8 +14300,8 @@
       "entry_date": "2026-12-10",
       "benchmark": "0050",
       "entry_close": 2110.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": -0.95,
+      "t5_excess_pct": 0.31,
       "t5_excess_smh_pct": null,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
@@ -14353,8 +14353,8 @@
       "entry_date": "2026-12-10",
       "benchmark": "0050",
       "entry_close": 2110.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": -0.95,
+      "t5_excess_pct": 0.31,
       "t5_excess_smh_pct": null,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
@@ -15311,6 +15311,122 @@
       "entry_date": "2026-12-16",
       "benchmark": "0050",
       "entry_close": 2020.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t5_excess_smh_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t10_excess_smh_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null,
+      "t20_excess_smh_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-17T09:40:40.259178+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "GREEN",
+        "headline": "export_controls_tariffs:7e(11m) / n2_arizona_ramp:11e(13m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:7e(8m)",
+        "metrics": {
+          "events": {
+            "export_controls_tariffs": 7,
+            "n2_arizona_ramp": 11,
+            "cowos_capacity": 3,
+            "geopolitics": 5,
+            "hyperscaler_capex": 7
+          },
+          "mentions": {
+            "export_controls_tariffs": 11,
+            "n2_arizona_ramp": 13,
+            "cowos_capacity": 3,
+            "geopolitics": 5,
+            "hyperscaler_capex": 8
+          },
+          "scoring": {
+            "export_controls_tariffs": {
+              "events": 7,
+              "mentions": 11,
+              "gate": "zscore",
+              "z": -4.63,
+              "denial": false
+            },
+            "n2_arizona_ramp": {
+              "events": 11,
+              "mentions": 13,
+              "gate": "zscore",
+              "z": -1.35,
+              "denial": false
+            },
+            "cowos_capacity": {
+              "events": 3,
+              "mentions": 3,
+              "gate": "zscore",
+              "z": -1.35,
+              "denial": false
+            },
+            "geopolitics": {
+              "events": 5,
+              "mentions": 5,
+              "gate": "zscore",
+              "z": 1.37,
+              "denial": false
+            },
+            "hyperscaler_capex": {
+              "events": 7,
+              "mentions": 8,
+              "gate": "zscore",
+              "z": 1.06,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[export_controls_tariffs] US Tightens Export Controls on Backside Power Delivery for Intel and TSMC - igor´sLAB",
+          "[export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider",
+          "[export_controls_tariffs] TSMC and Samsung ‘suspend some chip shipments’ to Chinese customers after export controls - National Technology News",
+          "[n2_arizona_ramp] Samsung's 2nm Yield Approaches 60%, Leveraging Tesla Orders to Challenge TSMC - BigGo Finance",
+          "[n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea",
+          "[n2_arizona_ramp] Reality check: Samsung's 2nm yields too low to win top-tier clients from TSMC - PhoneArena",
+          "[cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech",
+          "[cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium",
+          "[cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa",
+          "[geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy",
+          "[geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times",
+          "[geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China",
+          "[hyperscaler_capex] AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - ANI News",
+          "[hyperscaler_capex] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance",
+          "[hyperscaler_capex] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 GREEN、價格 20 日 -0.5%）；PER 20.9，3 年分位 25 → 16",
+      "premise": "GREEN",
+      "premise_ts": "2026-12-14T21:06:37.147184+00:00",
+      "ret_pct": -0.48,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-17",
+      "valuation": {
+        "per": 20.87,
+        "per_pct": 15.7,
+        "per_then": 22.54,
+        "per_pct_then": 25.1,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-17",
+      "benchmark": "0050",
+      "entry_close": 2090.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t5_excess_smh_pct": null,
