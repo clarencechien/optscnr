@@ -1,99 +1,23 @@
 {
-  "updated_at": "2026-12-17T23:46:57.285331",
+  "updated_at": "2026-12-18T23:50:10.140098",
   "stats": {
     "total_items": 57,
-    "items_with_company": 15,
-    "items_with_catalyst": 13,
-    "items_both": 4
+    "items_with_company": 14,
+    "items_with_catalyst": 10,
+    "items_both": 2
   },
   "count": 8,
   "tickers": [
-    "NVDA",
-    "MU",
-    "MRNA",
-    "MRK",
     "NKE",
+    "NVDA",
+    "GOOGL",
+    "MU",
+    "MSFT",
     "AMZN",
-    "NFLX",
-    "JPM"
+    "DIS",
+    "WMT"
   ],
   "details": [
-    {
-      "symbol": "NVDA",
-      "score": 6.0,
-      "evidence": [
-        {
-          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia options did something interesting during Lutnick's testimony  ",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-          "catalysts": [
-            "climbed",
-            "gain"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "score": 5.0,
-      "evidence": [
-        {
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "catalysts": [
-            "surge",
-            "drops"
-          ],
-          "has_catalyst": true
-        },
-        {
-          "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Micron flags pressure on chip demand from export controls, China weakness",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRNA",
-      "score": 4,
-      "evidence": [
-        {
-          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-          "catalysts": [
-            "jumped",
-            "rallies"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "MRK",
-      "score": 4,
-      "evidence": [
-        {
-          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-          "catalysts": [
-            "jumped",
-            "rallies"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
     {
       "symbol": "NKE",
       "score": 2.5,
@@ -104,47 +28,108 @@
           "has_catalyst": false
         },
         {
-          "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
           "catalysts": [
-            "drops"
+            "plunge"
           ],
           "has_catalyst": true
         }
       ]
     },
     {
-      "symbol": "AMZN",
-      "score": 1.0,
+      "symbol": "NVDA",
+      "score": 2.0,
       "evidence": [
         {
-          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "NFLX",
-      "score": 0.5,
+      "symbol": "GOOGL",
+      "score": 2,
       "evidence": [
         {
-          "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "score": 1.5,
+      "evidence": [
+        {
+          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "JPM",
+      "symbol": "MSFT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "DIS",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "WMT",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -152,8 +137,6 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 3,
-    "OpenAI (private)": 2,
-    "xAI (private)": 1
+    "Anthropic (private)": 3
   }
 }
