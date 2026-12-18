@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T02:33:58+00:00",
- "market_date": "2026-12-16",
- "today": "2026-12-17",
- "days_since_ipo": 188,
+ "generated_at": "2026-12-18T01:33:19+00:00",
+ "market_date": "2026-12-17",
+ "today": "2026-12-18",
+ "days_since_ipo": 189,
  "price": 147.2100067138672,
  "market_cap_t": 1.937,
  "c_pool": {
@@ -12,24 +12,24 @@
   "gate_mode": "near",
   "gates": {
    "near": {
-    "pctile": 32.5,
+    "pctile": 22.8,
     "rel_calm": true,
     "abs_acceptable": true,
     "stable": true,
-    "n_samples": 126,
-    "value": 0.5239305419921875,
+    "n_samples": 127,
+    "value": 0.5050505224609375,
     "ok": true,
     "level": "L2",
     "pctile_calm": 40,
     "abs_gate": 0.55
    },
    "leaps": {
-    "pctile": 27.9,
+    "pctile": 14.9,
     "rel_calm": true,
     "abs_acceptable": false,
-    "stable": false,
-    "n_samples": 86,
-    "value": 0.5996,
+    "stable": true,
+    "n_samples": 87,
+    "value": 0.586,
     "exp": "2029-01-19",
     "ok": false,
     "level": "L1",
@@ -37,28 +37,28 @@
     "abs_gate": 0.55
    },
    "carry": {
-    "min_carry_pct": 0.62,
+    "min_carry_pct": 1.32,
     "best_strike": {
-     "exp": "2028-12-15",
+     "exp": "2029-01-19",
      "strike": 5.0,
-     "bid": 142.0,
-     "ask": 146.1,
-     "oi": 224,
-     "dte": 730,
+     "bid": 143.5,
+     "ask": 149.05,
+     "oi": 104,
+     "dte": 764,
      "intrinsic": 142.21,
-     "extrinsic": 1.84,
-     "carry_pct_annual": 0.62
+     "extrinsic": 4.06,
+     "carry_pct_annual": 1.32
     },
     "ok": true,
     "stable": true,
     "threshold": 5.0,
-    "n_strikes": 170,
+    "n_strikes": 177,
     "level": "L2"
    }
   },
-  "l2_streak_days": 5,
+  "l2_streak_days": 6,
   "l2_start": "2026-12-09",
-  "l2_last_date": "2026-12-16",
+  "l2_last_date": "2026-12-17",
   "l2_days_since_close": 0,
   "l2_segments": [
    {
@@ -88,8 +88,8 @@
    },
    {
     "start": "2026-12-09",
-    "end": "2026-12-16",
-    "days": 5
+    "end": "2026-12-17",
+    "days": 6
    }
   ],
   "conditions": {
@@ -105,93 +105,93 @@
    ]
   },
   "iv": {
-   "atm": 0.5239305419921875,
-   "pctile": 32.5,
+   "atm": 0.5050505224609375,
+   "pctile": 22.8,
    "stable": true,
-   "leaps_atm": 0.5996,
+   "leaps_atm": 0.586,
    "leaps_exp": "2029-01-19",
    "abs_gate": 0.55
   },
   "liquidity": {
-   "total_int": 2370654,
-   "usable_strikes": 176,
-   "best_spread_pct": 0.015,
+   "total_int": 2410487,
+   "usable_strikes": 180,
+   "best_spread_pct": 0.016,
    "liquid": true
   },
-  "skew": "neutral",
+  "skew": "put",
   "viewpoint": {
    "confidence": 5,
    "catalyst": "xAI grok 4.7真的上線了, 5.0要來了, 現在spcx光賣算力半年就回本了",
    "thesis": "starship incoming",
    "updated": "2026-08-18",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true
   },
   "strikes": [
    {
-    "exp": "2028-01-21",
+    "exp": "2028-12-15",
     "strike": 100.0,
-    "bid": 61.0,
-    "ask": 61.9,
-    "oi": 4498,
-    "spread_pct": 0.015,
-    "dte": 401,
-    "mid": 61.45,
+    "bid": 74.1,
+    "ask": 75.3,
+    "oi": 12207,
+    "spread_pct": 0.016,
+    "dte": 729,
+    "mid": 74.7,
     "intrinsic": 47.21,
-    "extrinsic": 14.24,
-    "carry_pct_annual": 8.8
+    "extrinsic": 27.49,
+    "carry_pct_annual": 9.35
    },
    {
-    "exp": "2029-01-19",
+    "exp": "2028-01-21",
+    "strike": 80.0,
+    "bid": 80.0,
+    "ask": 81.4,
+    "oi": 629,
+    "spread_pct": 0.017,
+    "dte": 400,
+    "mid": 80.7,
+    "intrinsic": 67.21,
+    "extrinsic": 13.49,
+    "carry_pct_annual": 8.36
+   },
+   {
+    "exp": "2028-01-21",
     "strike": 120.0,
-    "bid": 60.75,
-    "ask": 61.65,
-    "oi": 1523,
-    "spread_pct": 0.015,
-    "dte": 765,
-    "mid": 61.2,
+    "bid": 51.6,
+    "ask": 52.5,
+    "oi": 6163,
+    "spread_pct": 0.017,
+    "dte": 400,
+    "mid": 52.05,
     "intrinsic": 27.21,
-    "extrinsic": 33.99,
-    "carry_pct_annual": 11.02
-   },
-   {
-    "exp": "2027-03-19",
-    "strike": 115.0,
-    "bid": 37.5,
-    "ask": 38.2,
-    "oi": 956,
-    "spread_pct": 0.018,
-    "dte": 93,
-    "mid": 37.85,
-    "intrinsic": 32.21,
-    "extrinsic": 5.64,
-    "carry_pct_annual": 15.04
-   },
-   {
-    "exp": "2027-03-19",
-    "strike": 95.0,
-    "bid": 54.2,
-    "ask": 55.35,
-    "oi": 208,
-    "spread_pct": 0.021,
-    "dte": 93,
-    "mid": 54.78,
-    "intrinsic": 52.21,
-    "extrinsic": 2.56,
-    "carry_pct_annual": 6.84
+    "extrinsic": 24.84,
+    "carry_pct_annual": 15.4
    },
    {
     "exp": "2027-06-17",
-    "strike": 120.0,
-    "bid": 39.05,
-    "ask": 40.0,
-    "oi": 3735,
-    "spread_pct": 0.024,
-    "dte": 183,
-    "mid": 39.52,
-    "intrinsic": 27.21,
-    "extrinsic": 12.31,
-    "carry_pct_annual": 16.69
+    "strike": 125.0,
+    "bid": 38.75,
+    "ask": 39.45,
+    "oi": 1509,
+    "spread_pct": 0.018,
+    "dte": 182,
+    "mid": 39.1,
+    "intrinsic": 22.21,
+    "extrinsic": 16.89,
+    "carry_pct_annual": 23.01
+   },
+   {
+    "exp": "2029-01-19",
+    "strike": 100.0,
+    "bid": 74.75,
+    "ask": 76.1,
+    "oi": 6567,
+    "spread_pct": 0.018,
+    "dte": 764,
+    "mid": 75.42,
+    "intrinsic": 47.21,
+    "extrinsic": 28.21,
+    "carry_pct_annual": 9.16
    }
   ],
   "response": {
@@ -206,7 +206,7 @@
     "detail": null,
     "by": "clarence"
    },
-   "overdue_days": 4,
+   "overdue_days": 5,
    "n_decisions": 1
   }
  },
@@ -218,10 +218,10 @@
   "n_buys": 4
  },
  "sage_health": {
-  "last_run": "2026-12-17T02:33:58.229918",
-  "market_date": "2026-12-16",
+  "last_run": "2026-12-18T01:33:19.579513",
+  "market_date": "2026-12-17",
   "ran_for_latest_market_day": true,
-  "latest_market_day": "2026-12-16",
+  "latest_market_day": "2026-12-17",
   "missed_days": [
    "2026-12-01",
    "2026-12-14"
@@ -236,7 +236,7 @@
   {
    "level": "ok",
    "label": "今天有跑",
-   "text": "判定程式今天有跑（市場日 2026-12-16），結果 L2"
+   "text": "判定程式今天有跑（市場日 2026-12-17），結果 L2"
   },
   {
    "level": "warn",
@@ -251,12 +251,12 @@
   {
    "level": "bad",
    "label": "還沒回答",
-   "text": "綠燈從 2026-12-09 亮到現在，2026-12-11 前該回答，已經晚了 4 個交易日"
+   "text": "綠燈從 2026-12-09 亮到現在，2026-12-11 前該回答，已經晚了 5 個交易日"
   },
   {
    "level": "warn",
    "label": "看法太舊",
-   "text": "你的看法是 2026-08-18 寫的，已經 121 天沒更新；燈亮時先想一下理由還成不成立"
+   "text": "你的看法是 2026-08-18 寫的，已經 122 天沒更新；燈亮時先想一下理由還成不成立"
   },
   {
    "level": "ok",
@@ -264,9 +264,9 @@
    "text": "space_radar 有跑：市值 1.937T、階段 3"
   }
  ],
- "do_line": "C 池：🟢 綠燈（L2），已經亮了 5 天。回答已經晚了 4 天，先寫一筆，寫「不做」也算。",
+ "do_line": "C 池：🟢 綠燈（L2），已經亮了 6 天。回答已經晚了 5 天，先寫一筆，寫「不做」也算。",
  "items": [
-  "四個條件都過了：IV 52%、合約好買賣、你的看法信心 5/5。",
+  "四個條件都過了：IV 51%、合約好買賣、你的看法信心 5/5。",
   "燈亮只代表環境到了，不是叫你買。買哪一檔、買多少，自己決定，一次不超過 C 池的一半。",
   "第 3 段列了好買賣的合約，和每一檔一年的持有成本。",
   "有 1 項資料有問題，看最後一段。"
