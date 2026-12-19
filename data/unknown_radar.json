@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-18T00:59:35.087258",
-  "count": 1,
+  "updated_at": "2026-12-19T00:53:29.358972",
+  "count": 4,
   "blind_spots": [
     {
-      "name": "Stellantis",
-      "ticker": "STLA",
+      "name": "Nasdaq",
+      "ticker": "NDAQ",
       "mentions_today": 3,
-      "total_mentions": 3,
+      "total_mentions": 15,
+      "consecutive_days": 5,
+      "is_strong": true,
+      "evidence": [
+        "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain"
+      ]
+    },
+    {
+      "name": "Commerce",
+      "ticker": "CBSH",
+      "mentions_today": 2,
+      "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-        "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise"
+        "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
+      ]
+    },
+    {
+      "name": "Darden Restaurants",
+      "ticker": "DRI",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+        "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound"
+      ]
+    },
+    {
+      "name": "Copper",
+      "ticker": "LBCMF",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+        "Copper price forecast for 2027: Can the metals market's fading AI trade rally?"
       ]
     }
   ]

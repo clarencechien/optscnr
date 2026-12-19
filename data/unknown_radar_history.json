@@ -1,17 +1,10 @@
 {
   "Nasdaq": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-12",
-    "consecutive_days": 4,
-    "total_mentions": 12,
+    "last_seen": "2026-12-19",
+    "consecutive_days": 5,
+    "total_mentions": 15,
     "ticker": "NDAQ"
-  },
-  "GameStop": {
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "GME-WT"
   },
   "Forward": {
     "first_seen": "2026-12-11",
@@ -19,20 +12,6 @@
     "consecutive_days": 2,
     "total_mentions": 4,
     "ticker": "FWDI"
-  },
-  "Southern": {
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "SOMN"
-  },
-  "Principal Financial": {
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "PFG"
   },
   "Principal": {
     "first_seen": "2026-12-12",
@@ -89,5 +68,26 @@
     "consecutive_days": 1,
     "total_mentions": 3,
     "ticker": "STLA"
+  },
+  "Commerce": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "CBSH"
+  },
+  "Darden Restaurants": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "DRI"
+  },
+  "Copper": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "LBCMF"
   }
 }
