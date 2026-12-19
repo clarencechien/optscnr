@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:37:30Z",
+ "generated_at": "2026-12-19T01:30:43Z",
  "n_days": 72,
  "t8_by_event_answer": {
   "有": {
@@ -138,12 +138,12 @@
      "status": "error",
      "outcome": {
       "t5": 0.59,
-      "t10": null,
+      "t10": 1.26,
       "t20": null,
-      "peak": 0.59,
+      "peak": 1.26,
       "mature": false,
-      "verdict": "➖持平(峰0.6x/今0.6x)",
-      "filled_at": "2026-12-17"
+      "verdict": "➖持平(峰1.3x/今1.3x)",
+      "filled_at": "2026-12-18"
      }
     }
    ]

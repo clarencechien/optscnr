@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18 01:37 UTC",
+  "generated_at": "2026-12-19 01:30 UTC",
   "prereg_date": "2026-09-08",
   "cost_factor": 0.86,
   "min_n": 30,
-  "n_signals": 3574,
+  "n_signals": 3591,
   "n_mature": 1910,
   "overall": {
     "n": 1910,
@@ -682,11 +682,11 @@
     "stop_half": "-50%停+2x半"
   },
   "control": {
-    "n_days": 58,
-    "n_ticker_days": 4224,
+    "n_days": 59,
+    "n_ticker_days": 4301,
     "horizon_days": 20,
     "threshold_pct": 10.0,
-    "listed_n": 976,
+    "listed_n": 985,
     "listed_rate": 0.184,
     "universe_rate": 0.234,
     "edge_pp": -5.0,
