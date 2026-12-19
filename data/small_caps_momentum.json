@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:48:52.627044",
+  "updated_at": "2026-12-19T05:13:31.750754",
   "criteria": {
     "MIN_MARKET_CAP": 200000000.0,
     "MAX_MARKET_CAP": 5000000000.0,
@@ -14,21 +14,21 @@
   "details": [
     {
       "symbol": "VKTX",
-      "price": 38.15,
-      "gain_30d_pct": 39.8,
-      "market_cap_m": 4865.0,
-      "avg_volume_m": 4.91,
+      "price": 38.78,
+      "gain_30d_pct": 44.5,
+      "market_cap_m": 4945.0,
+      "avg_volume_m": 5.09,
       "short_pct_float": 19.5,
-      "score": 23.47
+      "score": 23.94
     },
     {
       "symbol": "PRCT",
-      "price": 27.81,
-      "gain_30d_pct": 44.8,
-      "market_cap_m": 1600.0,
-      "avg_volume_m": 1.23,
+      "price": 29.25,
+      "gain_30d_pct": 41.9,
+      "market_cap_m": 1683.0,
+      "avg_volume_m": 1.18,
       "short_pct_float": 15.0,
-      "score": 19.44
+      "score": 19.15
     }
   ]
 }
