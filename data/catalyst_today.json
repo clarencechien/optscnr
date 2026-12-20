@@ -1,72 +1,40 @@
 {
-  "updated_at": "2026-12-18T23:50:10.140098",
+  "updated_at": "2026-12-20T23:46:55.783241",
   "stats": {
     "total_items": 57,
-    "items_with_company": 14,
-    "items_with_catalyst": 10,
-    "items_both": 2
+    "items_with_company": 13,
+    "items_with_catalyst": 3,
+    "items_both": 0
   },
-  "count": 8,
+  "count": 7,
   "tickers": [
-    "NKE",
     "NVDA",
-    "GOOGL",
     "MU",
-    "MSFT",
-    "AMZN",
     "DIS",
-    "WMT"
+    "XYZ",
+    "BRK-B",
+    "NKE",
+    "GOOGL"
   ],
   "details": [
     {
-      "symbol": "NKE",
+      "symbol": "NVDA",
       "score": 2.5,
       "evidence": [
         {
-          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
-          "catalysts": [
-            "plunge"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "NVDA",
-      "score": 2.0,
-      "evidence": [
-        {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
           "catalysts": [],
           "has_catalyst": false
-        },
-        {
-          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "GOOGL",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Google launches Gemini Helium AI model that can cut coding costs",
-          "catalysts": [
-            "launches"
-          ],
-          "has_catalyst": true
         }
       ]
     },
@@ -85,29 +53,7 @@
           "has_catalyst": false
         },
         {
-          "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MSFT",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -115,21 +61,59 @@
     },
     {
       "symbol": "DIS",
-      "score": 0.5,
+      "score": 1.0,
       "evidence": [
         {
-          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "WMT",
+      "symbol": "XYZ",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "BRK-B",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "New Berkshire buys push its Delta stake above 10%",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "NKE",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -137,6 +121,6 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 3
+    "Anthropic (private)": 2
   }
 }
