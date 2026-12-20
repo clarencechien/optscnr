@@ -23845,5 +23845,55 @@
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
+  },
+  {
+    "ts": "2026-12-20T08:44:28.541717+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "NO_DATA",
+        "headline": "",
+        "metrics": {},
+        "notes": [
+          "feed capex_cut failed: HTTP Error 503: Service Unavailable",
+          "feed vr300_delay failed: HTTP Error 503: Service Unavailable",
+          "feed debt_financed_capex failed: HTTP Error 503: Service Unavailable",
+          "feed lc_psu_competition failed: HTTP Error 503: Service Unavailable"
+        ],
+        "error": "all RSS feeds failed",
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 +16.7%）；PER 31.1，3 年分位 44 → 50",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-17T10:32:40.870495+00:00",
+      "ret_pct": 16.67,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-18",
+      "valuation": {
+        "per": 31.08,
+        "per_pct": 49.9,
+        "per_then": 30.03,
+        "per_pct_then": 44.5,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-20",
+      "benchmark": "0050",
+      "entry_close": null,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
   }
 ]

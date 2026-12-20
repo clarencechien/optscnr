@@ -1,6 +1,6 @@
-# Delta Radar (2308.TW) — 2026-12-18 08:45 UTC
+# Delta Radar (2308.TW) — 2026-12-20 08:44 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 ⚪ NO_DATA
 
 ## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 +16.7%）；PER 31.1，3 年分位 44 → 50
 
@@ -10,67 +10,17 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟢 GREEN | capex_cut:7e(8m) / vr300_delay:16e(19m) / debt_financed_capex:12e(13m) / lc_psu_competition:0e |
+| M5 narrative_triggers | ⚪ NO_DATA | all RSS feeds failed |
 
-### M5 narrative_triggers — 🟢 GREEN
-```json
-{
-  "events": {
-    "capex_cut": 7,
-    "vr300_delay": 16,
-    "debt_financed_capex": 12,
-    "lc_psu_competition": 0
-  },
-  "mentions": {
-    "capex_cut": 8,
-    "vr300_delay": 19,
-    "debt_financed_capex": 13,
-    "lc_psu_competition": 0
-  },
-  "scoring": {
-    "capex_cut": {
-      "events": 7,
-      "mentions": 8,
-      "gate": "zscore",
-      "z": 0.73,
-      "denial": false
-    },
-    "vr300_delay": {
-      "events": 16,
-      "mentions": 19,
-      "gate": "zscore",
-      "z": 0.41,
-      "denial": true
-    },
-    "debt_financed_capex": {
-      "events": 12,
-      "mentions": 13,
-      "gate": "zscore",
-      "z": -2.9,
-      "denial": false
-    },
-    "lc_psu_competition": {
-      "events": 0,
-      "mentions": 0,
-      "gate": "absolute",
-      "z": null,
-      "denial": false
-    }
-  }
-}
-```
-- [capex_cut] AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - ANI News
-- [capex_cut] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
-- [capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D
-- [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
-- [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
-- [vr300_delay] SemiAnalysis reports again: NVIDIA's Kyber NVL144 rack has been delayed by over 12 months due to 'difficulties in manufa
-- [debt_financed_capex] NVIDIA $25B, Oracle $45B-$50B: AI Debt Wave [2026] - shattered.io
-- [debt_financed_capex] ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite St
-- [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
+### M5 narrative_triggers — ⚪ NO_DATA
+- feed capex_cut failed: HTTP Error 503: Service Unavailable
+- feed vr300_delay failed: HTTP Error 503: Service Unavailable
+- feed debt_financed_capex failed: HTTP Error 503: Service Unavailable
+- feed lc_psu_competition failed: HTTP Error 503: Service Unavailable
+- ⚠️ degraded: all RSS feeds failed
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **5** 筆；state 已有 outcomes 的 entry：**197/197**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**198/198**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
