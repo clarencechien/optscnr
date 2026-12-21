@@ -20144,8 +20144,8 @@
       "t5_excess_pct": 6.3,
       "t10_ret_pct": 9.09,
       "t10_excess_pct": 3.75,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null
+      "t20_ret_pct": 12.12,
+      "t20_excess_pct": 5.05
     }
   },
   {
@@ -20404,8 +20404,8 @@
       "t5_excess_pct": 6.3,
       "t10_ret_pct": 9.09,
       "t10_excess_pct": 3.75,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null
+      "t20_ret_pct": 12.12,
+      "t20_excess_pct": 5.05
     }
   },
   {
@@ -21772,8 +21772,8 @@
       "entry_close": 1080.0,
       "t5_ret_pct": -12.96,
       "t5_excess_pct": -7.94,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 2.78,
+      "t10_excess_pct": 1.14,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -21870,8 +21870,8 @@
       "entry_close": 1080.0,
       "t5_ret_pct": -12.96,
       "t5_excess_pct": -7.94,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 2.78,
+      "t10_excess_pct": 1.14,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -21968,8 +21968,8 @@
       "entry_close": 1080.0,
       "t5_ret_pct": -12.96,
       "t5_excess_pct": -7.94,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 2.78,
+      "t10_excess_pct": 1.14,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -22228,8 +22228,8 @@
       "entry_close": 1080.0,
       "t5_ret_pct": -12.96,
       "t5_excess_pct": -7.94,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 2.78,
+      "t10_excess_pct": 1.14,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -22884,8 +22884,8 @@
       "entry_date": "2026-12-12",
       "benchmark": "0050",
       "entry_close": 940.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 18.09,
+      "t5_excess_pct": 11.08,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -22934,8 +22934,8 @@
       "entry_date": "2026-12-12",
       "benchmark": "0050",
       "entry_close": 940.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 18.09,
+      "t5_excess_pct": 11.08,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -23032,8 +23032,8 @@
       "entry_date": "2026-12-13",
       "benchmark": "0050",
       "entry_close": 940.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 18.09,
+      "t5_excess_pct": 11.08,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -23280,8 +23280,8 @@
       "entry_date": "2026-12-14",
       "benchmark": "0050",
       "entry_close": 940.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 18.09,
+      "t5_excess_pct": 11.08,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -23887,7 +23887,105 @@
     "outcomes": {
       "entry_date": "2026-12-20",
       "benchmark": "0050",
-      "entry_close": null,
+      "entry_close": 1110.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-21T09:39:09.699350+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "GREEN",
+        "headline": "capex_cut:7e(8m) / vr300_delay:14e(17m) / debt_financed_capex:13e / lc_psu_competition:0e",
+        "metrics": {
+          "events": {
+            "capex_cut": 7,
+            "vr300_delay": 14,
+            "debt_financed_capex": 13,
+            "lc_psu_competition": 0
+          },
+          "mentions": {
+            "capex_cut": 8,
+            "vr300_delay": 17,
+            "debt_financed_capex": 13,
+            "lc_psu_competition": 0
+          },
+          "scoring": {
+            "capex_cut": {
+              "events": 7,
+              "mentions": 8,
+              "gate": "zscore",
+              "z": 0.59,
+              "denial": false
+            },
+            "vr300_delay": {
+              "events": 14,
+              "mentions": 17,
+              "gate": "zscore",
+              "z": -1.77,
+              "denial": true
+            },
+            "debt_financed_capex": {
+              "events": 13,
+              "mentions": 13,
+              "gate": "zscore",
+              "z": -1.06,
+              "denial": false
+            },
+            "lc_psu_competition": {
+              "events": 0,
+              "mentions": 0,
+              "gate": "absolute",
+              "z": null,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg",
+          "[capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[capex_cut] AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - ANI News",
+          "[vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An",
+          "[vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech",
+          "[vr300_delay] SemiAnalysis reports again: NVIDIA's Kyber NVL144 rack has been delayed by over 12 months due to 'difficulties in manufa",
+          "[debt_financed_capex] NVIDIA $25B, Oracle $45B-$50B: AI Debt Wave [2026] - shattered.io",
+          "[debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC",
+          "[debt_financed_capex] Goldman Sachs: Hyperscale Data Center CapEx Surpasses 100% of Operating Cash Flow, AI Debt Sparks Market Concerns - KuCo"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 +12.1%）；PER 31.1，3 年分位 44 → 50",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-17T10:32:40.870495+00:00",
+      "ret_pct": 12.12,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-21",
+      "valuation": {
+        "per": 31.08,
+        "per_pct": 49.9,
+        "per_then": 30.03,
+        "per_pct_then": 44.5,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-21",
+      "benchmark": "0050",
+      "entry_close": 1110.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t10_ret_pct": null,
