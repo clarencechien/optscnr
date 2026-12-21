@@ -6,13 +6,6 @@
     "total_mentions": 15,
     "ticker": "NDAQ"
   },
-  "Forward": {
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "FWDI"
-  },
   "Principal": {
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
@@ -89,5 +82,12 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "LBCMF"
+  },
+  "Delta": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "DAL"
   }
 }

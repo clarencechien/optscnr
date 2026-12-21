@@ -1,53 +1,17 @@
 {
-  "updated_at": "2026-12-19T00:53:29.358972",
-  "count": 4,
+  "updated_at": "2026-12-21T00:44:19.626132",
+  "count": 1,
   "blind_spots": [
     {
-      "name": "Nasdaq",
-      "ticker": "NDAQ",
-      "mentions_today": 3,
-      "total_mentions": 15,
-      "consecutive_days": 5,
-      "is_strong": true,
-      "evidence": [
-        "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-        "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain"
-      ]
-    },
-    {
-      "name": "Commerce",
-      "ticker": "CBSH",
+      "name": "Delta",
+      "ticker": "DAL",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
-      ]
-    },
-    {
-      "name": "Darden Restaurants",
-      "ticker": "DRI",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-        "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound"
-      ]
-    },
-    {
-      "name": "Copper",
-      "ticker": "LBCMF",
-      "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-        "Copper price forecast for 2027: Can the metals market's fading AI trade rally?"
+        "New Berkshire buys push its Delta stake above 10%",
+        "Airlines bet on the rich like never before to fuel profits for years to come"
       ]
     }
   ]
