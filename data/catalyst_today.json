@@ -1,59 +1,107 @@
 {
-  "updated_at": "2026-12-20T23:46:55.783241",
+  "updated_at": "2026-12-22T02:19:45.456920",
   "stats": {
     "total_items": 57,
-    "items_with_company": 13,
-    "items_with_catalyst": 3,
-    "items_both": 0
+    "items_with_company": 17,
+    "items_with_catalyst": 10,
+    "items_both": 2
   },
-  "count": 7,
+  "count": 13,
   "tickers": [
-    "NVDA",
-    "MU",
-    "DIS",
-    "XYZ",
-    "BRK-B",
     "NKE",
-    "GOOGL"
+    "GOOGL",
+    "NVDA",
+    "AMZN",
+    "MSFT",
+    "DIS",
+    "JPM",
+    "BRK-B",
+    "ASTS",
+    "META",
+    "DKNG",
+    "GS",
+    "PFE"
   ],
   "details": [
     {
-      "symbol": "NVDA",
+      "symbol": "NKE",
       "score": 2.5,
       "evidence": [
         {
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "catalysts": [],
-          "has_catalyst": false
+          "title": "Nike ends lifetime deal with Kevin Durant ",
+          "catalysts": [
+            "partnership"
+          ],
+          "has_catalyst": true
         },
         {
-          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "title": "Nike ends lifetime contract with NBA star Kevin Durant",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MU",
-      "score": 1.5,
+      "symbol": "GOOGL",
+      "score": 2.5,
       "evidence": [
         {
-          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+          "catalysts": [
+            "launches"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -61,26 +109,21 @@
     },
     {
       "symbol": "DIS",
-      "score": 1.0,
+      "score": 0.5,
       "evidence": [
         {
           "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "XYZ",
+      "symbol": "JPM",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -98,22 +141,55 @@
       ]
     },
     {
-      "symbol": "NKE",
+      "symbol": "ASTS",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "META",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "DKNG",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "GS",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "PFE",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -121,6 +197,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 2
+    "Anthropic (private)": 2,
+    "OpenAI (private)": 1
   }
 }
