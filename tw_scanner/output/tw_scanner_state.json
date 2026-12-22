@@ -1520,5 +1520,17 @@
       "retail_mtx": 50.0,
       "margin_chg": 50.4
     }
+  },
+  {
+    "date": "2026-12-22",
+    "regime": "NEUTRAL",
+    "score": 0.044,
+    "alerts": [],
+    "pcts": {
+      "f_spot_20d": 42.9,
+      "tx_delta": 82.5,
+      "retail_mtx": 54.0,
+      "margin_chg": 37.3
+    }
   }
 ]
