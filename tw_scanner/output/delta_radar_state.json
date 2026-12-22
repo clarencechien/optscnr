@@ -20502,8 +20502,8 @@
       "t5_excess_pct": 5.07,
       "t10_ret_pct": -0.92,
       "t10_excess_pct": 3.68,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null
+      "t20_ret_pct": -2.3,
+      "t20_excess_pct": 3.19
     }
   },
   {
@@ -22326,8 +22326,8 @@
       "entry_close": 1075.0,
       "t5_ret_pct": -14.51,
       "t5_excess_pct": -7.61,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": -1.4,
+      "t10_excess_pct": -0.47,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -23378,8 +23378,8 @@
       "entry_date": "2026-12-15",
       "benchmark": "0050",
       "entry_close": 919.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 15.34,
+      "t5_excess_pct": 8.93,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -24245,6 +24245,104 @@
       "entry_date": "2026-12-21",
       "benchmark": "0050",
       "entry_close": 1110.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-22T09:32:13.543407+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "RED",
+        "headline": "capex_cut:8e(9m) / vr300_delay:16e(18m) / debt_financed_capex:12e / lc_psu_competition:0e",
+        "metrics": {
+          "events": {
+            "capex_cut": 8,
+            "vr300_delay": 16,
+            "debt_financed_capex": 12,
+            "lc_psu_competition": 0
+          },
+          "mentions": {
+            "capex_cut": 9,
+            "vr300_delay": 18,
+            "debt_financed_capex": 12,
+            "lc_psu_competition": 0
+          },
+          "scoring": {
+            "capex_cut": {
+              "events": 8,
+              "mentions": 9,
+              "gate": "zscore",
+              "z": 3.18,
+              "denial": false
+            },
+            "vr300_delay": {
+              "events": 16,
+              "mentions": 18,
+              "gate": "zscore",
+              "z": 0.96,
+              "denial": true
+            },
+            "debt_financed_capex": {
+              "events": 12,
+              "mentions": 12,
+              "gate": "zscore",
+              "z": -1.51,
+              "denial": false
+            },
+            "lc_psu_competition": {
+              "events": 0,
+              "mentions": 0,
+              "gate": "absolute",
+              "z": null,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com",
+          "[capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[capex_cut] AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - The Economic Times",
+          "[vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An",
+          "[vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech",
+          "[vr300_delay] Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes - Yahoo Finance",
+          "[debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC",
+          "[debt_financed_capex] Goldman Sachs: Hyperscale Data Center CapEx Surpasses 100% of Operating Cash Flow, AI Debt Sparks Market Concerns - KuCo",
+          "[debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 -2.3%）；PER 33.3，3 年分位 43 → 55",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-21T11:12:18.849408+00:00",
+      "ret_pct": -2.3,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-22",
+      "valuation": {
+        "per": 33.33,
+        "per_pct": 54.6,
+        "per_then": 29.73,
+        "per_pct_then": 42.7,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-22",
+      "benchmark": "0050",
+      "entry_close": 1060.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t10_ret_pct": null,
