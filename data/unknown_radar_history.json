@@ -1,9 +1,9 @@
 {
   "Nasdaq": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-19",
-    "consecutive_days": 5,
-    "total_mentions": 15,
+    "last_seen": "2026-12-22",
+    "consecutive_days": 6,
+    "total_mentions": 18,
     "ticker": "NDAQ"
   },
   "Principal": {
@@ -12,20 +12,6 @@
     "consecutive_days": 4,
     "total_mentions": 9,
     "ticker": "PFG"
-  },
-  "Principal Financial Group": {
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
-    "consecutive_days": 2,
-    "total_mentions": 4,
-    "ticker": "PFG"
-  },
-  "IndiGo": {
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "INACR"
   },
   "Magic": {
     "first_seen": "2026-12-15",
@@ -89,5 +75,12 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "DAL"
+  },
+  "Voyager": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "consecutive_days": 1,
+    "total_mentions": 3,
+    "ticker": "VOYG"
   }
 }
