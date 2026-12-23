@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T09:04:49+00:00",
+ "generated_at": "2026-12-23T09:51:58+00:00",
  "today": "2026-12-23",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-25）：本月預算已於 2026-12-21 動用（月末例行），本月不再行動。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
   "2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -6.2%）；PER 33.3，3 年分位 43 → 55",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -3.8%）；PER 22.3，3 年分位 14 → 25",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -4.0%）；PER 22.3，3 年分位 14 → 25",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
  "weather": {
@@ -316,8 +316,8 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-22",
-  "age_days": 1,
+  "as_of": "2026-12-23",
+  "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -351,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "GREEN",
-    "headline": "export_controls_tariffs:7e(8m) / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:7e(8m)",
-    "ts": "2026-12-22T10:03:08.596927+00:00"
+    "status": "RED",
+    "headline": "export_controls_tariffs:8e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:9e(10m)",
+    "ts": "2026-12-23T09:51:55.173655+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -376,12 +376,12 @@
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -3.8%）；PER 22.3，3 年分位 14 → 25",
+   "text": "無背離（前提 GREEN、價格 20 日 -4.0%）；PER 22.3，3 年分位 14 → 25",
    "premise": "GREEN",
    "premise_ts": "2026-12-21T11:58:17.570860+00:00",
-   "ret_pct": -3.81,
+   "ret_pct": -3.95,
    "lookback_sessions": 20,
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "valuation": {
     "per": 22.34,
     "per_pct": 24.9,
@@ -390,7 +390,7 @@
     "history_years": 3
    }
   },
-  "scored_n": 76
+  "scored_n": 77
  },
  "casino": {
   "status": "OK",
@@ -670,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-22"
+   "text": "tsmc_radar：最新 2026-12-23"
   },
   {
    "level": "ok",

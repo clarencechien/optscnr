@@ -12022,8 +12022,8 @@
       "t10_ret_pct": -1.4,
       "t10_excess_pct": -1.57,
       "t10_excess_smh_pct": 0.72,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null,
+      "t20_ret_pct": -3.95,
+      "t20_excess_pct": -0.35,
       "t20_excess_smh_pct": null
     }
   },
@@ -15311,8 +15311,8 @@
       "entry_date": "2026-12-16",
       "benchmark": "0050",
       "entry_close": 2020.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 2.23,
+      "t5_excess_pct": 1.59,
       "t5_excess_smh_pct": null,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
@@ -16203,6 +16203,122 @@
       "entry_date": "2026-12-22",
       "benchmark": "0050",
       "entry_close": 2145.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t5_excess_smh_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t10_excess_smh_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null,
+      "t20_excess_smh_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-23T09:51:55.173655+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "RED",
+        "headline": "export_controls_tariffs:8e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:9e(10m)",
+        "metrics": {
+          "events": {
+            "export_controls_tariffs": 8,
+            "n2_arizona_ramp": 11,
+            "cowos_capacity": 3,
+            "geopolitics": 4,
+            "hyperscaler_capex": 9
+          },
+          "mentions": {
+            "export_controls_tariffs": 8,
+            "n2_arizona_ramp": 12,
+            "cowos_capacity": 3,
+            "geopolitics": 4,
+            "hyperscaler_capex": 10
+          },
+          "scoring": {
+            "export_controls_tariffs": {
+              "events": 8,
+              "mentions": 8,
+              "gate": "zscore",
+              "z": -0.58,
+              "denial": false
+            },
+            "n2_arizona_ramp": {
+              "events": 11,
+              "mentions": 12,
+              "gate": "zscore",
+              "z": -0.86,
+              "denial": false
+            },
+            "cowos_capacity": {
+              "events": 3,
+              "mentions": 3,
+              "gate": "zscore",
+              "z": -0.71,
+              "denial": false
+            },
+            "geopolitics": {
+              "events": 4,
+              "mentions": 4,
+              "gate": "zscore",
+              "z": -0.95,
+              "denial": false
+            },
+            "hyperscaler_capex": {
+              "events": 9,
+              "mentions": 10,
+              "gate": "zscore",
+              "z": 5.22,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[export_controls_tariffs] US tightens export controls on chip design software tied to TSMC’s A16 node - Cryptonews.net",
+          "[export_controls_tariffs] Apple supplier TSMC cuts off China chip orders amid tighter export controls - AppleInsider",
+          "[export_controls_tariffs] US Tightens Export Controls on Backside Power Delivery for Intel and TSMC - igor´sLAB",
+          "[n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea",
+          "[n2_arizona_ramp] Reality check: Samsung's 2nm yields too low to win top-tier clients from TSMC - PhoneArena",
+          "[n2_arizona_ramp] Samsung's 2nm Yield Recovers to 55%... Qualcomm Return Hinges on Sept. 22 Summit - BigGo Finance",
+          "[cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech",
+          "[cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium",
+          "[cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa",
+          "[geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy",
+          "[geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China",
+          "[geopolitics] 'Strong punishment': China conducts biggest ‘blockade’ drills around Taiwan - The Times of India",
+          "[hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[hyperscaler_capex] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D",
+          "[hyperscaler_capex] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com"
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 GREEN、價格 20 日 -4.0%）；PER 22.3，3 年分位 14 → 25",
+      "premise": "GREEN",
+      "premise_ts": "2026-12-21T11:58:17.570860+00:00",
+      "ret_pct": -3.95,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-23",
+      "valuation": {
+        "per": 22.34,
+        "per_pct": 24.9,
+        "per_then": 20.66,
+        "per_pct_then": 14.0,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-23",
+      "benchmark": "0050",
+      "entry_close": 2065.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t5_excess_smh_pct": null,
