@@ -1,30 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:52:03.546675",
-  "count": 2,
-  "blind_spots": [
-    {
-      "name": "Nasdaq",
-      "ticker": "NDAQ",
-      "mentions_today": 3,
-      "total_mentions": 18,
-      "consecutive_days": 6,
-      "is_strong": true,
-      "evidence": [
-        "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-        "Anthropic is joining the Nasdaq-100. What it means for index fund investors"
-      ]
-    },
-    {
-      "name": "Voyager",
-      "ticker": "VOYG",
-      "mentions_today": 3,
-      "total_mentions": 3,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "OpenAI launches Voyager, bringing advanced models and capabilities to select companies"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-23T01:45:07.053775",
+  "count": 0,
+  "blind_spots": []
 }
