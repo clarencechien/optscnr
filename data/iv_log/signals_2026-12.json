@@ -32319,5 +32319,55 @@
     "t10": null,
     "t20": null,
     "verdict": null
+  },
+  {
+    "signal_id": "2026-12-22_SBUX_2027-03-19_120.0",
+    "snapshot_date": "2026-12-22",
+    "ticker": "SBUX",
+    "expiry": "2027-03-19",
+    "strike": 120.0,
+    "score": 8,
+    "tags": "🚨異常掃貨 🆕新倉暴量 📅覆蓋財報(01-27)",
+    "entry_price": 1.24,
+    "entry_iv": 28.565167480468745,
+    "entry_spot": 104.72,
+    "oi": 1088,
+    "oi_d7": null,
+    "oi_delta_status": "no_history",
+    "features": [
+      "sweep",
+      "first_seen_in_feed"
+    ],
+    "warnings": [],
+    "events": [
+      "📅覆蓋財報(01-27)"
+    ],
+    "volume": 1753,
+    "premium_tier": "lottery",
+    "news_at_signal": true,
+    "signal_day_underlying_move": null,
+    "why_it_popped": null,
+    "entry_bid": 1.1,
+    "entry_ask": 1.36,
+    "last_trade_at": "2026-12-22 20:35:42",
+    "quote_at": "2026-12-23T02:33:59Z",
+    "underlying_at": "2026-12-23T02:33:59Z",
+    "structural_pass": false,
+    "strategy": "A_HOLD",
+    "sell_points": null,
+    "path": [
+      {
+        "date": "2026-12-22",
+        "spot": 104.72000122070312,
+        "last": 1.24,
+        "bid": 1.1,
+        "ask": 1.36,
+        "iv": 28.565167480468745
+      }
+    ],
+    "t5": null,
+    "t10": null,
+    "t20": null,
+    "verdict": null
   }
 ]
