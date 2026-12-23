@@ -1,4 +1,4 @@
-# 📬 台股週報 — 2026-12-22
+# 📬 台股週報 — 2026-12-23
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -6,7 +6,7 @@
 
 - 週檢查（2026-12-25）：本月預算已於 2026-12-21 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -2.3%）；PER 33.3，3 年分位 43 → 55
+- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -6.2%）；PER 33.3，3 年分位 43 → 55
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -3.8%）；PER 22.3，3 年分位 14 → 25
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -40,12 +40,12 @@
 
 ### 2308
 - 前提（最近全模組 2026-12-21）：🟡 YELLOW
-- 無背離（前提 YELLOW、價格 20 日 -2.3%）；PER 33.3，3 年分位 43 → 55
+- 無背離（前提 YELLOW、價格 20 日 -6.2%）；PER 33.3，3 年分位 43 → 55
   - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
-  - 🔴 M5 narrative_triggers：capex_cut:8e(9m) / vr300_delay:16e(18m) / debt_financed_capex:12e / lc_psu_competition:0e
+  - 🟡 M5 narrative_triggers：capex_cut:8e(9m) / vr300_delay:17e(19m) / debt_financed_capex:11e / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：revision feed failed: HTTP Error 429: Too Many Requests
   - 🟢 M9 valuation：PER 33.3（3 年第 55 百分位；20 日前第 43）；觀察
@@ -92,15 +92,15 @@
 
 ## 5. 下週日曆
 
-- 2027-01-10（19 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（18 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-22
 - ✅ DCA 帳本：最新 2026-12-22
-- ✅ delta_radar：最新 2026-12-22
+- ✅ delta_radar：最新 2026-12-23
 - ✅ tsmc_radar：最新 2026-12-22
 - ✅ 賭場 sector：最新 2026-12-22
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-22T20:03:59+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-23T09:04:49+00:00*

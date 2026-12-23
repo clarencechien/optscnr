@@ -23476,8 +23476,8 @@
       "entry_date": "2026-12-16",
       "benchmark": "0050",
       "entry_close": 971.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": 1.96,
+      "t5_excess_pct": 1.32,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -24343,6 +24343,104 @@
       "entry_date": "2026-12-22",
       "benchmark": "0050",
       "entry_close": 1060.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-23T09:04:47.924963+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "YELLOW",
+        "headline": "capex_cut:8e(9m) / vr300_delay:17e(19m) / debt_financed_capex:11e / lc_psu_competition:0e",
+        "metrics": {
+          "events": {
+            "capex_cut": 8,
+            "vr300_delay": 17,
+            "debt_financed_capex": 11,
+            "lc_psu_competition": 0
+          },
+          "mentions": {
+            "capex_cut": 9,
+            "vr300_delay": 19,
+            "debt_financed_capex": 11,
+            "lc_psu_competition": 0
+          },
+          "scoring": {
+            "capex_cut": {
+              "events": 8,
+              "mentions": 9,
+              "gate": "zscore",
+              "z": 1.87,
+              "denial": false
+            },
+            "vr300_delay": {
+              "events": 17,
+              "mentions": 19,
+              "gate": "zscore",
+              "z": 2.04,
+              "denial": true
+            },
+            "debt_financed_capex": {
+              "events": 11,
+              "mentions": 11,
+              "gate": "zscore",
+              "z": -2.07,
+              "denial": false
+            },
+            "lc_psu_competition": {
+              "events": 0,
+              "mentions": 0,
+              "gate": "absolute",
+              "z": null,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D",
+          "[capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com",
+          "[vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An",
+          "[vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech",
+          "[vr300_delay] Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes - Yahoo Finance",
+          "[debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC",
+          "[debt_financed_capex] Goldman Sachs: Hyperscale Data Center CapEx Surpasses 100% of Operating Cash Flow, AI Debt Sparks Market Concerns - KuCo",
+          "[debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St."
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 -6.2%）；PER 33.3，3 年分位 43 → 55",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-21T11:12:18.849408+00:00",
+      "ret_pct": -6.16,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-23",
+      "valuation": {
+        "per": 33.33,
+        "per_pct": 54.6,
+        "per_then": 29.73,
+        "per_pct_then": 42.7,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-23",
+      "benchmark": "0050",
+      "entry_close": 990.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t10_ret_pct": null,
