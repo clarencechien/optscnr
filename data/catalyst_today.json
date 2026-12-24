@@ -1,59 +1,48 @@
 {
-  "updated_at": "2026-12-23T00:39:51.451947",
+  "updated_at": "2026-12-24T00:40:18.080114",
   "stats": {
     "total_items": 57,
-    "items_with_company": 11,
-    "items_with_catalyst": 7,
-    "items_both": 1
+    "items_with_company": 9,
+    "items_with_catalyst": 8,
+    "items_both": 0
   },
-  "count": 7,
+  "count": 9,
   "tickers": [
     "NVDA",
-    "MRNA",
     "AMZN",
-    "NKE",
+    "META",
+    "CRWV",
+    "ASML",
+    "GS",
     "AAPL",
-    "IBM",
-    "SBUX"
+    "NKE",
+    "MU"
   ],
   "details": [
     {
       "symbol": "NVDA",
-      "score": 2.0,
+      "score": 1.5,
       "evidence": [
         {
-          "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+          "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
           "catalysts": [],
           "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRNA",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-          "catalysts": [
-            "gains"
-          ],
-          "has_catalyst": true
         }
       ]
     },
     {
       "symbol": "AMZN",
-      "score": 1.5,
+      "score": 1.0,
       "evidence": [
         {
           "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -61,23 +50,51 @@
           "has_catalyst": false
         },
         {
-          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "NKE",
+      "symbol": "META",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "CRWV",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "ASML",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "GS",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -95,22 +112,22 @@
       ]
     },
     {
-      "symbol": "IBM",
+      "symbol": "NKE",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Cramer's lightning round: Buy IBM",
+          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "SBUX",
+      "symbol": "MU",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
+          "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -118,7 +135,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 3,
-    "OpenAI (private)": 1
+    "Anthropic (private)": 4,
+    "OpenAI (private)": 4
   }
 }
