@@ -1,8 +1,8 @@
-# TSMC Radar (2330.TW) — 2026-12-23 09:51 UTC
+# TSMC Radar (2330.TW) — 2026-12-24 10:11 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟡 YELLOW
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 前提 vs 價格：無背離（前提 GREEN、價格 20 日 -4.0%）；PER 22.3，3 年分位 14 → 25
+## 前提 vs 價格：無背離（前提 GREEN、價格 20 日 -1.2%）；PER 22.3，3 年分位 14 → 25
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -10,20 +10,20 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🔴 RED | export_controls_tariffs:8e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:9e(10m) |
+| M5 narrative_triggers | 🟡 YELLOW | export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:9e(10m) |
 
-### M5 narrative_triggers — 🔴 RED
+### M5 narrative_triggers — 🟡 YELLOW
 ```json
 {
   "events": {
-    "export_controls_tariffs": 8,
+    "export_controls_tariffs": 7,
     "n2_arizona_ramp": 11,
     "cowos_capacity": 3,
     "geopolitics": 4,
     "hyperscaler_capex": 9
   },
   "mentions": {
-    "export_controls_tariffs": 8,
+    "export_controls_tariffs": 7,
     "n2_arizona_ramp": 12,
     "cowos_capacity": 3,
     "geopolitics": 4,
@@ -31,24 +31,24 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
   },
   "scoring": {
     "export_controls_tariffs": {
-      "events": 8,
-      "mentions": 8,
+      "events": 7,
+      "mentions": 7,
       "gate": "zscore",
-      "z": -0.58,
+      "z": -0.99,
       "denial": false
     },
     "n2_arizona_ramp": {
       "events": 11,
       "mentions": 12,
       "gate": "zscore",
-      "z": -0.86,
+      "z": -0.77,
       "denial": false
     },
     "cowos_capacity": {
       "events": 3,
       "mentions": 3,
       "gate": "zscore",
-      "z": -0.71,
+      "z": -0.62,
       "denial": false
     },
     "geopolitics": {
@@ -62,7 +62,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
       "events": 9,
       "mentions": 10,
       "gate": "zscore",
-      "z": 5.22,
+      "z": 2.45,
       "denial": false
     }
   }
@@ -73,29 +73,29 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 - [export_controls_tariffs] US Tightens Export Controls on Backside Power Delivery for Intel and TSMC - igor´sLAB
 - [n2_arizona_ramp] Qualcomm Weighs TSMC Shift As Samsung 2nm Yield Slips - Businesskorea
 - [n2_arizona_ramp] Reality check: Samsung's 2nm yields too low to win top-tier clients from TSMC - PhoneArena
-- [n2_arizona_ramp] Samsung's 2nm Yield Recovers to 55%... Qualcomm Return Hinges on Sept. 22 Summit - BigGo Finance
+- [n2_arizona_ramp] Samsung Foundry 2nm Yield Hits 60%; Chips Still Drain More Power Than Snapdragon - Tech Times
 - [cowos_capacity] Report: TSMC to Double CoWoS Capacity by 2028 as AI Chip Shortage Spills Over to Rivals - Wccftech
 - [cowos_capacity] Intel vs TSMC: How CoWoS Constraints Could Benefit Intel Foundry - Medium
 - [cowos_capacity] TSMC Accelerates CoPoS Packaging to Replace CoWoS, as Glass Core Substrates Cut Costs 30% and Boost Wafer Utilization Pa
 - [geopolitics] Could China Blockade Taiwan? Naval Drills Raise Fears of a Wider Indo-Pacific Crisis - Modern Diplomacy
-- [geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China
 - [geopolitics] 'Strong punishment': China conducts biggest ‘blockade’ drills around Taiwan - The Times of India
+- [geopolitics] Rappler. . Taiwan’s Presidential Office conducts its first tabletop exercise simulating a military escalation with China
 - [hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
 - [hyperscaler_capex] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D
 - [hyperscaler_capex] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **3** 筆；state 已有 outcomes 的 entry：**105/105**
+- 本次回填 **13** 筆；state 已有 outcomes 的 entry：**106/106**
 - 遠期報酬視窗：T+5/10/20（2330 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-12-31）
 | 模組 | GREEN n / T+20 超額 | YELLOW+RED n / 超額 | 狀態翻轉 | 判準 |
 |---|---|---|---|---|
-| M1 | 29 / +2.04 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M2 | 23 / +1.89 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M4 | 22 / +1.95 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M5 | 28 / +2.55 | 42 / +1.87 | 53 | 累積中（GREEN n=28 < 30）；方向對 |
-| M6 | 23 / +1.89 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
+| M1 | 30 / +2.06 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
+| M2 | 24 / +1.92 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
+| M4 | 23 / +1.98 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
+| M5 | 29 / +2.55 | 43 / +1.88 | 54 | 累積中（GREEN n=29 < 30）；方向對 |
+| M6 | 24 / +1.92 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M8 | 0 / — | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
 _n 是「該狀態的天數」不是獨立樣本：狀態幾乎不翻的模組，cohort 比較等於比兩段日曆時間。翻轉 < 3 次一律「無法判定」。_
