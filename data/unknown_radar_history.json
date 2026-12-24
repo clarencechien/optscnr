@@ -6,27 +6,6 @@
     "total_mentions": 18,
     "ticker": "NDAQ"
   },
-  "Principal": {
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-16",
-    "consecutive_days": 4,
-    "total_mentions": 9,
-    "ticker": "PFG"
-  },
-  "WisdomTree": {
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "WT"
-  },
-  "Enbridge": {
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "EBBGF"
-  },
   "United Airlines": {
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-17",
@@ -75,5 +54,19 @@
     "consecutive_days": 1,
     "total_mentions": 3,
     "ticker": "VOYG"
+  },
+  "Bitmine": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "BMNR"
+  },
+  "Starlink": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "OTAI-UN"
   }
 }

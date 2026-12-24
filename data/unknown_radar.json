@@ -1,5 +1,30 @@
 {
-  "updated_at": "2026-12-23T01:45:07.053775",
-  "count": 0,
-  "blind_spots": []
+  "updated_at": "2026-12-24T01:54:42.347350",
+  "count": 2,
+  "blind_spots": [
+    {
+      "name": "Bitmine",
+      "ticker": "BMNR",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+        "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses"
+      ]
+    },
+    {
+      "name": "Starlink",
+      "ticker": "OTAI-UN",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
+      ]
+    }
+  ]
 }
