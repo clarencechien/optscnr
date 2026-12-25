@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:30:04+00:00",
+ "generated_at": "2026-12-25T10:20:15+00:00",
  "today": "2026-12-25",
  "cadence": "weekly",
  "tldr": [
@@ -316,18 +316,11 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-24",
-  "age_days": 1,
-  "last_overall": "GREEN",
+  "as_of": "2026-12-25",
+  "age_days": 0,
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m5"
   ],
   "full_overall": "GREEN",
   "full_ts": "2026-12-24",
@@ -358,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:4e / hyperscaler_capex:9e(10m)",
-    "ts": "2026-12-24T11:40:10.730929+00:00"
+    "status": "GREEN",
+    "headline": "export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)",
+    "ts": "2026-12-25T10:20:11.545438+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -385,7 +378,7 @@
    "flag": null,
    "text": "無背離（前提 GREEN、價格 20 日 -1.2%）；PER 21.6，3 年分位 22 → 21",
    "premise": "GREEN",
-   "premise_ts": "2026-12-24T11:40:10.364586+00:00",
+   "premise_ts": "2026-12-24T11:40:10.730929+00:00",
    "ret_pct": -1.17,
    "lookback_sessions": 20,
    "as_of": "2026-12-24",
@@ -677,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-24"
+   "text": "tsmc_radar：最新 2026-12-25"
   },
   {
    "level": "ok",
