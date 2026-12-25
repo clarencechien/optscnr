@@ -1,27 +1,45 @@
 {
-  "updated_at": "2026-12-24T00:40:18.080114",
+  "updated_at": "2026-12-25T00:35:18.431946",
   "stats": {
     "total_items": 57,
-    "items_with_company": 9,
-    "items_with_catalyst": 8,
-    "items_both": 0
+    "items_with_company": 8,
+    "items_with_catalyst": 4,
+    "items_both": 1
   },
   "count": 9,
   "tickers": [
-    "NVDA",
-    "AMZN",
     "META",
+    "NVDA",
     "CRWV",
     "ASML",
-    "GS",
+    "AMZN",
     "AAPL",
-    "NKE",
-    "MU"
+    "WMT",
+    "TGT",
+    "F"
   ],
   "details": [
     {
+      "symbol": "META",
+      "score": 2.5,
+      "evidence": [
+        {
+          "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+          "catalysts": [
+            "rally"
+          ],
+          "has_catalyst": true
+        },
+        {
+          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
       "symbol": "NVDA",
-      "score": 1.5,
+      "score": 1.0,
       "evidence": [
         {
           "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -30,38 +48,6 @@
         },
         {
           "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "META",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -90,11 +76,11 @@
       ]
     },
     {
-      "symbol": "GS",
+      "symbol": "AMZN",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -112,22 +98,33 @@
       ]
     },
     {
-      "symbol": "NKE",
+      "symbol": "WMT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "MU",
+      "symbol": "TGT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+          "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "F",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
           "catalysts": [],
           "has_catalyst": false
         }
