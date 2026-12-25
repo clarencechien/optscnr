@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T01:54:42.347350",
-  "count": 2,
+  "updated_at": "2026-12-25T01:49:15.254386",
+  "count": 3,
   "blind_spots": [
     {
       "name": "Bitmine",
       "ticker": "BMNR",
       "mentions_today": 2,
-      "total_mentions": 2,
-      "consecutive_days": 1,
-      "is_strong": false,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
       "evidence": [
         "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
         "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses"
@@ -18,12 +18,24 @@
       "name": "Starlink",
       "ticker": "OTAI-UN",
       "mentions_today": 2,
+      "total_mentions": 4,
+      "consecutive_days": 2,
+      "is_strong": true,
+      "evidence": [
+        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
+      ]
+    },
+    {
+      "name": "Business",
+      "ticker": "BFST",
+      "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
+        "Business is booming in the year-round Christmas town",
+        "Business is booming in the year-round Christmas town"
       ]
     }
   ]
