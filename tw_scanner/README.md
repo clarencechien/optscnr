@@ -1,12 +1,12 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-24 19:42 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-25 09:30 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
 ---
 
-# 📬 台股週報 — 2026-12-24
+# 📬 台股週報 — 2026-12-25
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -53,7 +53,7 @@ _README 由 build_readme.py 於 2026-12-24 19:42 UTC 重組；兩區塊各為該
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
-  - 🟡 M5 narrative_triggers：capex_cut:9e(10m) / vr300_delay:15e(18m) / debt_financed_capex:8e / lc_psu_competition:0e
+  - 🟢 M5 narrative_triggers：capex_cut:8e(9m) / vr300_delay:15e(18m) / debt_financed_capex:8e(9m) / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 31.1（3 年第 49 百分位；20 日前第 55）；觀察
@@ -100,18 +100,18 @@ _README 由 build_readme.py 於 2026-12-24 19:42 UTC 重組；兩區塊各為該
 
 ## 5. 下週日曆
 
-- 2027-01-10（17 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（16 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-24
 - ✅ DCA 帳本：最新 2026-12-24
-- ✅ delta_radar：最新 2026-12-24
+- ✅ delta_radar：最新 2026-12-25
 - ✅ tsmc_radar：最新 2026-12-24
 - ✅ 賭場 sector：最新 2026-12-24
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-24T19:42:23+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-25T09:30:04+00:00*
 
 ---
 
@@ -132,9 +132,9 @@ _README 由 build_readme.py 於 2026-12-24 19:42 UTC 重組；兩區塊各為該
 
 ---
 
-# Delta Radar (2308.TW) — 2026-12-24 10:55 UTC
+# Delta Radar (2308.TW) — 2026-12-25 09:30 UTC
 
-## 總判定：🟡 YELLOW
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
 ## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -7.6%）；PER 31.1，3 年分位 55 → 49
 
@@ -144,108 +144,43 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M1 revenue_acceleration | 🟢 GREEN | 2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月 |
-| M2 bullwhip_health | 🟢 GREEN | 合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74 |
-| M3 thai_shadow | 🟡 YELLOW | DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8% |
-| M4 customs_flow | 🟢 GREEN | US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4% |
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:9e(10m) / vr300_delay:15e(18m) / debt_financed_capex:8e / lc_psu_competition:0e |
-| M6 peer_divergence | 🟡 YELLOW | cooling:3324領先+17pp |
-| M8 revision_velocity | ⚪ NO_DATA | 下修 0/上修 0（樣本不足 <3，NO_DATA） |
-| M9 valuation（觀察） | 🟢 GREEN | PER 31.1（3 年第 49 百分位；20 日前第 55）；觀察 |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:8e(9m) / vr300_delay:15e(18m) / debt_financed_capex:8e(9m) / lc_psu_competition:0e |
 
-### M1 revenue_acceleration — 🟢 GREEN
-```json
-{
-  "latest_month": "2026-11",
-  "latest_yoy_pct": 42.4,
-  "yoy_slope_pp_per_month": 2.47,
-  "consecutive_decel_months": 0
-}
-```
-
-### M2 bullwhip_health — 🟢 GREEN
-```json
-{
-  "as_of": "2026-09-30",
-  "contract_liab_qoq_pct": 35.3,
-  "inventory_qoq_pct": 20.7,
-  "fcf_to_net_income": 1.74,
-  "accounts_used": {
-    "contract": "CurrentContractLiabilities",
-    "inventory": "Inventories",
-    "ocf": "CashFlowsFromOperatingActivities",
-    "capex": "PropertyAndPlantAndEquipment",
-    "net_income": "IncomeAfterTaxes"
-  }
-}
-```
-
-### M3 thai_shadow — 🟡 YELLOW
-```json
-{
-  "latest_q": "2026-06-30",
-  "rev_yoy_pct": 46.5,
-  "gross_margin_pct": 26.8
-}
-```
-- 手動覆寫生效(SET Q2 filing 2026-07-28: rev THB 65.191B +46.5% YoY +6.2% QoQ; GP 17.469B (GM 26.8%, QoQ -10.3%); NI 6.075B +31.3%; causes: material shortage/cost, mix, inventory provisions; EV weak; two new Bang Poo plants online),yfinance 入庫後可關閉 override.enabled
-- ⚠️ 資料落後:最新季度距今 177 天,次季財報應已公布——檢查來源或啟用 override
-- 泰子公司毛利率 26.8% 跌破 27.0% 地板
-
-### M4 customs_flow — 🟢 GREEN
-```json
-{
-  "window": "2026-08..2026-10",
-  "rolling_value_usd_m": 1349.1,
-  "rolling_yoy_pct": 20.4,
-  "by_country": {
-    "THAILAND": {
-      "rolling_value_usd_m": 877.2,
-      "rolling_yoy_pct": 21.1
-    },
-    "TAIWAN": {
-      "rolling_value_usd_m": 471.9,
-      "rolling_yoy_pct": 19.2
-    }
-  }
-}
-```
-
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
-    "capex_cut": 9,
+    "capex_cut": 8,
     "vr300_delay": 15,
     "debt_financed_capex": 8,
     "lc_psu_competition": 0
   },
   "mentions": {
-    "capex_cut": 10,
+    "capex_cut": 9,
     "vr300_delay": 18,
-    "debt_financed_capex": 8,
+    "debt_financed_capex": 9,
     "lc_psu_competition": 0
   },
   "scoring": {
     "capex_cut": {
-      "events": 9,
-      "mentions": 10,
+      "events": 8,
+      "mentions": 9,
       "gate": "zscore",
-      "z": 2.14,
+      "z": 0.47,
       "denial": false
     },
     "vr300_delay": {
       "events": 15,
       "mentions": 18,
       "gate": "zscore",
-      "z": -0.42,
+      "z": -0.34,
       "denial": true
     },
     "debt_financed_capex": {
       "events": 8,
-      "mentions": 8,
+      "mentions": 9,
       "gate": "zscore",
-      "z": -2.79,
+      "z": -1.9,
       "denial": false
     },
     "lc_psu_competition": {
@@ -260,87 +195,16 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 ```
 - [capex_cut] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
 - [capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D
-- [capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com
+- [capex_cut] The AI Capex Wall: Why Financing Constraints Will Trigger A Slowdown - Seeking Alpha
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
-- [vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha
+- [vr300_delay] Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes - Yahoo Finance
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
 - [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
-- [debt_financed_capex] Goldman Sachs: Hyperscale Data Center CapEx Surpasses 100% of Operating Cash Flow, AI Debt Sparks Market Concerns - KuCo
-
-### M6 peer_divergence — 🟡 YELLOW
-```json
-{
-  "groups": {
-    "power": {
-      "direction": "peer_lead_risk",
-      "delta_3m_yoy": 29.0,
-      "best_peer": "2301",
-      "best_peer_3m_yoy": 36.2,
-      "peer_lead_pp": 7.2,
-      "status": "GREEN",
-      "peers_3m_yoy": {
-        "2301": 36.2,
-        "6282": 30.6
-      }
-    },
-    "cooling": {
-      "direction": "peer_lead_risk",
-      "delta_3m_yoy": 29.0,
-      "best_peer": "3324",
-      "best_peer_3m_yoy": 46.4,
-      "peer_lead_pp": 17.4,
-      "status": "YELLOW",
-      "peers_3m_yoy": {
-        "3324": 46.4,
-        "3017": 39.4
-      }
-    },
-    "rack": {
-      "direction": "cohort_confirm",
-      "delta_3m_yoy": 29.0,
-      "best_peer": "2382",
-      "best_peer_3m_yoy": 90.8,
-      "peer_lead_pp": 61.8,
-      "status": "GREEN",
-      "peers_3m_yoy": {
-        "2317": 44.5,
-        "2382": 90.8,
-        "6669": 86.0
-      }
-    }
-  }
-}
-```
-- [cooling] 3324 3m YoY 46.4% vs 2308 29.0%（領先 +17pp）
-
-### M8 revision_velocity — ⚪ NO_DATA
-```json
-{
-  "up_hits": 0,
-  "down_hits": 0,
-  "total": 0,
-  "down_ratio": null
-}
-```
-
-### M9 valuation — 🟢 GREEN
-```json
-{
-  "as_of": "2026-12-24",
-  "per": 31.08,
-  "per_pct": 49.3,
-  "per_then": 33.63,
-  "per_pct_then": 54.8,
-  "pbr": 8.45,
-  "dividend_yield": 1.12,
-  "history_years": 3,
-  "n": 733
-}
-```
+- [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**204/204**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**205/205**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -350,7 +214,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 41 / -9.09 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 36 / -8.69 | 27 / -8.93 | 3 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M4 | 47 / -9.54 | 7 / -0.13 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 81 / -6.96 | 70 / -9.70 | 69 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 81 / -6.96 | 70 / -9.70 | 70 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 45 / -6.82 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
