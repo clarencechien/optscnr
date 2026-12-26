@@ -6,13 +6,6 @@
     "total_mentions": 18,
     "ticker": "NDAQ"
   },
-  "Stellantis": {
-    "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "consecutive_days": 1,
-    "total_mentions": 3,
-    "ticker": "STLA"
-  },
   "Commerce": {
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-19",
@@ -29,9 +22,9 @@
   },
   "Copper": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-26",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "LBCMF"
   },
   "Delta": {
@@ -50,23 +43,23 @@
   },
   "Bitmine": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-25",
-    "consecutive_days": 2,
-    "total_mentions": 4,
+    "last_seen": "2026-12-26",
+    "consecutive_days": 3,
+    "total_mentions": 6,
     "ticker": "BMNR"
   },
   "Starlink": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-25",
-    "consecutive_days": 2,
-    "total_mentions": 4,
+    "last_seen": "2026-12-26",
+    "consecutive_days": 3,
+    "total_mentions": 6,
     "ticker": "OTAI-UN"
   },
   "Business": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-26",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "BFST"
   }
 }
