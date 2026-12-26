@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:13:31.750754",
+  "updated_at": "2026-12-26T05:54:04.849416",
   "criteria": {
     "MIN_MARKET_CAP": 200000000.0,
     "MAX_MARKET_CAP": 5000000000.0,
@@ -8,27 +8,27 @@
   },
   "count": 2,
   "tickers": [
-    "VKTX",
+    "FLNC",
     "PRCT"
   ],
   "details": [
     {
-      "symbol": "VKTX",
-      "price": 38.78,
-      "gain_30d_pct": 44.5,
-      "market_cap_m": 4945.0,
-      "avg_volume_m": 5.09,
-      "short_pct_float": 19.5,
-      "score": 23.94
+      "symbol": "FLNC",
+      "price": 6.45,
+      "gain_30d_pct": 36.2,
+      "market_cap_m": 1256.0,
+      "avg_volume_m": 8.13,
+      "short_pct_float": 60.6,
+      "score": 64.22
     },
     {
       "symbol": "PRCT",
-      "price": 29.25,
-      "gain_30d_pct": 41.9,
-      "market_cap_m": 1683.0,
-      "avg_volume_m": 1.18,
+      "price": 31.0,
+      "gain_30d_pct": 31.9,
+      "market_cap_m": 1784.0,
+      "avg_volume_m": 1.1,
       "short_pct_float": 15.0,
-      "score": 19.15
+      "score": 18.15
     }
   ]
 }
