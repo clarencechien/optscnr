@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T00:35:18.431946",
+  "updated_at": "2026-12-26T00:26:55.671830",
   "stats": {
     "total_items": 57,
-    "items_with_company": 8,
-    "items_with_catalyst": 4,
+    "items_with_company": 6,
+    "items_with_catalyst": 3,
     "items_both": 1
   },
-  "count": 9,
+  "count": 7,
   "tickers": [
     "META",
     "NVDA",
@@ -14,9 +14,7 @@
     "ASML",
     "AMZN",
     "AAPL",
-    "WMT",
-    "TGT",
-    "F"
+    "WMT"
   ],
   "details": [
     {
@@ -107,32 +105,10 @@
           "has_catalyst": false
         }
       ]
-    },
-    {
-      "symbol": "TGT",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "F",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 4,
-    "OpenAI (private)": 4
+    "OpenAI (private)": 3,
+    "Anthropic (private)": 3
   }
 }
