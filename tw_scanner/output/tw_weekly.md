@@ -1,4 +1,4 @@
-# 📬 台股週報 — 2026-12-26
+# 📬 台股週報 — 2026-12-27
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -58,7 +58,7 @@
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +9.0%（1 年第 6 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%
-  - 🟢 M5 narrative_triggers：export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)
+  - 🟡 M5 narrative_triggers：export_controls_tariffs:8e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:10e(11m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 21.6（3 年第 21 百分位；20 日前第 22）；觀察
@@ -92,15 +92,15 @@
 
 ## 5. 下週日曆
 
-- 2027-01-10（15 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（14 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-24
 - ✅ DCA 帳本：最新 2026-12-24
 - ✅ delta_radar：最新 2026-12-26
-- ✅ tsmc_radar：最新 2026-12-25
+- ✅ tsmc_radar：最新 2026-12-27
 - ✅ 賭場 sector：最新 2026-12-25
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-26T09:03:02+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-27T10:08:35+00:00*

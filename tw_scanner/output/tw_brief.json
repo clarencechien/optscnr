@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T09:03:02+00:00",
- "today": "2026-12-26",
+ "generated_at": "2026-12-27T10:08:35+00:00",
+ "today": "2026-12-27",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2026-12-25）：本月預算已於 2026-12-21 動用（月末例行），本月不再行動。",
@@ -12,7 +12,7 @@
  "weather": {
   "status": "OK",
   "as_of": "2026-12-24",
-  "age_days": 2,
+  "age_days": 3,
   "regime": "NEUTRAL",
   "emoji": "⛅",
   "score": 0.028,
@@ -92,7 +92,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-24",
-  "age_days": 2,
+  "age_days": 3,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -238,7 +238,7 @@
   "status": "OK",
   "label": "2308",
   "as_of": "2026-12-26",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -316,8 +316,8 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-25",
-  "age_days": 1,
+  "as_of": "2026-12-27",
+  "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -351,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "GREEN",
-    "headline": "export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)",
-    "ts": "2026-12-25T10:20:11.545438+00:00"
+    "status": "YELLOW",
+    "headline": "export_controls_tariffs:8e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:10e(11m)",
+    "ts": "2026-12-27T10:08:32.378619+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -395,7 +395,7 @@
  "casino": {
   "status": "OK",
   "as_of": "2026-12-25",
-  "age_days": 1,
+  "age_days": 2,
   "rows": [
    {
     "ticker": "3661",
@@ -648,7 +648,7 @@
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 15
+   "days": 14
   }
  ],
  "checks": [
@@ -670,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-25"
+   "text": "tsmc_radar：最新 2026-12-27"
   },
   {
    "level": "ok",
