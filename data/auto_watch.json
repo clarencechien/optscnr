@@ -1,239 +1,194 @@
 {
-  "updated_at": "2026-12-20T01:53:58.080064",
+  "updated_at": "2026-12-27T02:31:41.121519",
   "criteria": {
     "MIN_MARKET_CAP": 15000000000.0,
     "MAX_PCT_FROM_52W_LOW": 1.8,
     "MIN_AVG_VOLUME": 5000000.0,
     "MIN_VOL_RATIO_20D": 1.2
   },
-  "count": 25,
+  "count": 20,
   "tickers": [
-    "IP",
-    "NVDA",
     "KMB",
-    "CARR",
-    "KEY",
-    "RF",
+    "IP",
+    "PPL",
     "BMY",
-    "LVS",
-    "BAC",
+    "CARR",
+    "RF",
     "HBAN",
-    "INVH",
+    "LVS",
+    "NVDA",
+    "BAC",
     "XEL",
-    "UBER",
-    "F",
-    "MCHP",
-    "MS",
-    "GOOG",
-    "SCHW",
-    "CVS",
-    "PM",
-    "LRCX",
+    "INVH",
     "GM",
     "KIM",
+    "MCHP",
     "CPRT",
-    "AVGO"
+    "AVGO",
+    "GILD",
+    "RKT",
+    "DIS"
   ],
   "details": [
     {
-      "symbol": "IP",
-      "price": 29.15,
-      "pct_from_52w_low": 1.03,
-      "vol_ratio_20d": 1.55,
-      "market_cap_b": 15.4,
-      "score": 17.48
-    },
-    {
-      "symbol": "NVDA",
-      "price": 141.22,
-      "pct_from_52w_low": 1.19,
-      "vol_ratio_20d": 1.88,
-      "market_cap_b": 3389.3,
+      "symbol": "KMB",
+      "price": 103.35,
+      "pct_from_52w_low": 1.12,
+      "vol_ratio_20d": 1.73,
+      "market_cap_b": 63.4,
       "score": 17.46
     },
     {
-      "symbol": "KMB",
-      "price": 102.83,
-      "pct_from_52w_low": 1.11,
-      "vol_ratio_20d": 1.72,
-      "market_cap_b": 63.1,
-      "score": 17.45
+      "symbol": "IP",
+      "price": 30.1,
+      "pct_from_52w_low": 1.06,
+      "vol_ratio_20d": 1.37,
+      "market_cap_b": 15.9,
+      "score": 16.25
     },
     {
-      "symbol": "CARR",
-      "price": 49.19,
-      "pct_from_52w_low": 1.04,
-      "vol_ratio_20d": 1.31,
-      "market_cap_b": 40.2,
-      "score": 16.15
-    },
-    {
-      "symbol": "KEY",
-      "price": 17.91,
-      "pct_from_52w_low": 1.04,
-      "vol_ratio_20d": 1.32,
-      "market_cap_b": 18.9,
-      "score": 16.14
-    },
-    {
-      "symbol": "RF",
-      "price": 24.13,
-      "pct_from_52w_low": 1.04,
-      "vol_ratio_20d": 1.28,
-      "market_cap_b": 20.5,
-      "score": 16.01
+      "symbol": "PPL",
+      "price": 33.46,
+      "pct_from_52w_low": 1.06,
+      "vol_ratio_20d": 1.26,
+      "market_cap_b": 25.2,
+      "score": 15.68
     },
     {
       "symbol": "BMY",
-      "price": 54.98,
+      "price": 56.53,
+      "pct_from_52w_low": 1.09,
+      "vol_ratio_20d": 1.31,
+      "market_cap_b": 115.6,
+      "score": 15.67
+    },
+    {
+      "symbol": "CARR",
+      "price": 50.98,
+      "pct_from_52w_low": 1.08,
+      "vol_ratio_20d": 1.26,
+      "market_cap_b": 41.7,
+      "score": 15.54
+    },
+    {
+      "symbol": "RF",
+      "price": 24.55,
       "pct_from_52w_low": 1.06,
-      "vol_ratio_20d": 1.3,
-      "market_cap_b": 112.4,
-      "score": 15.94
-    },
-    {
-      "symbol": "LVS",
-      "price": 35.28,
-      "pct_from_52w_low": 1.04,
-      "vol_ratio_20d": 1.27,
-      "market_cap_b": 21.2,
-      "score": 15.94
-    },
-    {
-      "symbol": "BAC",
-      "price": 46.56,
-      "pct_from_52w_low": 1.07,
-      "vol_ratio_20d": 1.29,
-      "market_cap_b": 321.3,
-      "score": 15.75
+      "vol_ratio_20d": 1.22,
+      "market_cap_b": 20.8,
+      "score": 15.52
     },
     {
       "symbol": "HBAN",
-      "price": 13.23,
-      "pct_from_52w_low": 1.06,
-      "vol_ratio_20d": 1.26,
-      "market_cap_b": 26.7,
-      "score": 15.73
+      "price": 13.59,
+      "pct_from_52w_low": 1.08,
+      "vol_ratio_20d": 1.25,
+      "market_cap_b": 27.4,
+      "score": 15.43
     },
     {
-      "symbol": "INVH",
-      "price": 27.08,
-      "pct_from_52w_low": 1.12,
-      "vol_ratio_20d": 1.34,
-      "market_cap_b": 15.7,
-      "score": 15.53
+      "symbol": "LVS",
+      "price": 36.61,
+      "pct_from_52w_low": 1.08,
+      "vol_ratio_20d": 1.24,
+      "market_cap_b": 22.0,
+      "score": 15.38
+    },
+    {
+      "symbol": "NVDA",
+      "price": 141.83,
+      "pct_from_52w_low": 1.2,
+      "vol_ratio_20d": 1.48,
+      "market_cap_b": 3403.9,
+      "score": 15.38
+    },
+    {
+      "symbol": "BAC",
+      "price": 47.45,
+      "pct_from_52w_low": 1.09,
+      "vol_ratio_20d": 1.22,
+      "market_cap_b": 327.4,
+      "score": 15.22
     },
     {
       "symbol": "XEL",
-      "price": 77.96,
-      "pct_from_52w_low": 1.13,
-      "vol_ratio_20d": 1.36,
-      "market_cap_b": 50.0,
-      "score": 15.45
+      "price": 80.22,
+      "pct_from_52w_low": 1.17,
+      "vol_ratio_20d": 1.29,
+      "market_cap_b": 51.5,
+      "score": 14.79
     },
     {
-      "symbol": "UBER",
-      "price": 59.83,
-      "pct_from_52w_low": 1.07,
-      "vol_ratio_20d": 1.2,
-      "market_cap_b": 122.2,
-      "score": 15.34
-    },
-    {
-      "symbol": "F",
-      "price": 11.86,
-      "pct_from_52w_low": 1.07,
-      "vol_ratio_20d": 1.21,
-      "market_cap_b": 47.4,
-      "score": 15.32
-    },
-    {
-      "symbol": "MCHP",
-      "price": 64.51,
-      "pct_from_52w_low": 1.21,
-      "vol_ratio_20d": 1.47,
-      "market_cap_b": 35.1,
-      "score": 15.29
-    },
-    {
-      "symbol": "MS",
-      "price": 168.21,
-      "pct_from_52w_low": 1.1,
-      "vol_ratio_20d": 1.25,
-      "market_cap_b": 262.9,
-      "score": 15.24
-    },
-    {
-      "symbol": "GOOG",
-      "price": 278.61,
-      "pct_from_52w_low": 1.09,
-      "vol_ratio_20d": 1.21,
-      "market_cap_b": 3425.2,
-      "score": 15.15
-    },
-    {
-      "symbol": "SCHW",
-      "price": 92.78,
-      "pct_from_52w_low": 1.11,
-      "vol_ratio_20d": 1.23,
-      "market_cap_b": 160.1,
-      "score": 15.08
-    },
-    {
-      "symbol": "CVS",
-      "price": 79.01,
-      "pct_from_52w_low": 1.14,
+      "symbol": "INVH",
+      "price": 28.29,
+      "pct_from_52w_low": 1.17,
       "vol_ratio_20d": 1.24,
-      "market_cap_b": 101.1,
-      "score": 14.83
-    },
-    {
-      "symbol": "PM",
-      "price": 180.94,
-      "pct_from_52w_low": 1.19,
-      "vol_ratio_20d": 1.33,
-      "market_cap_b": 282.0,
-      "score": 14.7
-    },
-    {
-      "symbol": "LRCX",
-      "price": 197.18,
-      "pct_from_52w_low": 1.15,
-      "vol_ratio_20d": 1.24,
-      "market_cap_b": 246.3,
-      "score": 14.63
+      "market_cap_b": 16.4,
+      "score": 14.53
     },
     {
       "symbol": "GM",
-      "price": 85.1,
-      "pct_from_52w_low": 1.21,
-      "vol_ratio_20d": 1.33,
-      "market_cap_b": 71.8,
-      "score": 14.59
+      "price": 91.67,
+      "pct_from_52w_low": 1.3,
+      "vol_ratio_20d": 1.42,
+      "market_cap_b": 77.3,
+      "score": 14.11
     },
     {
       "symbol": "KIM",
-      "price": 24.69,
-      "pct_from_52w_low": 1.24,
-      "vol_ratio_20d": 1.35,
-      "market_cap_b": 16.4,
-      "score": 14.32
+      "price": 25.04,
+      "pct_from_52w_low": 1.25,
+      "vol_ratio_20d": 1.3,
+      "market_cap_b": 16.6,
+      "score": 13.95
+    },
+    {
+      "symbol": "MCHP",
+      "price": 67.3,
+      "pct_from_52w_low": 1.26,
+      "vol_ratio_20d": 1.3,
+      "market_cap_b": 36.6,
+      "score": 13.88
     },
     {
       "symbol": "CPRT",
-      "price": 32.31,
-      "pct_from_52w_low": 1.26,
-      "vol_ratio_20d": 1.24,
-      "market_cap_b": 28.2,
-      "score": 13.63
+      "price": 34.14,
+      "pct_from_52w_low": 1.33,
+      "vol_ratio_20d": 1.27,
+      "market_cap_b": 29.8,
+      "score": 13.09
     },
     {
       "symbol": "AVGO",
-      "price": 391.05,
-      "pct_from_52w_low": 1.41,
-      "vol_ratio_20d": 1.45,
-      "market_cap_b": 1870.8,
-      "score": 13.19
+      "price": 398.38,
+      "pct_from_52w_low": 1.43,
+      "vol_ratio_20d": 1.3,
+      "market_cap_b": 1905.8,
+      "score": 12.19
+    },
+    {
+      "symbol": "GILD",
+      "price": 163.33,
+      "pct_from_52w_low": 1.4,
+      "vol_ratio_20d": 1.2,
+      "market_cap_b": 202.6,
+      "score": 12.04
+    },
+    {
+      "symbol": "RKT",
+      "price": 15.64,
+      "pct_from_52w_low": 1.54,
+      "vol_ratio_20d": 1.44,
+      "market_cap_b": 44.4,
+      "score": 11.85
+    },
+    {
+      "symbol": "DIS",
+      "price": 136.27,
+      "pct_from_52w_low": 1.48,
+      "vol_ratio_20d": 1.26,
+      "market_cap_b": 232.8,
+      "score": 11.52
     }
   ]
 }
