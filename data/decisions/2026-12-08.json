@@ -62,11 +62,11 @@
       "outcome": {
         "t5": 0.59,
         "t10": 1.26,
-        "t20": null,
-        "peak": 1.26,
-        "mature": false,
-        "verdict": "➖持平(峰1.3x/今1.3x)",
-        "filled_at": "2026-12-24"
+        "t20": 2.05,
+        "peak": 2.05,
+        "mature": true,
+        "verdict": "✅噴了(峰2.0x)",
+        "filled_at": "2026-12-28"
       }
     }
   ],
