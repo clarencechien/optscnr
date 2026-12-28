@@ -6,25 +6,11 @@
     "total_mentions": 18,
     "ticker": "NDAQ"
   },
-  "Commerce": {
-    "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "CBSH"
-  },
-  "Darden Restaurants": {
-    "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "DRI"
-  },
   "Copper": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-26",
-    "consecutive_days": 2,
-    "total_mentions": 4,
+    "last_seen": "2026-12-28",
+    "consecutive_days": 3,
+    "total_mentions": 6,
     "ticker": "LBCMF"
   },
   "Delta": {
@@ -43,23 +29,30 @@
   },
   "Bitmine": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-26",
-    "consecutive_days": 3,
-    "total_mentions": 6,
+    "last_seen": "2026-12-28",
+    "consecutive_days": 4,
+    "total_mentions": 8,
     "ticker": "BMNR"
   },
   "Starlink": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-26",
-    "consecutive_days": 3,
-    "total_mentions": 6,
+    "last_seen": "2026-12-28",
+    "consecutive_days": 4,
+    "total_mentions": 8,
     "ticker": "OTAI-UN"
   },
   "Business": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-26",
-    "consecutive_days": 2,
-    "total_mentions": 4,
+    "last_seen": "2026-12-28",
+    "consecutive_days": 3,
+    "total_mentions": 6,
     "ticker": "BFST"
+  },
+  "Miami": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "MIAX"
   }
 }

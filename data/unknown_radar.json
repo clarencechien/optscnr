@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T01:46:10.719487",
-  "count": 4,
+  "updated_at": "2026-12-28T01:42:19.563252",
+  "count": 5,
   "blind_spots": [
     {
       "name": "Bitmine",
       "ticker": "BMNR",
       "mentions_today": 2,
-      "total_mentions": 6,
-      "consecutive_days": 3,
+      "total_mentions": 8,
+      "consecutive_days": 4,
       "is_strong": true,
       "evidence": [
         "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -18,8 +18,8 @@
       "name": "Starlink",
       "ticker": "OTAI-UN",
       "mentions_today": 2,
-      "total_mentions": 6,
-      "consecutive_days": 3,
+      "total_mentions": 8,
+      "consecutive_days": 4,
       "is_strong": true,
       "evidence": [
         "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -27,11 +27,23 @@
       ]
     },
     {
+      "name": "Copper",
+      "ticker": "LBCMF",
+      "mentions_today": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
+      "is_strong": true,
+      "evidence": [
+        "Copper faces a $332 billion mining investment gap even as prices slide",
+        "Copper faces a $332 billion mining investment gap even as prices slide"
+      ]
+    },
+    {
       "name": "Business",
       "ticker": "BFST",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
       "is_strong": true,
       "evidence": [
         "Business is booming in the year-round Christmas town",
@@ -39,15 +51,15 @@
       ]
     },
     {
-      "name": "Copper",
-      "ticker": "LBCMF",
+      "name": "Miami",
+      "ticker": "MIAX",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
-      "is_strong": true,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
       "evidence": [
-        "Copper faces a $332 billion mining investment gap even as prices slide",
-        "Copper faces a $332 billion mining investment gap even as prices slide"
+        "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
       ]
     }
   ]
