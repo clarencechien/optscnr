@@ -1,25 +1,27 @@
 {
-  "updated_at": "2026-12-26T00:26:55.671830",
+  "updated_at": "2026-12-28T00:09:14.901395",
   "stats": {
     "total_items": 57,
-    "items_with_company": 6,
-    "items_with_catalyst": 3,
+    "items_with_company": 9,
+    "items_with_catalyst": 4,
     "items_both": 1
   },
-  "count": 7,
+  "count": 9,
   "tickers": [
     "META",
     "NVDA",
+    "GOOGL",
+    "BRK-B",
     "CRWV",
     "ASML",
-    "AMZN",
-    "AAPL",
-    "WMT"
+    "WMT",
+    "BAC",
+    "DIS"
   ],
   "details": [
     {
       "symbol": "META",
-      "score": 2.5,
+      "score": 2,
       "evidence": [
         {
           "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
@@ -27,11 +29,6 @@
             "rally"
           ],
           "has_catalyst": true
-        },
-        {
-          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-          "catalysts": [],
-          "has_catalyst": false
         }
       ]
     },
@@ -46,6 +43,33 @@
         },
         {
           "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "BRK-B",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Buffett's children remain in control at Berkshire... for now",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -74,28 +98,6 @@
       ]
     },
     {
-      "symbol": "AMZN",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
       "symbol": "WMT",
       "score": 0.5,
       "evidence": [
@@ -105,10 +107,29 @@
           "has_catalyst": false
         }
       ]
+    },
+    {
+      "symbol": "BAC",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "DIS",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Disney's 'Avengers' dominates Christmas weekend box office",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
     }
   ],
-  "watch_only": {
-    "OpenAI (private)": 3,
-    "Anthropic (private)": 3
-  }
+  "watch_only": {}
 }
