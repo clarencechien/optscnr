@@ -1,12 +1,12 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2026-12-27 10:08 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2026-12-28 10:21 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
 ---
 
-# 📬 台股週報 — 2026-12-27
+# 📬 台股週報 — 2026-12-28
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -14,7 +14,7 @@ _README 由 build_readme.py 於 2026-12-27 10:08 UTC 重組；兩區塊各為該
 
 - 週檢查（2026-12-25）：本月預算已於 2026-12-21 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -7.6%）；PER 31.1，3 年分位 55 → 49
+- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -7.1%）；PER 31.1，3 年分位 55 → 49
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -1.2%）；PER 21.6，3 年分位 22 → 21
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -48,16 +48,16 @@ _README 由 build_readme.py 於 2026-12-27 10:08 UTC 重組；兩區塊各為該
 
 ### 2308
 - 前提（最近全模組 2026-12-24）：🟡 YELLOW
-- 無背離（前提 YELLOW、價格 20 日 -7.6%）；PER 31.1，3 年分位 55 → 49
+- 無背離（前提 YELLOW、價格 20 日 -7.1%）；PER 31.1，3 年分位 55 → 49
   - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
-  - 🟡 M5 narrative_triggers：capex_cut:9e(10m) / vr300_delay:14e(18m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e
+  - 🟢 M5 narrative_triggers：capex_cut:8e(9m) / vr300_delay:16e(20m) / debt_financed_capex:6e(7m) / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 31.1（3 年第 49 百分位；20 日前第 55）；觀察
-- 回填樣本 175 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
+- 回填樣本 176 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
 
 ### 2330
 - 前提（最近全模組 2026-12-24）：🟢 GREEN
@@ -100,18 +100,18 @@ _README 由 build_readme.py 於 2026-12-27 10:08 UTC 重組；兩區塊各為該
 
 ## 5. 下週日曆
 
-- 2027-01-10（14 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（13 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-24
 - ✅ DCA 帳本：最新 2026-12-24
-- ✅ delta_radar：最新 2026-12-26
+- ✅ delta_radar：最新 2026-12-28
 - ✅ tsmc_radar：最新 2026-12-27
 - ✅ 賭場 sector：最新 2026-12-25
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-27T10:08:35+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-28T10:21:46+00:00*
 
 ---
 
@@ -132,11 +132,11 @@ _README 由 build_readme.py 於 2026-12-27 10:08 UTC 重組；兩區塊各為該
 
 ---
 
-# Delta Radar (2308.TW) — 2026-12-26 09:03 UTC
+# Delta Radar (2308.TW) — 2026-12-28 10:21 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -7.6%）；PER 31.1，3 年分位 55 → 49
+## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -7.1%）；PER 31.1，3 年分位 55 → 49
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -144,43 +144,43 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:9e(10m) / vr300_delay:14e(18m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:8e(9m) / vr300_delay:16e(20m) / debt_financed_capex:6e(7m) / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
-    "capex_cut": 9,
-    "vr300_delay": 14,
-    "debt_financed_capex": 9,
+    "capex_cut": 8,
+    "vr300_delay": 16,
+    "debt_financed_capex": 6,
     "lc_psu_competition": 0
   },
   "mentions": {
-    "capex_cut": 10,
-    "vr300_delay": 18,
-    "debt_financed_capex": 10,
+    "capex_cut": 9,
+    "vr300_delay": 20,
+    "debt_financed_capex": 7,
     "lc_psu_competition": 0
   },
   "scoring": {
     "capex_cut": {
-      "events": 9,
-      "mentions": 10,
+      "events": 8,
+      "mentions": 9,
       "gate": "zscore",
-      "z": 1.58,
+      "z": 0.11,
       "denial": false
     },
     "vr300_delay": {
-      "events": 14,
-      "mentions": 18,
+      "events": 16,
+      "mentions": 20,
       "gate": "zscore",
-      "z": -1.12,
+      "z": 0.65,
       "denial": true
     },
     "debt_financed_capex": {
-      "events": 9,
-      "mentions": 10,
+      "events": 6,
+      "mentions": 7,
       "gate": "zscore",
-      "z": -1.03,
+      "z": -2.19,
       "denial": false
     },
     "lc_psu_competition": {
@@ -194,17 +194,17 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 }
 ```
 - [capex_cut] Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spen
-- [capex_cut] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
+- [capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
 - [capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
 - [vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
-- [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
 - [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
+- [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**206/206**
+- 本次回填 **7** 筆；state 已有 outcomes 的 entry：**207/207**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -214,7 +214,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 41 / -9.09 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 36 / -8.69 | 27 / -8.93 | 3 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M4 | 47 / -9.54 | 7 / -0.13 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 81 / -6.96 | 70 / -9.70 | 71 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 81 / -6.96 | 71 / -9.61 | 72 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 45 / -6.82 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 

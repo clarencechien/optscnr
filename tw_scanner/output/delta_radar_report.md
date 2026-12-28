@@ -1,8 +1,8 @@
-# Delta Radar (2308.TW) — 2026-12-26 09:03 UTC
+# Delta Radar (2308.TW) — 2026-12-28 10:21 UTC
 
 ## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
 
-## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -7.6%）；PER 31.1，3 年分位 55 → 49
+## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -7.1%）；PER 31.1，3 年分位 55 → 49
 
 GS 4500 劇本前提的機械化監控：營收動能 (M1)、FCF/合約負債 (M2)、實體出貨 (M3/M4)、
 敘事風險 (M5)、跨供應商離散 (M6)、目標價修正 velocity (M8)。
@@ -10,43 +10,43 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:9e(10m) / vr300_delay:14e(18m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e |
+| M5 narrative_triggers | 🟢 GREEN | capex_cut:8e(9m) / vr300_delay:16e(20m) / debt_financed_capex:6e(7m) / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🟢 GREEN
 ```json
 {
   "events": {
-    "capex_cut": 9,
-    "vr300_delay": 14,
-    "debt_financed_capex": 9,
+    "capex_cut": 8,
+    "vr300_delay": 16,
+    "debt_financed_capex": 6,
     "lc_psu_competition": 0
   },
   "mentions": {
-    "capex_cut": 10,
-    "vr300_delay": 18,
-    "debt_financed_capex": 10,
+    "capex_cut": 9,
+    "vr300_delay": 20,
+    "debt_financed_capex": 7,
     "lc_psu_competition": 0
   },
   "scoring": {
     "capex_cut": {
-      "events": 9,
-      "mentions": 10,
+      "events": 8,
+      "mentions": 9,
       "gate": "zscore",
-      "z": 1.58,
+      "z": 0.11,
       "denial": false
     },
     "vr300_delay": {
-      "events": 14,
-      "mentions": 18,
+      "events": 16,
+      "mentions": 20,
       "gate": "zscore",
-      "z": -1.12,
+      "z": 0.65,
       "denial": true
     },
     "debt_financed_capex": {
-      "events": 9,
-      "mentions": 10,
+      "events": 6,
+      "mentions": 7,
       "gate": "zscore",
-      "z": -1.03,
+      "z": -2.19,
       "denial": false
     },
     "lc_psu_competition": {
@@ -60,17 +60,17 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 }
 ```
 - [capex_cut] Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spen
-- [capex_cut] Why Tesla's $5 billion capex cut isn't the warning sign AI stock bears think it is - Yahoo Finance
+- [capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
 - [capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
 - [vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
-- [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
 - [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
+- [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**206/206**
+- 本次回填 **7** 筆；state 已有 outcomes 的 entry：**207/207**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -80,7 +80,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 41 / -9.09 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 36 / -8.69 | 27 / -8.93 | 3 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M4 | 47 / -9.54 | 7 / -0.13 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 81 / -6.96 | 70 / -9.70 | 71 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 81 / -6.96 | 71 / -9.61 | 72 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 45 / -6.82 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 

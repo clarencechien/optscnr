@@ -20959,8 +20959,8 @@
       "t5_excess_pct": 2.34,
       "t10_ret_pct": -15.11,
       "t10_excess_pct": -8.35,
-      "t20_ret_pct": null,
-      "t20_excess_pct": null
+      "t20_ret_pct": -7.11,
+      "t20_excess_pct": -3.27
     }
   },
   {
@@ -22738,8 +22738,8 @@
       "entry_close": 955.0,
       "t5_ret_pct": 9.95,
       "t5_excess_pct": 5.48,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 9.42,
+      "t10_excess_pct": 6.29,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -22788,8 +22788,8 @@
       "entry_close": 955.0,
       "t5_ret_pct": 9.95,
       "t5_excess_pct": 5.48,
-      "t10_ret_pct": null,
-      "t10_excess_pct": null,
+      "t10_ret_pct": 9.42,
+      "t10_excess_pct": 6.29,
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
@@ -23838,8 +23838,8 @@
       "entry_date": "2026-12-18",
       "benchmark": "0050",
       "entry_close": 1050.0,
-      "t5_ret_pct": null,
-      "t5_excess_pct": null,
+      "t5_ret_pct": -0.48,
+      "t5_excess_pct": 0.8,
       "t10_ret_pct": null,
       "t10_excess_pct": null,
       "t20_ret_pct": null,
@@ -24900,7 +24900,7 @@
     "outcomes": {
       "entry_date": "2026-12-25",
       "benchmark": "0050",
-      "entry_close": null,
+      "entry_close": 1045.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t10_ret_pct": null,
@@ -24998,7 +24998,105 @@
     "outcomes": {
       "entry_date": "2026-12-26",
       "benchmark": "0050",
-      "entry_close": null,
+      "entry_close": 1045.0,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
+  },
+  {
+    "ts": "2026-12-28T10:21:44.486725+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "GREEN",
+        "headline": "capex_cut:8e(9m) / vr300_delay:16e(20m) / debt_financed_capex:6e(7m) / lc_psu_competition:0e",
+        "metrics": {
+          "events": {
+            "capex_cut": 8,
+            "vr300_delay": 16,
+            "debt_financed_capex": 6,
+            "lc_psu_competition": 0
+          },
+          "mentions": {
+            "capex_cut": 9,
+            "vr300_delay": 20,
+            "debt_financed_capex": 7,
+            "lc_psu_competition": 0
+          },
+          "scoring": {
+            "capex_cut": {
+              "events": 8,
+              "mentions": 9,
+              "gate": "zscore",
+              "z": 0.11,
+              "denial": false
+            },
+            "vr300_delay": {
+              "events": 16,
+              "mentions": 20,
+              "gate": "zscore",
+              "z": 0.65,
+              "denial": true
+            },
+            "debt_financed_capex": {
+              "events": 6,
+              "mentions": 7,
+              "gate": "zscore",
+              "z": -2.19,
+              "denial": false
+            },
+            "lc_psu_competition": {
+              "events": 0,
+              "mentions": 0,
+              "gate": "absolute",
+              "z": null,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[capex_cut] Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spen",
+          "[capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[capex_cut] Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep D",
+          "[vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An",
+          "[vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech",
+          "[vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha",
+          "[debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC",
+          "[debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance",
+          "[debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St."
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 -7.1%）；PER 31.1，3 年分位 55 → 49",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-24T10:55:34.809209+00:00",
+      "ret_pct": -7.11,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-28",
+      "valuation": {
+        "per": 31.08,
+        "per_pct": 49.3,
+        "per_then": 33.63,
+        "per_pct_then": 54.8,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2026-12-28",
+      "benchmark": "0050",
+      "entry_close": 1045.0,
       "t5_ret_pct": null,
       "t5_excess_pct": null,
       "t10_ret_pct": null,
