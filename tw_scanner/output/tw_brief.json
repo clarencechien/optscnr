@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T09:59:44+00:00",
+ "generated_at": "2026-12-29T10:49:38+00:00",
  "today": "2026-12-29",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2027-01-01）：本月預算已於 2026-12-28 動用（月末例行），本月不再行動。",
   "鋒面 ⛅ NEUTRAL（本週未變）。",
   "2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -5.6%）；PER 31.4，3 年分位 55 → 51",
-  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -2.8%）；PER 21.6，3 年分位 23 → 20",
+  "2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -6.1%）；PER 21.6，3 年分位 23 → 20",
   "投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。"
  ],
  "weather": {
@@ -316,18 +316,11 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2026-12-28",
-  "age_days": 1,
-  "last_overall": "GREEN",
+  "as_of": "2026-12-29",
+  "age_days": 0,
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m5"
   ],
   "full_overall": "GREEN",
   "full_ts": "2026-12-28",
@@ -359,8 +352,8 @@
    {
     "module": "M5 narrative_triggers",
     "status": "GREEN",
-    "headline": "export_controls_tariffs:7e / n2_arizona_ramp:11e(12m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)",
-    "ts": "2026-12-28T13:20:03.038993+00:00"
+    "headline": "export_controls_tariffs:7e(8m) / n2_arizona_ramp:9e(10m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)",
+    "ts": "2026-12-29T10:49:35.253741+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -383,12 +376,12 @@
   ],
   "divergence": {
    "flag": null,
-   "text": "無背離（前提 GREEN、價格 20 日 -2.8%）；PER 21.6，3 年分位 23 → 20",
+   "text": "無背離（前提 GREEN、價格 20 日 -6.1%）；PER 21.6，3 年分位 23 → 20",
    "premise": "GREEN",
-   "premise_ts": "2026-12-28T13:20:02.455279+00:00",
-   "ret_pct": -2.75,
+   "premise_ts": "2026-12-28T13:20:03.038993+00:00",
+   "ret_pct": -6.14,
    "lookback_sessions": 20,
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "valuation": {
     "per": 21.58,
     "per_pct": 20.5,
@@ -397,7 +390,7 @@
     "history_years": 3
    }
   },
-  "scored_n": 80
+  "scored_n": 82
  },
  "casino": {
   "status": "OK",
@@ -677,7 +670,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2026-12-28"
+   "text": "tsmc_radar：最新 2026-12-29"
   },
   {
    "level": "ok",
