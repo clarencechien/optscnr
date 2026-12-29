@@ -8,17 +8,10 @@
   },
   "Copper": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-28",
-    "consecutive_days": 3,
-    "total_mentions": 6,
+    "last_seen": "2026-12-29",
+    "consecutive_days": 4,
+    "total_mentions": 8,
     "ticker": "LBCMF"
-  },
-  "Delta": {
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "consecutive_days": 1,
-    "total_mentions": 2,
-    "ticker": "DAL"
   },
   "Voyager": {
     "first_seen": "2026-12-22",
@@ -43,16 +36,23 @@
   },
   "Business": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-28",
-    "consecutive_days": 3,
-    "total_mentions": 6,
+    "last_seen": "2026-12-29",
+    "consecutive_days": 4,
+    "total_mentions": 8,
     "ticker": "BFST"
   },
   "Miami": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
+    "consecutive_days": 2,
+    "total_mentions": 4,
+    "ticker": "MIAX"
+  },
+  "Beijing": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
     "consecutive_days": 1,
     "total_mentions": 2,
-    "ticker": "MIAX"
+    "ticker": "BGTCF"
   }
 }
