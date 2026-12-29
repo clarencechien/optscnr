@@ -1,64 +1,51 @@
 {
-  "updated_at": "2026-12-28T00:09:14.901395",
+  "updated_at": "2026-12-29T03:10:12.463941",
   "stats": {
     "total_items": 57,
-    "items_with_company": 9,
-    "items_with_catalyst": 4,
-    "items_both": 1
+    "items_with_company": 8,
+    "items_with_catalyst": 3,
+    "items_both": 0
   },
-  "count": 9,
+  "count": 4,
   "tickers": [
-    "META",
     "NVDA",
-    "GOOGL",
+    "XYZ",
     "BRK-B",
-    "CRWV",
-    "ASML",
-    "WMT",
-    "BAC",
-    "DIS"
+    "WMT"
   ],
   "details": [
     {
-      "symbol": "META",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-          "catalysts": [
-            "rally"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
       "symbol": "NVDA",
-      "score": 1.0,
+      "score": 2.0,
       "evidence": [
         {
-          "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "XYZ",
       "score": 1.0,
       "evidence": [
         {
-          "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
           "catalysts": [],
           "has_catalyst": false
         },
         {
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -76,60 +63,18 @@
       ]
     },
     {
-      "symbol": "CRWV",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "ASML",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
       "symbol": "WMT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "BAC",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "DIS",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Disney's 'Avengers' dominates Christmas weekend box office",
+          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {}
+  "watch_only": {
+    "Anthropic (private)": 1
+  }
 }
