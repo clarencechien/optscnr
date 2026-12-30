@@ -1,53 +1,41 @@
 {
-  "updated_at": "2026-12-29T03:59:59.155719",
-  "count": 4,
+  "updated_at": "2026-12-30T02:14:13.368323",
+  "count": 3,
   "blind_spots": [
     {
-      "name": "Business",
-      "ticker": "BFST",
-      "mentions_today": 2,
-      "total_mentions": 8,
-      "consecutive_days": 4,
-      "is_strong": true,
-      "evidence": [
-        "Business is booming in the year-round Christmas town",
-        "Business is booming in the year-round Christmas town"
-      ]
-    },
-    {
-      "name": "Copper",
-      "ticker": "LBCMF",
-      "mentions_today": 2,
-      "total_mentions": 8,
-      "consecutive_days": 4,
-      "is_strong": true,
-      "evidence": [
-        "Copper faces a $332 billion mining investment gap even as prices slide",
-        "Copper faces a $332 billion mining investment gap even as prices slide"
-      ]
-    },
-    {
-      "name": "Miami",
-      "ticker": "MIAX",
+      "name": "Beijing",
+      "ticker": "BGTCF",
       "mentions_today": 2,
       "total_mentions": 4,
       "consecutive_days": 2,
       "is_strong": true,
       "evidence": [
-        "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
+        "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+        "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test"
       ]
     },
     {
-      "name": "Beijing",
-      "ticker": "BGTCF",
+      "name": "Match",
+      "ticker": "MTCH",
       "mentions_today": 2,
       "total_mentions": 2,
       "consecutive_days": 1,
       "is_strong": false,
       "evidence": [
-        "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-        "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test"
+        "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+        "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement"
+      ]
+    },
+    {
+      "name": "Aptiv",
+      "ticker": "APTV",
+      "mentions_today": 2,
+      "total_mentions": 2,
+      "consecutive_days": 1,
+      "is_strong": false,
+      "evidence": [
+        "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+        "Aptiv investors get more bad news. Wall Street still thinks the stock can take off."
       ]
     }
   ]
