@@ -1,4 +1,4 @@
-# 📬 台股週報 — 2026-12-29
+# 📬 台股週報 — 2026-12-30
 
 > 給定期定額買 0050 的人，一週看一次。規則影子帳本＋籌碼溫度計＋2308／2330 論點監控＋賭場 sector。**沒有任何一行是買賣建議；曝險與部位由人管。**
 
@@ -7,7 +7,7 @@
 - 週檢查（2027-01-01）：本月預算已於 2026-12-28 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
 - 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -5.6%）；PER 31.4，3 年分位 55 → 51
-- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -6.1%）；PER 21.6，3 年分位 23 → 20
+- 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -4.6%）；PER 21.6，3 年分位 23 → 20
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
 ## 1. 本期機械指示（DCA 規則影子帳本）
@@ -53,16 +53,16 @@
 
 ### 2330
 - 前提（最近全模組 2026-12-28）：🟢 GREEN
-- 無背離（前提 GREEN、價格 20 日 -6.1%）；PER 21.6，3 年分位 23 → 20
+- 無背離（前提 GREEN、價格 20 日 -4.6%）；PER 21.6，3 年分位 23 → 20
   - 🟢 M1 revenue_acceleration：2026-11 YoY +63.5%, slope +3.40pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +8.5%（1 年第 6 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%
-  - 🟢 M5 narrative_triggers：export_controls_tariffs:7e(8m) / n2_arizona_ramp:9e(10m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)
+  - 🟡 M5 narrative_triggers：export_controls_tariffs:8e / n2_arizona_ramp:9e(10m) / cowos_capacity:3e / geopolitics:5e / hyperscaler_capex:8e(9m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 21.6（3 年第 20 百分位；20 日前第 23）；觀察
-- 回填樣本 82 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
+- 回填樣本 83 筆（T+20 超額）；退役判準見 `tsmc_radar_report.md`
 
 
 ## 4. 賭場 sector（AI 個股，只收資料）
@@ -92,15 +92,15 @@
 
 ## 5. 下週日曆
 
-- 2027-01-10（12 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
+- 2027-01-10（11 天後）台股月營收公告截止（2330／2308 通常 10 日前後）
 
 ## 6. 資料健康
 
 - ✅ 天氣台：最新 2026-12-29
 - ✅ DCA 帳本：最新 2026-12-29
 - ✅ delta_radar：最新 2026-12-29
-- ✅ tsmc_radar：最新 2026-12-29
+- ✅ tsmc_radar：最新 2026-12-30
 - ✅ 賭場 sector：最新 2026-12-29
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-29T20:59:28+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-30T10:37:36+00:00*
