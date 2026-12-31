@@ -43,9 +43,9 @@
   },
   "Match": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2026-12-31",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "MTCH"
   },
   "Aptiv": {
@@ -54,5 +54,33 @@
     "consecutive_days": 1,
     "total_mentions": 2,
     "ticker": "APTV"
+  },
+  "Restaurant": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "QSR"
+  },
+  "Gemini": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "GEMI"
+  },
+  "Customers": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "consecutive_days": 1,
+    "total_mentions": 2,
+    "ticker": "CUBB"
+  },
+  "Nasdaq": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "consecutive_days": 1,
+    "total_mentions": 3,
+    "ticker": "NDAQ"
   }
 }
