@@ -1,25 +1,58 @@
 {
-  "updated_at": "2026-12-30T01:29:10.096161",
+  "updated_at": "2026-12-31T01:15:50.646680",
   "stats": {
     "total_items": 57,
-    "items_with_company": 11,
+    "items_with_company": 10,
     "items_with_catalyst": 5,
-    "items_both": 1
+    "items_both": 2
   },
-  "count": 7,
+  "count": 12,
   "tickers": [
+    "CRWD",
+    "OKTA",
     "SBUX",
-    "NVDA",
     "GOOGL",
-    "MRNA",
+    "META",
+    "COIN",
+    "AVGO",
+    "ORCL",
+    "NVDA",
     "AMZN",
-    "MU",
-    "COIN"
+    "PLTR",
+    "XYZ"
   ],
   "details": [
     {
+      "symbol": "CRWD",
+      "score": 4,
+      "evidence": [
+        {
+          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+          "catalysts": [
+            "soar",
+            "gains"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "OKTA",
+      "score": 4,
+      "evidence": [
+        {
+          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+          "catalysts": [
+            "soar",
+            "gains"
+          ],
+          "has_catalyst": true
+        }
+      ]
+    },
+    {
       "symbol": "SBUX",
-      "score": 2.5,
+      "score": 2,
       "evidence": [
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -27,9 +60,74 @@
             "gains"
           ],
           "has_catalyst": true
+        }
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 1.5,
+      "evidence": [
+        {
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "catalysts": [],
+          "has_catalyst": false
         },
         {
-          "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "ORCL",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -37,52 +135,10 @@
     },
     {
       "symbol": "NVDA",
-      "score": 1.5,
+      "score": 0.5,
       "evidence": [
         {
-          "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "GOOGL",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "MRNA",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Arbutus, Genevant threaten full appellate court review following favorable Moderna ruling",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -100,27 +156,30 @@
       ]
     },
     {
-      "symbol": "MU",
+      "symbol": "PLTR",
       "score": 0.5,
       "evidence": [
         {
-          "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+          "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "COIN",
+      "symbol": "XYZ",
       "score": 0.5,
       "evidence": [
         {
-          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     }
   ],
-  "watch_only": {}
+  "watch_only": {
+    "Anthropic (private)": 2,
+    "OpenAI (private)": 1
+  }
 }
