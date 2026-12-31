@@ -6,7 +6,7 @@
 
 - 週檢查（2027-01-01）：本月預算已於 2026-12-28 動用（月末例行），本月不再行動。
 - 鋒面 ⛅ NEUTRAL（本週未變）。
-- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -5.6%）；PER 31.4，3 年分位 55 → 51
+- 2308 前提 🟡 YELLOW；無背離（前提 YELLOW、價格 20 日 -0.9%）；PER 33.5，3 年分位 55 → 55
 - 2330 前提 🟢 GREEN；無背離（前提 GREEN、價格 20 日 -6.9%）；PER 21.6，3 年分位 23 → 20
 - 投降窗加碼歷史 10 次：比等到例行日買平均便宜 +0.08%、勝率 60%；平均成本 vs 純 DCA +1.77%。
 
@@ -39,17 +39,17 @@
 ## 3. 論點監控（2308 delta_radar／2330 tsmc_radar）
 
 ### 2308
-- 前提（最近全模組 2026-12-28）：🟡 YELLOW
-- 無背離（前提 YELLOW、價格 20 日 -5.6%）；PER 31.4，3 年分位 55 → 51
+- 前提（最近全模組 2026-12-31）：🟡 YELLOW
+- 無背離（前提 YELLOW、價格 20 日 -0.9%）；PER 33.5，3 年分位 55 → 55
   - 🟢 M1 revenue_acceleration：2026-11 YoY +42.4%, slope +2.47pp/月, 連續減速 0 個月
   - 🟢 M2 bullwhip_health：合約負債 QoQ +35.3% / 存貨 QoQ +20.7% / FCF/淨利 1.74
   - 🟡 M3 thai_shadow：DELTA.BK 2026-06-30 營收 YoY +46.5%, GM 26.8%
   - 🟢 M4 customs_flow：US 進口 HS850440 (TH+TW) 近3月 $1349.1M, YoY +20.4%
-  - 🟢 M5 narrative_triggers：capex_cut:8e(9m) / vr300_delay:16e(20m) / debt_financed_capex:8e(9m) / lc_psu_competition:0e
+  - 🔴 M5 narrative_triggers：capex_cut:10e(11m) / vr300_delay:16e(20m) / debt_financed_capex:8e(9m) / lc_psu_competition:0e
   - 🟡 M6 peer_divergence：cooling:3324領先+17pp
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
-  - 🟢 M9 valuation：PER 31.4（3 年第 51 百分位；20 日前第 55）；觀察
-- 回填樣本 178 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
+  - 🟢 M9 valuation：PER 33.5（3 年第 55 百分位；20 日前第 55）；觀察
+- 回填樣本 179 筆（T+20 超額）；退役判準見 `delta_radar_report.md`
 
 ### 2330
 - 前提（最近全模組 2026-12-28）：🟢 GREEN
@@ -98,9 +98,9 @@
 
 - ✅ 天氣台：最新 2026-12-30
 - ✅ DCA 帳本：最新 2026-12-30
-- ✅ delta_radar：最新 2026-12-29
+- ✅ delta_radar：最新 2026-12-31
 - ✅ tsmc_radar：最新 2026-12-31
 - ✅ 賭場 sector：最新 2026-12-30
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-31T10:41:28+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2026-12-31T11:34:43+00:00*
