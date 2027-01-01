@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T20:43:46+00:00",
- "today": "2026-12-31",
+ "generated_at": "2027-01-01T10:12:37+00:00",
+ "today": "2027-01-01",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2027-01-01）：本月預算已於 2026-12-28 動用（月末例行），本月不再行動。",
@@ -12,7 +12,7 @@
  "weather": {
   "status": "OK",
   "as_of": "2026-12-31",
-  "age_days": 0,
+  "age_days": 1,
   "regime": "NEUTRAL",
   "emoji": "⛅",
   "score": 0.117,
@@ -92,7 +92,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-31",
-  "age_days": 0,
+  "age_days": 1,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -237,18 +237,11 @@
  "delta": {
   "status": "OK",
   "label": "2308",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "age_days": 0,
-  "last_overall": "YELLOW",
+  "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
-   "m1",
-   "m2",
-   "m3",
-   "m4",
-   "m5",
-   "m6",
-   "m8",
-   "m9"
+   "m5"
   ],
   "full_overall": "YELLOW",
   "full_ts": "2026-12-31",
@@ -279,9 +272,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "RED",
-    "headline": "capex_cut:10e(11m) / vr300_delay:16e(20m) / debt_financed_capex:8e(9m) / lc_psu_competition:0e",
-    "ts": "2026-12-31T11:34:40.880661+00:00"
+    "status": "YELLOW",
+    "headline": "capex_cut:10e(11m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e",
+    "ts": "2027-01-01T10:12:35.092385+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -306,7 +299,7 @@
    "flag": null,
    "text": "無背離（前提 YELLOW、價格 20 日 -0.9%）；PER 33.5，3 年分位 55 → 55",
    "premise": "YELLOW",
-   "premise_ts": "2026-12-31T11:34:40.308801+00:00",
+   "premise_ts": "2026-12-31T11:34:40.880661+00:00",
    "ret_pct": -0.89,
    "lookback_sessions": 20,
    "as_of": "2026-12-31",
@@ -324,7 +317,7 @@
   "status": "OK",
   "label": "2330",
   "as_of": "2026-12-31",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "YELLOW",
   "last_modules_requested": [
    "m1",
@@ -409,7 +402,7 @@
  "casino": {
   "status": "OK",
   "as_of": "2026-12-31",
-  "age_days": 0,
+  "age_days": 1,
   "rows": [
    {
     "ticker": "3661",
@@ -662,7 +655,12 @@
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 10
+   "days": 9
+  },
+  {
+   "date": "2027-02-10",
+   "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
+   "days": 40
   }
  ],
  "checks": [
@@ -679,7 +677,7 @@
   {
    "level": "ok",
    "label": "delta_radar 正常",
-   "text": "delta_radar：最新 2026-12-31"
+   "text": "delta_radar：最新 2027-01-01"
   },
   {
    "level": "ok",
