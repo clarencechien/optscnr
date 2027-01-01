@@ -1,100 +1,38 @@
 {
-  "updated_at": "2026-12-31T01:15:50.646680",
+  "updated_at": "2027-01-01T01:32:33.704241",
   "stats": {
     "total_items": 57,
-    "items_with_company": 10,
-    "items_with_catalyst": 5,
-    "items_both": 2
+    "items_with_company": 6,
+    "items_with_catalyst": 9,
+    "items_both": 0
   },
-  "count": 12,
+  "count": 6,
   "tickers": [
-    "CRWD",
-    "OKTA",
-    "SBUX",
+    "NKE",
     "GOOGL",
-    "META",
     "COIN",
-    "AVGO",
-    "ORCL",
+    "WMT",
     "NVDA",
-    "AMZN",
-    "PLTR",
-    "XYZ"
+    "DDOG"
   ],
   "details": [
     {
-      "symbol": "CRWD",
-      "score": 4,
+      "symbol": "NKE",
+      "score": 0.5,
       "evidence": [
         {
-          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-          "catalysts": [
-            "soar",
-            "gains"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "OKTA",
-      "score": 4,
-      "evidence": [
-        {
-          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-          "catalysts": [
-            "soar",
-            "gains"
-          ],
-          "has_catalyst": true
-        }
-      ]
-    },
-    {
-      "symbol": "SBUX",
-      "score": 2,
-      "evidence": [
-        {
-          "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-          "catalysts": [
-            "gains"
-          ],
-          "has_catalyst": true
+          "title": "Nike: Just buy it — for less, says Mike Khouw",
+          "catalysts": [],
+          "has_catalyst": false
         }
       ]
     },
     {
       "symbol": "GOOGL",
-      "score": 1.5,
+      "score": 0.5,
       "evidence": [
         {
           "title": "Google says the Gemini hack was material. It hasn’t said why",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "META",
-      "score": 1.0,
-      "evidence": [
-        {
-          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-          "catalysts": [],
-          "has_catalyst": false
-        },
-        {
-          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -112,22 +50,11 @@
       ]
     },
     {
-      "symbol": "AVGO",
+      "symbol": "WMT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "ORCL",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -138,40 +65,18 @@
       "score": 0.5,
       "evidence": [
         {
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "AMZN",
+      "symbol": "DDOG",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Amazon shares are doing something unusual",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "PLTR",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-          "catalysts": [],
-          "has_catalyst": false
-        }
-      ]
-    },
-    {
-      "symbol": "XYZ",
-      "score": 0.5,
-      "evidence": [
-        {
-          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -179,7 +84,6 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 2,
-    "OpenAI (private)": 1
+    "Anthropic (private)": 1
   }
 }
