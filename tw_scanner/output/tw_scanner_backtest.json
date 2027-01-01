@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:51:01+00:00",
+  "generated_at": "2027-01-01T21:34:12+00:00",
   "alerts": {
     "capitulation": {
       "trigger_days": 16,
@@ -18,17 +18,17 @@
       ],
       "horizons": {
         "20d": {
-          "n": 8,
-          "median_pct": 8.72,
-          "mean_pct": 7.31,
-          "baseline_median_pct": 2.12,
-          "hit_rate": 0.75
+          "n": 10,
+          "median_pct": 5.6,
+          "mean_pct": 5.17,
+          "baseline_median_pct": 2.09,
+          "hit_rate": 0.7
         },
         "60d": {
           "n": 8,
           "median_pct": 13.23,
           "mean_pct": 13.05,
-          "baseline_median_pct": 4.86,
+          "baseline_median_pct": 4.72,
           "hit_rate": 0.88
         }
       }
