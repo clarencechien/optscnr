@@ -1,9 +1,9 @@
 {
   "Copper": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-29",
-    "consecutive_days": 4,
-    "total_mentions": 8,
+    "last_seen": "2027-01-01",
+    "consecutive_days": 5,
+    "total_mentions": 10,
     "ticker": "LBCMF"
   },
   "Bitmine": {
@@ -57,23 +57,23 @@
   },
   "Restaurant": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2027-01-01",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "QSR"
   },
   "Gemini": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2027-01-01",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "GEMI"
   },
   "Customers": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "consecutive_days": 1,
-    "total_mentions": 2,
+    "last_seen": "2027-01-01",
+    "consecutive_days": 2,
+    "total_mentions": 4,
     "ticker": "CUBB"
   },
   "Nasdaq": {
@@ -82,5 +82,12 @@
     "consecutive_days": 1,
     "total_mentions": 3,
     "ticker": "NDAQ"
+  },
+  "Canadian": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "consecutive_days": 1,
+    "total_mentions": 3,
+    "ticker": "CNDIF"
   }
 }
