@@ -1,34 +1,24 @@
 {
-  "updated_at": "2026-12-26T05:54:04.849416",
+  "updated_at": "2027-01-02T06:16:12.891773",
   "criteria": {
     "MIN_MARKET_CAP": 200000000.0,
     "MAX_MARKET_CAP": 5000000000.0,
     "MIN_30D_GAIN": 0.3,
     "MIN_AVG_VOLUME": 1000000.0
   },
-  "count": 2,
+  "count": 1,
   "tickers": [
-    "FLNC",
-    "PRCT"
+    "FLNC"
   ],
   "details": [
     {
       "symbol": "FLNC",
-      "price": 6.45,
-      "gain_30d_pct": 36.2,
-      "market_cap_m": 1256.0,
-      "avg_volume_m": 8.13,
-      "short_pct_float": 60.6,
-      "score": 64.22
-    },
-    {
-      "symbol": "PRCT",
-      "price": 31.0,
-      "gain_30d_pct": 31.9,
-      "market_cap_m": 1784.0,
-      "avg_volume_m": 1.1,
-      "short_pct_float": 15.0,
-      "score": 18.15
+      "price": 5.81,
+      "gain_30d_pct": 44.2,
+      "market_cap_m": 1132.0,
+      "avg_volume_m": 7.05,
+      "short_pct_float": 55.7,
+      "score": 60.09
     }
   ]
 }
