@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T02:53:31+00:00",
+ "generated_at": "2027-01-02T02:44:51+00:00",
  "market_date": "2026-12-31",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "days_since_ipo": 203,
  "price": 152.33999633789062,
  "market_cap_t": 2.005,
@@ -124,7 +124,7 @@
    "catalyst": "xAI grok 4.7真的上線了, 5.0要來了, 現在spcx光賣算力半年就回本了",
    "thesis": "starship incoming",
    "updated": "2026-08-18",
-   "age_days": 136,
+   "age_days": 137,
    "stale": true
   },
   "strikes": [
@@ -256,7 +256,7 @@
   {
    "level": "warn",
    "label": "看法太舊",
-   "text": "你的看法是 2026-08-18 寫的，已經 136 天沒更新；燈亮時先想一下理由還成不成立"
+   "text": "你的看法是 2026-08-18 寫的，已經 137 天沒更新；燈亮時先想一下理由還成不成立"
   },
   {
    "level": "ok",
