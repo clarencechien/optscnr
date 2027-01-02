@@ -25828,5 +25828,103 @@
       "t20_ret_pct": null,
       "t20_excess_pct": null
     }
+  },
+  {
+    "ts": "2027-01-02T09:34:56.550597+00:00",
+    "overall": "PARTIAL(m5)",
+    "modules_requested": [
+      "m5"
+    ],
+    "modules": [
+      {
+        "module": "M5 narrative_triggers",
+        "status": "RED",
+        "headline": "capex_cut:11e(12m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e",
+        "metrics": {
+          "events": {
+            "capex_cut": 11,
+            "vr300_delay": 17,
+            "debt_financed_capex": 9,
+            "lc_psu_competition": 0
+          },
+          "mentions": {
+            "capex_cut": 12,
+            "vr300_delay": 21,
+            "debt_financed_capex": 10,
+            "lc_psu_competition": 0
+          },
+          "scoring": {
+            "capex_cut": {
+              "events": 11,
+              "mentions": 12,
+              "gate": "zscore",
+              "z": 2.92,
+              "denial": false
+            },
+            "vr300_delay": {
+              "events": 17,
+              "mentions": 21,
+              "gate": "zscore",
+              "z": 1.16,
+              "denial": true
+            },
+            "debt_financed_capex": {
+              "events": 9,
+              "mentions": 10,
+              "gate": "zscore",
+              "z": 0.25,
+              "denial": false
+            },
+            "lc_psu_competition": {
+              "events": 0,
+              "mentions": 0,
+              "gate": "absolute",
+              "z": null,
+              "denial": false
+            }
+          }
+        },
+        "notes": [
+          "[capex_cut] Credit Is Signaling an AI Capex Slowdown | The Daily Spark - Apollo Global Management",
+          "[capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool",
+          "[capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg",
+          "[vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An",
+          "[vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech",
+          "[vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha",
+          "[debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC",
+          "[debt_financed_capex] Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView",
+          "[debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St."
+        ],
+        "error": null,
+        "observe_only": false
+      }
+    ],
+    "divergence": {
+      "flag": null,
+      "text": "無背離（前提 YELLOW、價格 20 日 -0.9%）；PER 33.5，3 年分位 55 → 55",
+      "premise": "YELLOW",
+      "premise_ts": "2026-12-31T11:34:40.880661+00:00",
+      "ret_pct": -0.89,
+      "lookback_sessions": 20,
+      "as_of": "2026-12-31",
+      "valuation": {
+        "per": 33.48,
+        "per_pct": 54.9,
+        "per_then": 33.78,
+        "per_pct_then": 54.7,
+        "history_years": 3
+      }
+    },
+    "outcomes": {
+      "entry_date": "2027-01-02",
+      "benchmark": "0050",
+      "entry_close": null,
+      "t5_ret_pct": null,
+      "t5_excess_pct": null,
+      "t10_ret_pct": null,
+      "t10_excess_pct": null,
+      "t20_ret_pct": null,
+      "t20_excess_pct": null
+    }
   }
 ]

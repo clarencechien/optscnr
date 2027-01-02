@@ -1,6 +1,6 @@
-# Delta Radar (2308.TW) — 2027-01-01 10:12 UTC
+# Delta Radar (2308.TW) — 2027-01-02 09:34 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟡 YELLOW
 
 ## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -0.9%）；PER 33.5，3 年分位 55 → 55
 
@@ -10,43 +10,43 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | capex_cut:10e(11m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e |
+| M5 narrative_triggers | 🔴 RED | capex_cut:11e(12m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🔴 RED
 ```json
 {
   "events": {
-    "capex_cut": 10,
+    "capex_cut": 11,
     "vr300_delay": 17,
     "debt_financed_capex": 9,
     "lc_psu_competition": 0
   },
   "mentions": {
-    "capex_cut": 11,
+    "capex_cut": 12,
     "vr300_delay": 21,
     "debt_financed_capex": 10,
     "lc_psu_competition": 0
   },
   "scoring": {
     "capex_cut": {
-      "events": 10,
-      "mentions": 11,
+      "events": 11,
+      "mentions": 12,
       "gate": "zscore",
-      "z": 2.02,
+      "z": 2.92,
       "denial": false
     },
     "vr300_delay": {
       "events": 17,
       "mentions": 21,
       "gate": "zscore",
-      "z": 1.33,
+      "z": 1.16,
       "denial": true
     },
     "debt_financed_capex": {
       "events": 9,
       "mentions": 10,
       "gate": "zscore",
-      "z": 0.04,
+      "z": 0.25,
       "denial": false
     },
     "lc_psu_competition": {
@@ -60,17 +60,17 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 }
 ```
 - [capex_cut] Credit Is Signaling an AI Capex Slowdown | The Daily Spark - Apollo Global Management
-- [capex_cut] Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spen
 - [capex_cut] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
+- [capex_cut] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg
 - [vr300_delay] Nvidia's Kyber rack for Rubin Ultra reportedly delayed to 2028, stopgap solution also axed due to customer pushback — An
 - [vr300_delay] NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says “Chip Roadmap Is Intact” - Wccftech
 - [vr300_delay] Nvidia next-gen 'Kyber' AI rack delayed to 2028 on manufacturing snags: report (NVDA:NASDAQ) - Seeking Alpha
 - [debt_financed_capex] AI debt fears ease ahead of Oracle, Alphabet and Amazon updates. Here's what to watch. - CNBC
 - [debt_financed_capex] Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView
-- [debt_financed_capex] Will Oracle's Debt-Funded Data Center Buildout Weigh on the Stock Now? - Yahoo Finance
+- [debt_financed_capex] Oracle's Negative Free Cash Flow Exposes the Uncomfortable Truth About AI's Financing Game - 24/7 Wall St.
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**211/211**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**212/212**
 - 遠期報酬視窗：T+5/10/20（2308 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-10-31）
@@ -80,7 +80,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M2 | 42 / -8.86 | 22 / -8.24 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
 | M3 | 37 / -8.44 | 27 / -8.93 | 3 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M4 | 47 / -9.54 | 8 / -0.03 | 2 | 無法判定（狀態翻轉 2 次 < 3；cohort 等於兩段日曆時間）；方向反 |
-| M5 | 83 / -6.79 | 72 / -9.47 | 74 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 83 / -6.79 | 72 / -9.47 | 75 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 1 / -0.95 | 46 / -6.66 | 5 | 累積中（GREEN n=1 < 30）；方向對 |
 | M8 | 24 / -2.50 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 

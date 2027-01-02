@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T21:34:12+00:00",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02T09:34:58+00:00",
+ "today": "2027-01-02",
  "cadence": "weekly",
  "tldr": [
   "週檢查（2027-01-01）：本月預算已於 2026-12-28 動用（月末例行），本月不再行動。",
@@ -12,7 +12,7 @@
  "weather": {
   "status": "OK",
   "as_of": "2026-12-31",
-  "age_days": 1,
+  "age_days": 2,
   "regime": "NEUTRAL",
   "emoji": "⛅",
   "score": 0.117,
@@ -92,7 +92,7 @@
  "dca": {
   "status": "OK",
   "as_of": "2026-12-31",
-  "age_days": 1,
+  "age_days": 2,
   "instrument": "0050",
   "amount_twd": 10000,
   "current": {
@@ -237,7 +237,7 @@
  "delta": {
   "status": "OK",
   "label": "2308",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
@@ -272,9 +272,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "capex_cut:10e(11m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e",
-    "ts": "2027-01-01T10:12:35.092385+00:00"
+    "status": "RED",
+    "headline": "capex_cut:11e(12m) / vr300_delay:17e(21m) / debt_financed_capex:9e(10m) / lc_psu_competition:0e",
+    "ts": "2027-01-02T09:34:56.550597+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -317,7 +317,7 @@
   "status": "OK",
   "label": "2330",
   "as_of": "2027-01-01",
-  "age_days": 0,
+  "age_days": 1,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -395,7 +395,7 @@
  "casino": {
   "status": "OK",
   "as_of": "2027-01-01",
-  "age_days": 0,
+  "age_days": 1,
   "rows": [
    {
     "ticker": "3661",
@@ -648,12 +648,12 @@
   {
    "date": "2027-01-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 9
+   "days": 8
   },
   {
    "date": "2027-02-10",
    "what": "台股月營收公告截止（2330／2308 通常 10 日前後）",
-   "days": 40
+   "days": 39
   }
  ],
  "checks": [
@@ -670,7 +670,7 @@
   {
    "level": "ok",
    "label": "delta_radar 正常",
-   "text": "delta_radar：最新 2027-01-01"
+   "text": "delta_radar：最新 2027-01-02"
   },
   {
    "level": "ok",
