@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:34:58+00:00",
+ "generated_at": "2027-01-02T10:13:39+00:00",
  "today": "2027-01-02",
  "cadence": "weekly",
  "tldr": [
@@ -316,8 +316,8 @@
  "tsmc": {
   "status": "OK",
   "label": "2330",
-  "as_of": "2027-01-01",
-  "age_days": 1,
+  "as_of": "2027-01-02",
+  "age_days": 0,
   "last_overall": "PARTIAL(m5)",
   "last_modules_requested": [
    "m5"
@@ -351,9 +351,9 @@
    },
    {
     "module": "M5 narrative_triggers",
-    "status": "YELLOW",
-    "headline": "export_controls_tariffs:9e / n2_arizona_ramp:10e(11m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:10e(11m)",
-    "ts": "2027-01-01T10:56:26.806275+00:00"
+    "status": "RED",
+    "headline": "export_controls_tariffs:10e / n2_arizona_ramp:9e(10m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:11e(12m)",
+    "ts": "2027-01-02T10:13:37.069993+00:00"
    },
    {
     "module": "M6 peer_divergence",
@@ -675,7 +675,7 @@
   {
    "level": "ok",
    "label": "tsmc_radar 正常",
-   "text": "tsmc_radar：最新 2027-01-01"
+   "text": "tsmc_radar：最新 2027-01-02"
   },
   {
    "level": "ok",

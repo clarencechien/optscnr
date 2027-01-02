@@ -58,7 +58,7 @@
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +5.1%（1 年第 2 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%
-  - 🟡 M5 narrative_triggers：export_controls_tariffs:9e / n2_arizona_ramp:10e(11m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:10e(11m)
+  - 🔴 M5 narrative_triggers：export_controls_tariffs:10e / n2_arizona_ramp:9e(10m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:11e(12m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 21.9（3 年第 23 百分位；20 日前第 31）；觀察
@@ -100,8 +100,8 @@
 - ✅ 天氣台：最新 2026-12-31
 - ✅ DCA 帳本：最新 2026-12-31
 - ✅ delta_radar：最新 2027-01-02
-- ✅ tsmc_radar：最新 2027-01-01
+- ✅ tsmc_radar：最新 2027-01-02
 - ✅ 賭場 sector：最新 2027-01-01
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2027-01-02T09:34:58+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2027-01-02T10:13:39+00:00*

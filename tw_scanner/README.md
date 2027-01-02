@@ -1,6 +1,6 @@
 # 🇹🇼 台股雷達站（週報 + tw_scanner + delta_radar + tsmc_radar + DCA 影子帳本 + 賭場 sector）
 
-_README 由 build_readme.py 於 2027-01-02 09:34 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
+_README 由 build_readme.py 於 2027-01-02 10:13 UTC 重組；兩區塊各為該雷達最近一次排程的輸出，時間戳以區塊內為準。_
 
 > 維護文件：[MANUAL_tw_scanner.md](MANUAL_tw_scanner.md)｜[MANUAL_delta_radar.md](MANUAL_delta_radar.md)｜[MANUAL_dca_ledger.md](MANUAL_dca_ledger.md)（含賭場 sector）｜改進判準與覆核紀錄：[REVIEW_2026-07.md](REVIEW_2026-07.md)
 
@@ -66,7 +66,7 @@ _README 由 build_readme.py 於 2027-01-02 09:34 UTC 重組；兩區塊各為該
   - 🟢 M2 bullwhip_health：合約負債 QoQ n/a / 存貨 QoQ +11.0% / FCF/淨利 1.46
   - 🟢 M3 adr_premium：ADR 溢價 +5.1%（1 年第 2 百分位；觀察）
   - 🟢 M4 customs_flow：US 進口 HS854231 (TH+TW) 近3月 $3858.3M, YoY +78.0%
-  - 🟡 M5 narrative_triggers：export_controls_tariffs:9e / n2_arizona_ramp:10e(11m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:10e(11m)
+  - 🔴 M5 narrative_triggers：export_controls_tariffs:10e / n2_arizona_ramp:9e(10m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:11e(12m)
   - 🟢 M6 peer_divergence：cohort 內 2330 未被對手顯著反超（離散在容忍帶內）
   - ⚪ M8 revision_velocity：下修 0/上修 0（樣本不足 <3，NO_DATA）
   - 🟢 M9 valuation：PER 21.9（3 年第 23 百分位；20 日前第 31）；觀察
@@ -108,11 +108,11 @@ _README 由 build_readme.py 於 2027-01-02 09:34 UTC 重組；兩區塊各為該
 - ✅ 天氣台：最新 2026-12-31
 - ✅ DCA 帳本：最新 2026-12-31
 - ✅ delta_radar：最新 2027-01-02
-- ✅ tsmc_radar：最新 2027-01-01
+- ✅ tsmc_radar：最新 2027-01-02
 - ✅ 賭場 sector：最新 2027-01-01
 
 ---
-*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2027-01-02T09:34:58+00:00*
+*tw_brief — 週報：規則影子帳本＋溫度計＋2308／2330 論點監控＋賭場 sector。沒有任何一行是買賣建議；曝險與部位由人管。 產出 2027-01-02T10:13:39+00:00*
 
 ---
 
@@ -226,9 +226,9 @@ _n 是「該狀態的天數」不是獨立樣本：狀態幾乎不翻的模組�
 
 ---
 
-# TSMC Radar (2330.TW) — 2027-01-01 10:56 UTC
+# TSMC Radar (2330.TW) — 2027-01-02 10:13 UTC
 
-## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟢 GREEN
+## 總判定：⚪ PARTIAL（僅跑 m5）｜模組色僅供參考 🟡 YELLOW
 
 ## 前提 vs 價格：無背離（前提 YELLOW、價格 20 日 -6.9%）；PER 21.9，3 年分位 31 → 23
 
@@ -238,59 +238,59 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 
 | 模組 | 狀態 | 摘要 |
 |---|---|---|
-| M5 narrative_triggers | 🟡 YELLOW | export_controls_tariffs:9e / n2_arizona_ramp:10e(11m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:10e(11m) |
+| M5 narrative_triggers | 🔴 RED | export_controls_tariffs:10e / n2_arizona_ramp:9e(10m) / cowos_capacity:4e / geopolitics:5e / hyperscaler_capex:11e(12m) |
 
-### M5 narrative_triggers — 🟡 YELLOW
+### M5 narrative_triggers — 🔴 RED
 ```json
 {
   "events": {
-    "export_controls_tariffs": 9,
-    "n2_arizona_ramp": 10,
-    "cowos_capacity": 4,
-    "geopolitics": 5,
-    "hyperscaler_capex": 10
-  },
-  "mentions": {
-    "export_controls_tariffs": 9,
-    "n2_arizona_ramp": 11,
+    "export_controls_tariffs": 10,
+    "n2_arizona_ramp": 9,
     "cowos_capacity": 4,
     "geopolitics": 5,
     "hyperscaler_capex": 11
   },
+  "mentions": {
+    "export_controls_tariffs": 10,
+    "n2_arizona_ramp": 10,
+    "cowos_capacity": 4,
+    "geopolitics": 5,
+    "hyperscaler_capex": 12
+  },
   "scoring": {
     "export_controls_tariffs": {
-      "events": 9,
-      "mentions": 9,
+      "events": 10,
+      "mentions": 10,
       "gate": "zscore",
-      "z": 1.69,
+      "z": 2.51,
       "denial": false
     },
     "n2_arizona_ramp": {
-      "events": 10,
-      "mentions": 11,
+      "events": 9,
+      "mentions": 10,
       "gate": "zscore",
-      "z": -0.59,
+      "z": -1.66,
       "denial": false
     },
     "cowos_capacity": {
       "events": 4,
       "mentions": 4,
       "gate": "zscore",
-      "z": 2.02,
+      "z": 1.56,
       "denial": false
     },
     "geopolitics": {
       "events": 5,
       "mentions": 5,
       "gate": "zscore",
-      "z": 0.58,
+      "z": 0.45,
       "denial": false
     },
     "hyperscaler_capex": {
-      "events": 10,
-      "mentions": 11,
+      "events": 11,
+      "mentions": 12,
       "gate": "zscore",
-      "z": 1.62,
+      "z": 2.5,
       "denial": false
     }
   }
@@ -309,11 +309,11 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 - [geopolitics] China’s Coast Guard Rehearses Blockade Tools as Taiwan Plans Counter-Drills - Tech Times
 - [geopolitics] 'Strong punishment': China conducts biggest ‘blockade’ drills around Taiwan - The Times of India
 - [hyperscaler_capex] Credit Is Signaling an AI Capex Slowdown | The Daily Spark - Apollo Global Management
-- [hyperscaler_capex] Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spen
 - [hyperscaler_capex] Tesla Isn’t a Hyperscaler. Why the AI Bears Are Misreading Its $5 Billion Capex Cut. - The Motley Fool
+- [hyperscaler_capex] Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg
 
 ### M7 outcome_backfill — ⚙️ 背景校準（不出色燈）
-- 本次回填 **3** 筆；state 已有 outcomes 的 entry：**116/116**
+- 本次回填 **1** 筆；state 已有 outcomes 的 entry：**117/117**
 - 遠期報酬視窗：T+5/10/20（2330 收盤）｜用 `--hit-rate` 看分模組 gate 有效性表
 
 ### 退役判準（自動計算，判決是人下的；覆核日 2026-12-31）
@@ -322,7 +322,7 @@ M7（後果回填，見報告末）為背景校準任務，不出色燈但每次
 | M1 | 31 / +2.00 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M2 | 25 / +1.85 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M4 | 24 / +1.90 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
-| M5 | 32 / +2.38 | 44 / +1.87 | 60 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
+| M5 | 32 / +2.38 | 44 / +1.87 | 61 | 通過最低檢驗：GREEN 優於 YELLOW/RED |
 | M6 | 25 / +1.85 | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 | M8 | 0 / — | 0 / — | 0 | 樣本不足（缺一側 cohort） |
 
