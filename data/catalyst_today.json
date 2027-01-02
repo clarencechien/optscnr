@@ -1,38 +1,61 @@
 {
-  "updated_at": "2027-01-01T01:32:33.704241",
+  "updated_at": "2027-01-02T01:29:17.888390",
   "stats": {
     "total_items": 57,
-    "items_with_company": 6,
-    "items_with_catalyst": 9,
+    "items_with_company": 9,
+    "items_with_catalyst": 5,
     "items_both": 0
   },
-  "count": 6,
+  "count": 8,
   "tickers": [
-    "NKE",
     "GOOGL",
+    "NKE",
+    "META",
     "COIN",
+    "ORCL",
     "WMT",
-    "NVDA",
-    "DDOG"
+    "MRNA",
+    "TGT"
   ],
   "details": [
     {
-      "symbol": "NKE",
-      "score": 0.5,
+      "symbol": "GOOGL",
+      "score": 1.0,
       "evidence": [
         {
-          "title": "Nike: Just buy it — for less, says Mike Khouw",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "NKE",
+      "score": 1.0,
+      "evidence": [
+        {
+          "title": "Nike: Just buy it — for less, says Mike Khouw",
+          "catalysts": [],
+          "has_catalyst": false
+        },
+        {
+          "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
+      "symbol": "META",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -50,6 +73,17 @@
       ]
     },
     {
+      "symbol": "ORCL",
+      "score": 0.5,
+      "evidence": [
+        {
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "catalysts": [],
+          "has_catalyst": false
+        }
+      ]
+    },
+    {
       "symbol": "WMT",
       "score": 0.5,
       "evidence": [
@@ -61,22 +95,22 @@
       ]
     },
     {
-      "symbol": "NVDA",
+      "symbol": "MRNA",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+          "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
           "catalysts": [],
           "has_catalyst": false
         }
       ]
     },
     {
-      "symbol": "DDOG",
+      "symbol": "TGT",
       "score": 0.5,
       "evidence": [
         {
-          "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+          "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
           "catalysts": [],
           "has_catalyst": false
         }
@@ -84,6 +118,7 @@
     }
   ],
   "watch_only": {
-    "Anthropic (private)": 1
+    "Anthropic (private)": 2,
+    "OpenAI (private)": 1
   }
 }
