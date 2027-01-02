@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T02:08:14.048577",
-  "count": 5,
+  "updated_at": "2027-01-02T02:12:31.447158",
+  "count": 4,
   "blind_spots": [
     {
       "name": "Copper",
       "ticker": "LBCMF",
       "mentions_today": 2,
-      "total_mentions": 10,
-      "consecutive_days": 5,
+      "total_mentions": 12,
+      "consecutive_days": 6,
       "is_strong": true,
       "evidence": [
         "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -18,8 +18,8 @@
       "name": "Gemini",
       "ticker": "GEMI",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
       "is_strong": true,
       "evidence": [
         "Google says the Gemini hack was material. It hasn’t said why",
@@ -30,8 +30,8 @@
       "name": "Restaurant",
       "ticker": "QSR",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
       "is_strong": true,
       "evidence": [
         "Restaurant bankruptcies hit record high in 2026",
@@ -42,24 +42,12 @@
       "name": "Customers",
       "ticker": "CUBB",
       "mentions_today": 2,
-      "total_mentions": 4,
-      "consecutive_days": 2,
+      "total_mentions": 6,
+      "consecutive_days": 3,
       "is_strong": true,
       "evidence": [
         "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer wa",
         "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer wa"
-      ]
-    },
-    {
-      "name": "Canadian",
-      "ticker": "CNDIF",
-      "mentions_today": 3,
-      "total_mentions": 3,
-      "consecutive_days": 1,
-      "is_strong": false,
-      "evidence": [
-        "Trump hikes Canada auto tariffs to 35%",
-        "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026"
       ]
     }
   ]
